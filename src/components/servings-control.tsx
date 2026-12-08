@@ -1,0 +1,86 @@
+import { Pressable, StyleSheet, View } from 'react-native';
+
+import { AppText } from '@/components/app-text';
+import { useAppTheme } from '@/theme/app-theme';
+
+type Props = {
+  value: number;
+  onChange: (value: number) => void;
+  min?: number;
+  max?: number;
+};
+
+export function ServingsControl({ value, onChange, min = 1, max = 24 }: Props) {
+  return (
+    <View style={styles.row}>
+      <RoundButton
+        label="−"
+        accessibilityLabel="减少份量"
+        disabled={value <= min}
+        onPress={() => onChange(value - 1)}
+      />
+      <AppText variant="strong" style={styles.value}>
+        {value} 人份
+      </AppText>
+      <RoundButton
+        label="+"
+        accessibilityLabel="增加份量"
+        disabled={value >= max}
+        onPress={() => onChange(value + 1)}
+      />
+    </View>
+  );
+}
+
+function RoundButton({
+  label,
+  onPress,
+  disabled,
+  accessibilityLabel,
+}: {
+  label: string;
+  onPress: () => void;
+  disabled: boolean;
+  accessibilityLabel: string;
+}) {
+  const { colors } = useAppTheme();
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={accessibilityLabel}
+      accessibilityState={{ disabled }}
+      disabled={disabled}
+      onPress={onPress}
+      hitSlop={6}
+      style={({ pressed }) => [
+        styles.round,
+        {
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          opacity: disabled ? 0.35 : pressed ? 0.75 : 1,
+        },
+      ]}>
+      <AppText variant="heading">{label}</AppText>
+    </Pressable>
+  );
+}
+
+const styles = StyleSheet.create({
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+  },
+  value: {
+    minWidth: 72,
+    textAlign: 'center',
+  },
+  round: {
+    width: 40,
+    height: 40,
+    borderRadius: 20,
+    borderWidth: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+});

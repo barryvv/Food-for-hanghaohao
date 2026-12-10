@@ -2,6 +2,7 @@ import { Stack, ThemeProvider, DarkTheme, DefaultTheme } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 
 import { RecipesProvider } from '@/lib/recipes-context';
+import { HouseholdProvider } from '@/lib/household-context';
 import { AppThemeProvider, useAppTheme } from '@/theme/app-theme';
 
 import '@/global.css';
@@ -34,7 +35,7 @@ function RootNavigator() {
           contentStyle: { backgroundColor: colors.background },
           headerBackTitle: '返回',
         }}>
-        <Stack.Screen name="index" options={{ headerShown: false }} />
+        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
       </Stack>
     </ThemeProvider>
   );
@@ -44,7 +45,9 @@ export default function RootLayout() {
   return (
     <AppThemeProvider>
       <RecipesProvider>
-        <RootNavigator />
+        <HouseholdProvider>
+          <RootNavigator />
+        </HouseholdProvider>
       </RecipesProvider>
     </AppThemeProvider>
   );

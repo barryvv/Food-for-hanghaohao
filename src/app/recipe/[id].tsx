@@ -9,6 +9,7 @@ import { IngredientGroups } from '@/components/ingredient-groups';
 import { ServingsControl } from '@/components/servings-control';
 import { StateView } from '@/components/state-view';
 import { formatDuration, firstParam } from '@/lib/format';
+import { useHousehold } from '@/lib/household-context';
 import { useRecipes } from '@/lib/recipes-context';
 import { useAppTheme } from '@/theme/app-theme';
 
@@ -18,6 +19,7 @@ export default function RecipeScreen() {
   const params = useLocalSearchParams<{ id: string }>();
   const id = firstParam(params.id);
   const { ready, getRecipe } = useRecipes();
+  const { orderIntent } = useHousehold();
   const recipe = id ? getRecipe(id) : undefined;
   const [servings, setServings] = useState<number | null>(null);
 
@@ -120,22 +122,40 @@ export default function RecipeScreen() {
         ) : null}
       </ScrollView>
 
-      {recipe.steps.length > 0 ? (
-        <View
-          style={[
-            styles.bar,
-            {
-              backgroundColor: colors.background,
-              borderTopColor: colors.border,
-              paddingBottom: insets.bottom + 12,
-            },
-          ]}>
+      <View
+        style={[
+          styles.bar,
+          {
+            backgroundColor: colors.background,
+            borderTopColor: colors.border,
+            paddingBottom: insets.bottom + 12,
+          },
+        ]}>
+        <View style={styles.barActions}>
           <Button
-            label="开始做菜"
-            onPress={() => router.push({ pathname: '/cook/[id]', params: { id: recipe.id } })}
+            label="点这道菜"
+            variant="secondary"
+            style={styles.barAction}
+            onPress={() =>
+              router.push({
+                pathname: '/order/[id]',
+                params: {
+                  id: recipe.id,
+                  servings: String(currentServings),
+                  ...(orderIntent ? { date: orderIntent.date, slot: orderIntent.slot } : {}),
+                },
+              })
+            }
           />
+          {recipe.steps.length > 0 ? (
+            <Button
+              label="开始做菜"
+              style={styles.barAction}
+              onPress={() => router.push({ pathname: '/cook/[id]', params: { id: recipe.id } })}
+            />
+          ) : null}
         </View>
-      ) : null}
+      </View>
     </View>
   );
 }
@@ -230,5 +250,12 @@ const styles = StyleSheet.create({
     borderTopWidth: StyleSheet.hairlineWidth,
     paddingHorizontal: 20,
     paddingTop: 12,
+  },
+  barActions: {
+    flexDirection: 'row',
+    gap: 10,
+  },
+  barAction: {
+    flex: 1,
   },
 });

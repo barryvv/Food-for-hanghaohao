@@ -5,6 +5,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
 import { RecipeCard } from '@/components/recipe-card';
+import { useHousehold } from '@/lib/household-context';
+import { mealSlotLabel } from '@/lib/household-types';
+import { describeDate } from '@/lib/dates';
 import { useRecipes } from '@/lib/recipes-context';
 import { uiFont } from '@/theme/fonts';
 import { useAppTheme } from '@/theme/app-theme';
@@ -20,6 +23,7 @@ function isSameFilter(a: Filter, b: Filter): boolean {
 export default function MenuScreen() {
   const { colors, preferenceLabel, cyclePreference } = useAppTheme();
   const { recipes } = useRecipes();
+  const { orderIntent, setOrderIntent } = useHousehold();
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>({ kind: 'all' });
 
@@ -83,6 +87,19 @@ export default function MenuScreen() {
             </Pressable>
           </View>
         </View>
+
+        {orderIntent ? (
+          <View style={[styles.intent, { backgroundColor: colors.accentSoft }]}>
+            <AppText style={styles.intentCopy}>
+              正在为{describeDate(orderIntent.date)}的{mealSlotLabel(orderIntent.slot)}点菜
+            </AppText>
+            <Pressable accessibilityRole="button" onPress={() => setOrderIntent(null)} hitSlop={8}>
+              <AppText variant="small" tone="accent">
+                取消
+              </AppText>
+            </Pressable>
+          </View>
+        ) : null}
 
         <TextInput
           value={query}
@@ -173,6 +190,17 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 8,
     paddingTop: 6,
+  },
+  intent: {
+    borderRadius: 14,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+  },
+  intentCopy: {
+    flex: 1,
   },
   quietButton: {
     minHeight: 36,

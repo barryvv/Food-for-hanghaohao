@@ -118,6 +118,47 @@ import { suanNai } from './suan-nai';
 import { shuiJingNiuRou } from './shui-jing-niu-rou';
 import { zhaShuPian } from './zha-shu-pian';
 
+import { niuNaiXiaoManTou } from './niu-nai-xiao-man-tou';
+import { naiXiangYueBing } from './nai-xiang-yue-bing';
+import { baiCaiJiaoZi } from './bai-cai-jiao-zi';
+import { haiXianJianBing } from './hai-xian-jian-bing';
+import { shuiPenYangRou } from './shui-pen-yang-rou';
+import { huaShengTangYuan } from './hua-sheng-tang-yuan';
+import { ziJuan } from './zi-juan';
+import { tianFuLuo } from './tian-fu-luo';
+import { congYouQuQi } from './cong-you-qu-qi';
+import { tuDouMianBao } from './tu-dou-mian-bao';
+import { fengLiSu } from './feng-li-su';
+import { siChuanPaoCai } from './si-chuan-pao-cai';
+import { boMianYu } from './bo-mian-yu';
+import { songRuanBingGan } from './song-ruan-bing-gan';
+import { boPiXianBing } from './bo-pi-xian-bing';
+import { zengGao } from './zeng-gao';
+import { xiaRenZhengJiao } from './xia-ren-zheng-jiao';
+import { maLaXunJiTui } from './ma-la-xun-ji-tui';
+import { zhiMaShaoBing } from './zhi-ma-shao-bing';
+import { diYuJiChi } from './di-yu-ji-chi';
+import { fengMiXiaoMianBao } from './feng-mi-xiao-mian-bao';
+import { chaoLaTiao } from './chao-la-tiao';
+import { wanZiTang } from './wan-zi-tang';
+import { danMaiTuSi } from './dan-mai-tu-si';
+import { suanHuangGua } from './suan-huang-gua';
+import { tuoTuoMo } from './tuo-tuo-mo';
+import { chaoLiangFen } from './chao-liang-fen';
+import { douShaSuBing } from './dou-sha-su-bing';
+import { jiuCaiDouFuBing } from './jiu-cai-dou-fu-bing';
+import { tangZhongMianBao } from './tang-zhong-mian-bao';
+import { fenZhengNiuRou } from './fen-zheng-niu-rou';
+import { xiangCongBingGan } from './xiang-cong-bing-gan';
+import { xiHuLuBing } from './xi-hu-lu-bing';
+import { jiTangHunTun } from './ji-tang-hun-tun';
+import { danHuangJiang } from './dan-huang-jiang';
+import { tuDouNi } from './tu-dou-ni';
+import { yinDuBaoBing } from './yin-du-bao-bing';
+import { cuiPiHuangGua } from './cui-pi-huang-gua';
+import { kaoNiuPaiGu } from './kao-niu-pai-gu';
+import { beiGuo } from './bei-guo';
+
 /**
  * 内置菜谱登记在这里。
  * 新菜：新增一个文件，再把导出来的对象放进这个数组。
@@ -238,6 +279,47 @@ export const builtinRecipes: readonly Recipe[] = [
   suanNai,
   shuiJingNiuRou,
   zhaShuPian,
+
+  niuNaiXiaoManTou,
+  naiXiangYueBing,
+  baiCaiJiaoZi,
+  haiXianJianBing,
+  shuiPenYangRou,
+  huaShengTangYuan,
+  ziJuan,
+  tianFuLuo,
+  congYouQuQi,
+  tuDouMianBao,
+  fengLiSu,
+  siChuanPaoCai,
+  boMianYu,
+  songRuanBingGan,
+  boPiXianBing,
+  zengGao,
+  xiaRenZhengJiao,
+  maLaXunJiTui,
+  zhiMaShaoBing,
+  diYuJiChi,
+  fengMiXiaoMianBao,
+  chaoLaTiao,
+  wanZiTang,
+  danMaiTuSi,
+  suanHuangGua,
+  tuoTuoMo,
+  chaoLiangFen,
+  douShaSuBing,
+  jiuCaiDouFuBing,
+  tangZhongMianBao,
+  fenZhengNiuRou,
+  xiangCongBingGan,
+  xiHuLuBing,
+  jiTangHunTun,
+  danHuangJiang,
+  tuDouNi,
+  yinDuBaoBing,
+  cuiPiHuangGua,
+  kaoNiuPaiGu,
+  beiGuo,
 
 ];
 

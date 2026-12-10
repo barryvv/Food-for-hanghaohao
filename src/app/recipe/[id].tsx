@@ -1,6 +1,6 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { Linking, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
@@ -66,6 +66,19 @@ export default function RecipeScreen() {
         </View>
 
         {recipe.summary ? <AppText selectable>{recipe.summary}</AppText> : null}
+
+        {recipe.source ? (
+          <Pressable
+            accessibilityRole="link"
+            accessibilityLabel={`来源：${recipe.source.author}，打开原视频`}
+            onPress={() => {
+              void Linking.openURL(recipe.source?.url ?? '');
+            }}>
+            <AppText variant="small" tone="accent" style={styles.source}>
+              来源：{recipe.source.author}
+            </AppText>
+          </Pressable>
+        ) : null}
 
         <View style={[styles.facts, { backgroundColor: colors.surface, borderColor: colors.border }]}>
           <Fact label="类别" value={recipe.category} />
@@ -213,6 +226,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 1,
+  },
+  source: {
+    textDecorationLine: 'underline',
+    alignSelf: 'flex-start',
   },
   stepText: {
     flex: 1,

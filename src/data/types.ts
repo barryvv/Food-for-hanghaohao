@@ -37,6 +37,16 @@ export type IngredientGroup = {
   items: Ingredient[];
 };
 
+/** 菜谱出处。旧数据可以没有。 */
+export type RecipeSource = {
+  /** 作者名。详情页显示「来源：作者」。 */
+  author: string;
+  /** 原视频或原文链接。 */
+  url: string;
+  /** 可选，来源标题。 */
+  title?: string;
+};
+
 export type Recipe = {
   /** 稳定 id。内置菜用小写英文和短横线，例如 you-po-mian。 */
   id: string;
@@ -58,6 +68,8 @@ export type Recipe = {
   /** 从备料到装盘，一步一条。 */
   steps: string[];
   tips: string[];
+  /** 可选。内置菜用来标明出处，不写也不影响旧菜谱。 */
+  source?: RecipeSource;
 };
 
 export type RecipeInput = Omit<Recipe, 'id'>;

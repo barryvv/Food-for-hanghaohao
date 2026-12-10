@@ -5,15 +5,15 @@
 做法、简介和小贴士是按她的步骤重写的，没有整段抄简介。
 用量对不上或简介没写死的，不进菜谱。
 
-频道大约 350 条视频。这次按播放量拉了 346 条标题，打开了其中播放较高的 110 条简介。
+按播放量拉了 346 条标题，已经打开 190 条简介。
 
 ## 数量
 
-- 已收录：74 道（另有仓库里原有的油泼面，不是她的配方）
-- 跳过：8 条（用量不够，或和已收的重复且更粗）
+- 已收录：115 道（另有仓库里原有的油泼面，不是她的配方）
+- 跳过：26 条（用量不够，或不是一道菜，或和已收的重复且更粗）
 - 先不做：4 条（做黄油、奶酪、糖浆或只有面皮）
-- 简介已看、用量基本齐全、这次没写完：24 条
-- 还没打开简介：236 条（346 条标题里减去已打开的 110 条）
+- 简介已看、这次还没写进菜谱：45 条
+- 还没打开简介：156 条
 
 菜单里另有一道家里原来的油泼面。她的油泼宽面收成「裤带面」，避免两道菜同名。
 
@@ -21,93 +21,152 @@
 
 | 菜名 | 分类 | 视频 |
 | --- | --- | --- |
-| 炸油条 | 面食 | https://www.youtube.com/watch?v=uRc3F6uwR3E |
-| 牛奶吐司 | 烘焙 | https://www.youtube.com/watch?v=VknoqZ9IZjc |
-| 煎牛排 | 家常菜 | https://www.youtube.com/watch?v=PUCLToWjMKs |
-| 凉拌茄子 | 凉菜 | https://www.youtube.com/watch?v=aqGJMloZWRc |
-| 牛肉馅饼 | 面食 | https://www.youtube.com/watch?v=XRVox5pVPQU |
-| 轻乳酪蛋糕 | 烘焙 | https://www.youtube.com/watch?v=HV-vaC7nDlo |
-| 手擀肉臊面 | 面食 | https://www.youtube.com/watch?v=N0oqXwMjhDs |
-| 戚风蛋糕 | 烘焙 | https://www.youtube.com/watch?v=nYQ5uc6plCs |
-| 酱牛肉 | 凉菜 | https://www.youtube.com/watch?v=esz2fBMGkPE |
-| 日式轻乳酪蛋糕 | 烘焙 | https://www.youtube.com/watch?v=SyM3jMFjess |
-| 灌汤包子 | 面食 | https://www.youtube.com/watch?v=OMeWvORraxk |
-| 蒸馒头 | 面食 | https://www.youtube.com/watch?v=uHdFea95PLU |
-| 春饼 | 面食 | https://www.youtube.com/watch?v=v0Oiuuvd0w4 |
-| 麻团 | 甜品 | https://www.youtube.com/watch?v=uAnXO0_ica0 |
-| 拍黄瓜 | 凉菜 | https://www.youtube.com/watch?v=3ivuzop0ohg |
-| 鸡蛋饼 | 主食 | https://www.youtube.com/watch?v=pW9tE2Il6gc |
-| 水煎包 | 面食 | https://www.youtube.com/watch?v=IHYfHfDWvtY |
-| 煎土豆 | 家常菜 | https://www.youtube.com/watch?v=ip-np8gtjM8 |
-| 蛋糕卷 | 烘焙 | https://www.youtube.com/watch?v=c-hNWudWc2s |
-| 炸鸡排 | 家常菜 | https://www.youtube.com/watch?v=GyHLW3eZBJ4 |
-| 蒜香面包 | 烘焙 | https://www.youtube.com/watch?v=2DAX6ypPFI0 |
-| 葱油饼 | 面食 | https://www.youtube.com/watch?v=zetjQjqwpdc |
-| 芝麻汤圆 | 甜品 | https://www.youtube.com/watch?v=t-pop_dGsgc |
-| 巧克力戚风蛋糕 | 烘焙 | https://www.youtube.com/watch?v=UufMjnYZcI8 |
-| 裤带面 | 面食 | https://www.youtube.com/watch?v=38XuHv8Rgig |
-| 花卷 | 面食 | https://www.youtube.com/watch?v=6InWqwKEKGY |
-| 皮塔饼 | 主食 | https://www.youtube.com/watch?v=_zVEKAtqfvk |
-| 萝卜丝饼 | 面食 | https://www.youtube.com/watch?v=2Elfd71pTDI |
-| 烤鱼 | 家常菜 | https://www.youtube.com/watch?v=3GeG8wzJXdU |
-| 披萨 | 主食 | https://www.youtube.com/watch?v=ATEnM1YPQQE |
-| 广式月饼 | 烘焙 | https://www.youtube.com/watch?v=rtL8TVynNyg |
-| 蒸鸡蛋羹 | 汤羹 | https://www.youtube.com/watch?v=_S9XLtKDx3g |
-| 烤鸡翅 | 家常菜 | https://www.youtube.com/watch?v=oCsVPRiBWWs |
-| 葱油酥饼 | 面食 | https://www.youtube.com/watch?v=55X8M68rCiQ |
-| 炸麻叶 | 面食 | https://www.youtube.com/watch?v=e9vpCrCtYIQ |
-| 菠菜面 | 面食 | https://www.youtube.com/watch?v=9XJZQzthrgA |
-| 小餐包 | 烘焙 | https://www.youtube.com/watch?v=5zPqwH8AqXI |
-| 鸡蛋糕 | 甜品 | https://www.youtube.com/watch?v=9rbwMkpdjQE |
-| 舒芙蕾 | 甜品 | https://www.youtube.com/watch?v=wpj2sppTEzk |
-| 枣馍 | 面食 | https://www.youtube.com/watch?v=vnkbmY3aIts |
-| 五仁月饼 | 烘焙 | https://www.youtube.com/watch?v=25LYcG0Pt38 |
-| 印度烤饼 | 主食 | https://www.youtube.com/watch?v=ScbNR-IdfAA |
-| 盘丝饼 | 面食 | https://www.youtube.com/watch?v=uIy2Aw35D-4 |
-| 盐酥鸡 | 家常菜 | https://www.youtube.com/watch?v=SiQE6w40yeU |
-| 青椒牛肉 | 家常菜 | https://www.youtube.com/watch?v=olAw2chcBow |
-| 炸鱼排 | 家常菜 | https://www.youtube.com/watch?v=_-JdGn3EWZQ |
-| 韭菜盒子 | 面食 | https://www.youtube.com/watch?v=YhOq_9fHdIY |
 | 冰皮月饼 | 甜品 | https://www.youtube.com/watch?v=L7a1d4dj1rs |
-| 焦糖布丁 | 甜品 | https://www.youtube.com/watch?v=G6HJXL_xK80 |
-| 煎饼果子 | 主食 | https://www.youtube.com/watch?v=uzN3J9sd4GY |
-| 煎包 | 面食 | https://www.youtube.com/watch?v=gwdsNkqbu8g |
-| 凉粉 | 凉菜 | https://www.youtube.com/watch?v=BStgIeNQrRk |
-| 蒜香虾仁意面 | 主食 | https://www.youtube.com/watch?v=s1AGZVxOK_k |
-| 蒸米蛋糕 | 甜品 | https://www.youtube.com/watch?v=TjPKfEODlrI |
-| 烧南瓜 | 家常菜 | https://www.youtube.com/watch?v=pQvLgXIjrww |
-| 香蕉蛋糕 | 烘焙 | https://www.youtube.com/watch?v=CfKFiBhqP5U |
-| 酸辣土豆丝 | 家常菜 | https://www.youtube.com/watch?v=DwlD6gdXrF8 |
-| 早餐鸡蛋饼 | 主食 | https://www.youtube.com/watch?v=RzAhcPJSm3k |
-| 红豆沙 | 甜品 | https://www.youtube.com/watch?v=mg1XeWsfHoQ |
+| 薄饼 | 面食 | https://www.youtube.com/watch?v=_edTKRGk38Y |
+| 菠菜面 | 面食 | https://www.youtube.com/watch?v=9XJZQzthrgA |
+| 春饼 | 面食 | https://www.youtube.com/watch?v=v0Oiuuvd0w4 |
+| 葱油饼 | 面食 | https://www.youtube.com/watch?v=zetjQjqwpdc |
 | 葱油大饼 | 面食 | https://www.youtube.com/watch?v=nZXCXZ8JpJ8 |
-| 烤鸡 | 家常菜 | https://www.youtube.com/watch?v=tCVyqacA8Co |
-| 番茄炒蛋 | 家常菜 | https://www.youtube.com/watch?v=k_YkQSTvjLk |
-| 羊肉水饺 | 面食 | https://www.youtube.com/watch?v=OBZVkExf27I |
-| 鸡肉煎饺 | 面食 | https://www.youtube.com/watch?v=kg6dm8535TI |
+| 葱油酥饼 | 面食 | https://www.youtube.com/watch?v=55X8M68rCiQ |
+| 脆皮鸡 | 家常菜 | https://www.youtube.com/watch?v=DBEpw0WCL8s |
+| 蛋糕卷 | 烘焙 | https://www.youtube.com/watch?v=c-hNWudWc2s |
 | 蛋黄酥 | 烘焙 | https://www.youtube.com/watch?v=Jsqhb8i4ntU |
-| 葡式蛋挞 | 烘焙 | https://www.youtube.com/watch?v=-83188U6O8w |
-| 香草冰淇淋 | 甜品 | https://www.youtube.com/watch?v=IQ-t8eSSD3Y |
-| 千层肉饼 | 主食 | https://www.youtube.com/watch?v=zsQr0SAuCHA |
-| 酸白菜 | 凉菜 | https://www.youtube.com/watch?v=5oxCz8CAQ5M |
-| 番茄肉酱意面 | 主食 | https://www.youtube.com/watch?v=JBN-k3-noVo |
+| 豆沙包 | 面食 | https://www.youtube.com/watch?v=C1desj-fb54 |
 | 法棍 | 烘焙 | https://www.youtube.com/watch?v=OgfG6QtdTEk |
+| 番茄炒蛋 | 家常菜 | https://www.youtube.com/watch?v=k_YkQSTvjLk |
+| 番茄肉酱意面 | 主食 | https://www.youtube.com/watch?v=JBN-k3-noVo |
+| 咖喱羊肉 | 家常菜 | https://www.youtube.com/watch?v=z1Ywh2a8EWs |
+| 灌汤包子 | 面食 | https://www.youtube.com/watch?v=OMeWvORraxk |
+| 广式月饼 | 烘焙 | https://www.youtube.com/watch?v=rtL8TVynNyg |
+| 汉堡肉饼 | 家常菜 | https://www.youtube.com/watch?v=j6QVg9I0BxE |
+| 红豆饼 | 面食 | https://www.youtube.com/watch?v=See5pQpQhzQ |
+| 红豆沙 | 甜品 | https://www.youtube.com/watch?v=mg1XeWsfHoQ |
+| 红焖羊肉 | 家常菜 | https://www.youtube.com/watch?v=uelEUHAswIw |
+| 红烧牛肉 | 家常菜 | https://www.youtube.com/watch?v=d31CCyGSGZA |
+| 红烧小羊腿 | 家常菜 | https://www.youtube.com/watch?v=PoAS6vNm2e4 |
+| 花卷 | 面食 | https://www.youtube.com/watch?v=6InWqwKEKGY |
+| 鸡蛋饼 | 主食 | https://www.youtube.com/watch?v=pW9tE2Il6gc |
+| 鸡蛋糕 | 甜品 | https://www.youtube.com/watch?v=9rbwMkpdjQE |
+| 鸡蛋灌饼 | 面食 | https://www.youtube.com/watch?v=YVDFbWR_h5A |
+| 鸡肉煎饺 | 面食 | https://www.youtube.com/watch?v=kg6dm8535TI |
+| 家常葱油饼 | 面食 | https://www.youtube.com/watch?v=rfPpPtUiBqQ |
+| 煎包 | 面食 | https://www.youtube.com/watch?v=gwdsNkqbu8g |
+| 煎饼果子 | 主食 | https://www.youtube.com/watch?v=uzN3J9sd4GY |
+| 煎牛排 | 家常菜 | https://www.youtube.com/watch?v=PUCLToWjMKs |
+| 葱油煎三文鱼 | 家常菜 | https://www.youtube.com/watch?v=1054NgOW-pg |
+| 碱水红豆粽 | 主食 | https://www.youtube.com/watch?v=AgBz3yupiE0 |
+| 煎土豆 | 家常菜 | https://www.youtube.com/watch?v=ip-np8gtjM8 |
+| 酱牛肉 | 凉菜 | https://www.youtube.com/watch?v=esz2fBMGkPE |
+| 酱油炒饭 | 主食 | https://www.youtube.com/watch?v=e_s8xMEfseo |
+| 姜撞奶 | 甜品 | https://www.youtube.com/watch?v=QIqGeRnLGKk |
+| 焦糖布丁 | 甜品 | https://www.youtube.com/watch?v=G6HJXL_xK80 |
+| 韭菜盒子 | 面食 | https://www.youtube.com/watch?v=YhOq_9fHdIY |
+| 烤鸡翅 | 家常菜 | https://www.youtube.com/watch?v=oCsVPRiBWWs |
+| 烤鸡 | 家常菜 | https://www.youtube.com/watch?v=tCVyqacA8Co |
+| 烤鱼 | 家常菜 | https://www.youtube.com/watch?v=3GeG8wzJXdU |
 | 可颂 | 烘焙 | https://www.youtube.com/watch?v=WGHmecm7_iU |
-| 土豆饼 | 家常菜 | https://www.youtube.com/watch?v=sejsQ-FIJww |
+| 裤带面 | 面食 | https://www.youtube.com/watch?v=38XuHv8Rgig |
+| 凉拌茄子 | 凉菜 | https://www.youtube.com/watch?v=aqGJMloZWRc |
+| 凉粉 | 凉菜 | https://www.youtube.com/watch?v=BStgIeNQrRk |
+| 凉皮 | 凉菜 | https://www.youtube.com/watch?v=Ru8F4vesAUo |
+| 柳叶包 | 面食 | https://www.youtube.com/watch?v=qB7gPOgmLbc |
+| 萝卜丝饼 | 面食 | https://www.youtube.com/watch?v=2Elfd71pTDI |
+| 绿豆糕 | 甜品 | https://www.youtube.com/watch?v=Whexul2Zc4c |
+| 麻团 | 甜品 | https://www.youtube.com/watch?v=uAnXO0_ica0 |
+| 焖烧牛排骨 | 家常菜 | https://www.youtube.com/watch?v=qNXLN--WeYk |
+| 蘑菇鸡片 | 家常菜 | https://www.youtube.com/watch?v=ObPVbZZcqho |
+| 牛奶吐司 | 烘焙 | https://www.youtube.com/watch?v=VknoqZ9IZjc |
+| 牛肉馅饼 | 面食 | https://www.youtube.com/watch?v=XRVox5pVPQU |
+| 拍黄瓜 | 凉菜 | https://www.youtube.com/watch?v=3ivuzop0ohg |
+| 盘丝饼 | 面食 | https://www.youtube.com/watch?v=uIy2Aw35D-4 |
+| 披萨 | 主食 | https://www.youtube.com/watch?v=ATEnM1YPQQE |
+| 皮塔饼 | 主食 | https://www.youtube.com/watch?v=_zVEKAtqfvk |
+| 葡式蛋挞 | 烘焙 | https://www.youtube.com/watch?v=-83188U6O8w |
+| 戚风蛋糕 | 烘焙 | https://www.youtube.com/watch?v=nYQ5uc6plCs |
+| 千层肉饼 | 主食 | https://www.youtube.com/watch?v=zsQr0SAuCHA |
+| 巧克力戚风蛋糕 | 烘焙 | https://www.youtube.com/watch?v=UufMjnYZcI8 |
+| 青椒牛肉 | 家常菜 | https://www.youtube.com/watch?v=olAw2chcBow |
+| 轻乳酪蛋糕 | 烘焙 | https://www.youtube.com/watch?v=HV-vaC7nDlo |
+| 全麦面包 | 烘焙 | https://www.youtube.com/watch?v=JKOxU2hBlfA |
+| 日式轻乳酪蛋糕 | 烘焙 | https://www.youtube.com/watch?v=SyM3jMFjess |
+| 臊子面 | 面食 | https://www.youtube.com/watch?v=rFzYiNk1HpQ |
+| 沙琪玛 | 甜品 | https://www.youtube.com/watch?v=VkgWeCxZfi4 |
+| 烧鸡 | 家常菜 | https://www.youtube.com/watch?v=OjfdhlW4aIk |
+| 烧南瓜 | 家常菜 | https://www.youtube.com/watch?v=pQvLgXIjrww |
 | 红烧牛尾 | 家常菜 | https://www.youtube.com/watch?v=HRa-at77s4A |
+| 烧茄子 | 家常菜 | https://www.youtube.com/watch?v=A9cge3T2Fkg |
+| 手擀面 | 面食 | https://www.youtube.com/watch?v=JLMVliKYshs |
+| 手擀肉臊面 | 面食 | https://www.youtube.com/watch?v=N0oqXwMjhDs |
+| 手抓饼 | 面食 | https://www.youtube.com/watch?v=CXCpqEYIVNE |
+| 舒芙蕾 | 甜品 | https://www.youtube.com/watch?v=wpj2sppTEzk |
+| 水煎包 | 面食 | https://www.youtube.com/watch?v=IHYfHfDWvtY |
+| 水晶牛肉冻 | 凉菜 | https://www.youtube.com/watch?v=0FouGA9yJqQ |
+| 酸白菜 | 凉菜 | https://www.youtube.com/watch?v=5oxCz8CAQ5M |
+| 酸辣土豆丝 | 家常菜 | https://www.youtube.com/watch?v=DwlD6gdXrF8 |
+| 酸奶 | 甜品 | https://www.youtube.com/watch?v=CazNUR3bK3s |
+| 蒜蓉西兰花 | 家常菜 | https://www.youtube.com/watch?v=T9ujysGFgYw |
+| 蒜香面包 | 烘焙 | https://www.youtube.com/watch?v=2DAX6ypPFI0 |
+| 摊煎饼 | 面食 | https://www.youtube.com/watch?v=_LMetZuXoeI |
+| 甜甜圈 | 甜品 | https://www.youtube.com/watch?v=mt_d0C4qejo |
+| 土豆饼 | 家常菜 | https://www.youtube.com/watch?v=sejsQ-FIJww |
+| 无蛋奶吐司 | 烘焙 | https://www.youtube.com/watch?v=XYbeLXgCbQo |
+| 五仁月饼 | 烘焙 | https://www.youtube.com/watch?v=25LYcG0Pt38 |
+| 西红柿牛肉水饺 | 面食 | https://www.youtube.com/watch?v=Jcn-gbF7JyU |
+| 蒜香虾仁意面 | 主食 | https://www.youtube.com/watch?v=s1AGZVxOK_k |
+| 咸绿豆酥饼 | 面食 | https://www.youtube.com/watch?v=DEuyrQS5bK4 |
+| 香草冰淇淋 | 甜品 | https://www.youtube.com/watch?v=IQ-t8eSSD3Y |
+| 香菇鸡肉粽 | 主食 | https://www.youtube.com/watch?v=ALUkX6d5I1w |
+| 香蕉蛋糕 | 烘焙 | https://www.youtube.com/watch?v=CfKFiBhqP5U |
+| 香酥牛肉饼 | 面食 | https://www.youtube.com/watch?v=4CvZGm2l3UM |
+| 小餐包 | 烘焙 | https://www.youtube.com/watch?v=5zPqwH8AqXI |
+| 小炒茄子 | 家常菜 | https://www.youtube.com/watch?v=m9d-1QqbCOU |
+| 盐酥鸡 | 家常菜 | https://www.youtube.com/watch?v=SiQE6w40yeU |
+| 羊肉水饺 | 面食 | https://www.youtube.com/watch?v=OBZVkExf27I |
+| 印度烤饼 | 主食 | https://www.youtube.com/watch?v=ScbNR-IdfAA |
+| 油泼辣子 | 家常菜 | https://www.youtube.com/watch?v=qAA8jA5Nu3M |
+| 玉米饼 | 主食 | https://www.youtube.com/watch?v=IUlJk8rgolE |
+| 早餐鸡蛋饼 | 主食 | https://www.youtube.com/watch?v=RzAhcPJSm3k |
+| 枣馍 | 面食 | https://www.youtube.com/watch?v=vnkbmY3aIts |
+| 炸鸡排 | 家常菜 | https://www.youtube.com/watch?v=GyHLW3eZBJ4 |
+| 炸麻叶 | 面食 | https://www.youtube.com/watch?v=e9vpCrCtYIQ |
+| 炸薯片 | 家常菜 | https://www.youtube.com/watch?v=REul5ZIAW4g |
+| 炸油条 | 面食 | https://www.youtube.com/watch?v=uRc3F6uwR3E |
+| 炸鱼排 | 家常菜 | https://www.youtube.com/watch?v=_-JdGn3EWZQ |
+| 蒸鸡蛋羹 | 汤羹 | https://www.youtube.com/watch?v=_S9XLtKDx3g |
+| 蒸馒头 | 面食 | https://www.youtube.com/watch?v=uHdFea95PLU |
+| 蒸米蛋糕 | 甜品 | https://www.youtube.com/watch?v=TjPKfEODlrI |
+| 芝麻汤圆 | 甜品 | https://www.youtube.com/watch?v=t-pop_dGsgc |
 
 ## 跳过
 
 | 视频 | 原因 |
 | --- | --- |
 | [16种实用饺子包法](https://www.youtube.com/watch?v=bGzbJpLExDM) | 简介没有食材和用量，只讲包法，并指向羊肉水饺。 |
-| [包子](https://www.youtube.com/watch?v=M6DD504lDac) | 只有皮的用量（温水 450 克、酵母 4 克、面粉 750 克），馅没有写。 |
-| [西红柿鸡蛋汤](https://www.youtube.com/watch?v=u-9NTsTT-m8) | 番茄、淀粉、盐有数，汤的水量没写。 |
-| [荷包蛋](https://www.youtube.com/watch?v=GlKk0Wy5e5A) | 简介只有「鸡蛋」，没有个数和其他用量。 |
-| [红烧牛肉面](https://www.youtube.com/watch?v=Q8kLOh1s1d0) | 牛腱只写「一块」，卤汤水量没写。面条是杯量。 |
-| [酸汤水饺](https://www.youtube.com/watch?v=4ygik1MA7v0) | 肉馅有一部分勺量，酸汤（虾皮、盐、酱油等）和「水一把」不能当成用量。 |
-| [韭菜盒子（另一条）](https://www.youtube.com/watch?v=hZlVZ1YDcAc) | 韭菜「一把」、粉丝「两小包」，没有克数。已收录有克数的那条。 |
+| [包子](https://www.youtube.com/watch?v=M6DD504lDac) | 只有皮的用量，馅没有写。 |
+| [西红柿鸡蛋汤](https://www.youtube.com/watch?v=u-9NTsTT-m8) | 汤的水量没写。 |
+| [荷包蛋](https://www.youtube.com/watch?v=GlKk0Wy5e5A) | 简介只有「鸡蛋」。 |
+| [红烧牛肉面](https://www.youtube.com/watch?v=Q8kLOh1s1d0) | 牛腱只写「一块」，卤汤水量没写。 |
+| [酸汤水饺](https://www.youtube.com/watch?v=4ygik1MA7v0) | 酸汤几种料和「水一把」没有可用数量。 |
+| [韭菜盒子（另一条）](https://www.youtube.com/watch?v=hZlVZ1YDcAc) | 韭菜「一把」、粉丝「两小包」。已收录有克数的那条。 |
 | [葱油饼（只有杯量的一条）](https://www.youtube.com/watch?v=oUpiSLBYyZQ) | 油酥写成适量。已收录有克数的葱油饼。 |
+| [切西瓜](https://www.youtube.com/watch?v=doLKQ00rgg0) | 简介没有食材。 |
+| [高筋粉、中筋粉、低筋粉的区别](https://www.youtube.com/watch?v=mmZURDPBj8s) | 讲面粉知识，不是一道菜。 |
+| [发面、烫面、死面](https://www.youtube.com/watch?v=Vj9lM6iBo1U) | 讲面团知识，不是一道菜。 |
+| [如何发面](https://www.youtube.com/watch?v=r3ak-JxHdh0) | 讲发酵，没有一道菜的用量表。 |
+| [炒锅选购](https://www.youtube.com/watch?v=BaYhUKLXa4A) | 选锅，不是菜。 |
+| [炒锅选购 2](https://www.youtube.com/watch?v=StnCItPM7v8) | 选锅，不是菜。 |
+| [铁锅开锅和保养](https://www.youtube.com/watch?v=9xb0z5c_v6c) | 保养铁锅，不是菜。 |
+| [炒锅选购 3](https://www.youtube.com/watch?v=1PMasL_48rA) | 选锅，不是菜。 |
+| [小苏打和泡打粉的区别](https://www.youtube.com/watch?v=amdln95X4hs) | 讲两种粉的区别，不是一道菜。 |
+| [揉面技巧](https://www.youtube.com/watch?v=m6IstLiOT2M) | 讲手法，没有完整菜谱用量。 |
+| [如何买厨房刀](https://www.youtube.com/watch?v=G9lruCgeV8w) | 讲刀具，不是菜。 |
+| [铸铁锅翻新](https://www.youtube.com/watch?v=EM4GwZujNwQ) | 修锅，不是菜。 |
+| [小苏打和碱面的区别](https://www.youtube.com/watch?v=B8-4GHFjhDY) | 讲两种粉的区别，不是一道菜。 |
+| [蛋炒饭](https://www.youtube.com/watch?v=HC6bq-jkrJk) | 剩米饭、松子和盐都没有用量。 |
+| [炸鸡蛋](https://www.youtube.com/watch?v=5bnf8eZXWDI) | 鸡蛋没有个数，盐和胡椒没有用量。 |
+| [烤羊排](https://www.youtube.com/watch?v=DxMLu80eKmE) | 简介没有用量表。 |
+| [发绿豆芽](https://www.youtube.com/watch?v=0rUB1eau_to) | 绿豆有 100 克，水只写「和水」，韭菜和蚝油没有用量。 |
+| [茶叶蛋](https://www.youtube.com/watch?v=LNN9PigApFw) | 鸡蛋没有个数。 |
 
 ## 先不做
 
@@ -115,126 +174,65 @@
 
 | 视频 | 原因 |
 | --- | --- |
-| [自制黄油](https://www.youtube.com/watch?v=GBecgW3WSfc) | 重奶油约 1 公斤、白脱牛奶 60 克。是做原料，不是一道菜。 |
-| [马苏里拉奶酪](https://www.youtube.com/watch?v=ghZ2KkX5mcM) | 牛奶 4 升、柠檬酸 8 克等。是做原料。 |
-| [转化糖浆](https://www.youtube.com/watch?v=ijG7Yn96B-g) | 月饼皮直接用了 75 克成品糖浆，糖浆本身这次没有单独收。 |
-| [手工馄饨皮](https://www.youtube.com/watch?v=KXwMjZCuc98) | 只有皮：面粉 400 克、盐 2 克、水 210 克，没有馅。 |
+| [自制黄油](https://www.youtube.com/watch?v=GBecgW3WSfc) | 是做黄油，不是一道菜。用量在简介里。 |
+| [马苏里拉奶酪](https://www.youtube.com/watch?v=ghZ2KkX5mcM) | 是做奶酪，不是一道菜。 |
+| [转化糖浆](https://www.youtube.com/watch?v=ijG7Yn96B-g) | 月饼皮直接用了成品糖浆，糖浆本身这次没有单独收。 |
+| [手工馄饨皮](https://www.youtube.com/watch?v=KXwMjZCuc98) | 只有皮，没有馅。 |
 
 ## 下次优先
 
-这些简介已经打开，用量表基本齐全，这次没写进菜谱。
+这些简介已经打开，这次还没写成菜谱。有的用量齐全，有的还要再核对。
 
 | 视频 | 标题 |
 | --- | --- |
-| https://www.youtube.com/watch?v=_LMetZuXoeI | 摊煎饼 柔软而有韧性 卷菜也不会破 |
-| https://www.youtube.com/watch?v=Jcn-gbF7JyU | 饺子  西红柿牛肉馅 |
-| https://www.youtube.com/watch?v=See5pQpQhzQ | 红豆饼 Red Bean Paste Bread |
-| https://www.youtube.com/watch?v=Whexul2Zc4c | 绿豆糕 |
-| https://www.youtube.com/watch?v=VkgWeCxZfi4 | 沙琪玛  Saqima （Syrup and Egg Noodle Cake） |
-| https://www.youtube.com/watch?v=rFzYiNk1HpQ | 臊子面 |
-| https://www.youtube.com/watch?v=_edTKRGk38Y | 薄饼快速制作 Quick Flatbread |
-| https://www.youtube.com/watch?v=DEuyrQS5bK4 | 咸绿豆酥饼 Mung Bean Pastry  （素油版 / Vegetarian) |
-| https://www.youtube.com/watch?v=IUlJk8rgolE | 玉米饼 Corn Flatbread |
-| https://www.youtube.com/watch?v=qB7gPOgmLbc | 柳叶包  Leaf-shaped Buns |
-| https://www.youtube.com/watch?v=ObPVbZZcqho | 炒鸡肉丝 / 鸡肉片技巧  炒菜公式   Chicken Stir Fry |
-| https://www.youtube.com/watch?v=JLMVliKYshs | 手擀面 |
-| https://www.youtube.com/watch?v=DBEpw0WCL8s | 脆皮鸡 |
-| https://www.youtube.com/watch?v=AgBz3yupiE0 | 粽子包法 碱水红豆粽 Red Bean Paste Zongzi |
-| https://www.youtube.com/watch?v=rfPpPtUiBqQ | 家常葱油饼 |
-| https://www.youtube.com/watch?v=XYbeLXgCbQo | 简单手工面包  Easy Handmade Bread |
-| https://www.youtube.com/watch?v=mt_d0C4qejo | 甜甜圈 Nutella Stuffed Donuts |
-| https://www.youtube.com/watch?v=CXCpqEYIVNE | 手抓饼 |
-| https://www.youtube.com/watch?v=1054NgOW-pg | 葱油蒜香煎三文鱼 |
-| https://www.youtube.com/watch?v=OjfdhlW4aIk | 烧鸡 免油炸 水煮三黄鸡的技巧 |
-| https://www.youtube.com/watch?v=YVDFbWR_h5A | 鸡蛋灌饼 |
-| https://www.youtube.com/watch?v=4CvZGm2l3UM | 香酥牛肉饼  Niu Rou Bing （Extra Crispy Beef Patties） |
-| https://www.youtube.com/watch?v=j6QVg9I0BxE | 汉堡包 Cheeseburger 汉堡肉饼多汁的秘密 |
-| https://www.youtube.com/watch?v=ALUkX6d5I1w | 肉粽 香菇鸡肉粽 |
+| https://www.youtube.com/watch?v=ml3R3GqnmUQ | 馒头为什么塌陷 |
+| https://www.youtube.com/watch?v=1kejwmJ84Bk | 奶香月饼 Mooncakes |
+| https://www.youtube.com/watch?v=lRhN263_W_Y | 百财饺子 Fortune Dumplings |
+| https://www.youtube.com/watch?v=vWJywvoTjuM | 海鲜煎饼 Seafood Pancakes |
+| https://www.youtube.com/watch?v=OFPh8FynvjQ | 水盆羊肉 几块羊肉炖一大锅汤 全家都吃好 |
+| https://www.youtube.com/watch?v=hdRAjpu7RkY | 花生汤圆 Sweet Rice Balls |
+| https://www.youtube.com/watch?v=yXQgc2BPCfY | 滋卷 / 菜卷  Shrimp Vegetable Rolls |
+| https://www.youtube.com/watch?v=_K-TR-obPVg | 天妇罗  Shrimp Tempura |
+| https://www.youtube.com/watch?v=50vc67EXTwk | 葱油曲奇 Savory Butter Cookies 酥得掉渣 入口即化 还美的像花儿 |
+| https://www.youtube.com/watch?v=l5yLinsB0V0 | 土豆面包 Potato Bread |
+| https://www.youtube.com/watch?v=KAKIYOsSSxk | 凤梨酥 |
+| https://www.youtube.com/watch?v=fq0UVAUC-1s | 泡菜的做法 （水清 不长白膜） 记住这6个要点 |
+| https://www.youtube.com/watch?v=7oDOloEnt2M | 拨面鱼 一根筷子一个碗，做出北方最美味的面食 |
+| https://www.youtube.com/watch?v=0WTVjgDHQE0 | 香甜松软的早餐饼干 简单快捷 无需揉面 Cream Biscuits / Scones |
+| https://www.youtube.com/watch?v=m-os629kYS0 | 低温水浴牛排 Sous Vide Steak |
+| https://www.youtube.com/watch?v=27gs2JPmNiQ | 春卷皮 润饼皮 |
+| https://www.youtube.com/watch?v=kko5x0P0Cbg | 薄皮馅饼 Stuffed Flatbread |
+| https://www.youtube.com/watch?v=aFc_BgOmt8c | 甑糕 Jing-Gao |
+| https://www.youtube.com/watch?v=B0XOYIaMd4g | 虾仁蒸饺 Shrimp Dumplings |
+| https://www.youtube.com/watch?v=S-sZI6WGcR4 | 麻辣熏鸡腿 Spicy Smoked Chicken Legs |
+| https://www.youtube.com/watch?v=L36_cK7aRgk | 芝麻烧饼 Crispy Sesame Bread |
+| https://www.youtube.com/watch?v=9WtfiBmgFi4 | 奶油奶酪制作 Homemade Cream Cheese |
+| https://www.youtube.com/watch?v=Y0vcsMn_7LI | 地狱炸鸡翅 Ghost Pepper Wings |
+| https://www.youtube.com/watch?v=_UbDhNDraVQ | 超软蜂蜜面包 Soft Dinner Rolls |
+| https://www.youtube.com/watch?v=Ju9SdmO7tGA | 炒拉条子 Fried Hand Pulled Noodles |
+| https://www.youtube.com/watch?v=OxqFpN0-sHA | 丸子汤 |
+| https://www.youtube.com/watch?v=Exw7vHVWLbo | 丹麦吐司 Croissant Loaf |
+| https://www.youtube.com/watch?v=NVEPVd5EpIs | 酸黄瓜 无需泡菜引子，简单方法 7天就好 |
+| https://www.youtube.com/watch?v=fS7yzGb8q3g | 牛肉夹馍 (下） 坨坨馍的做法 |
+| https://www.youtube.com/watch?v=W2Da1cEGud4 | 炒凉粉  一个简单窍门 轻松制作完美凉粉 |
+| https://www.youtube.com/watch?v=GQGgW4isQvo | 天然酵母 Sourdough Starter |
+| https://www.youtube.com/watch?v=Tgupe9HrEtA | 贝果 Bagels |
+| https://www.youtube.com/watch?v=TK670K3LYZc | 豆沙酥饼 Red Bean Pastry |
+| https://www.youtube.com/watch?v=J_P2NNrhSM8 | 韭菜馅饼 |
+| https://www.youtube.com/watch?v=rxIS1rJ6M08 | 汤种面包 |
+| https://www.youtube.com/watch?v=5Q4HACvSNQI | 粉蒸牛肉 |
+| https://www.youtube.com/watch?v=ZIWXcUrm_KE | 香葱饼干 Scallion Biscuits |
+| https://www.youtube.com/watch?v=HFJLdRA8qRw | 西葫芦饼 Zucchini Pancakes |
+| https://www.youtube.com/watch?v=_ZIBOOZFdK4 | 鸡汤馄饨 |
+| https://www.youtube.com/watch?v=O3F3BmcL8sI | 蛋黄酱 /美乃滋 Mayonnaise 神奇就在眼前 液态油瞬间变固体 |
+| https://www.youtube.com/watch?v=VRR49IFR5LI | 土豆泥 Mashed Potatoes |
+| https://www.youtube.com/watch?v=azxukQgiap0 | 西安牛羊肉泡馍 （1）   腌糖蒜 |
+| https://www.youtube.com/watch?v=RVr0Do14_JA | 印度薄饼 Super Soft roti / Chapati |
+| https://www.youtube.com/watch?v=kS_e3Id4Tvc | 脆皮黄瓜 Crispy Cucumber Salad 调料用到的最少 奇妙的味觉组合让你食欲大开 |
+| https://www.youtube.com/watch?v=d7KyCdyUJ3U | 烤牛排骨 Oven Baked BBQ Beef Ribs |
 
 ## 还没打开简介
 
-下面这些还在播放量列表里，简介没逐条核对。没有用量就不收。
-
-- [切西瓜 三种方法 两分钟就学会](https://www.youtube.com/watch?v=doLKQ00rgg0)（699万次观看）
-- [发绿豆芽 Grow Mung Bean Sprouts 三个要点 一次成功](https://www.youtube.com/watch?v=0rUB1eau_to)（393万次观看）
-- [高筋粉, 中筋粉, 低筋粉区别 鲜为人知的知识点 解锁各类面食做法](https://www.youtube.com/watch?v=mmZURDPBj8s)（259万次观看）
-- [馒头为什么塌陷](https://www.youtube.com/watch?v=ml3R3GqnmUQ)（226万次观看）
-- [发面 烫面 死面 的区别和用途   面食基础](https://www.youtube.com/watch?v=Vj9lM6iBo1U)（224万次观看）
-- [如何发面 Dough Fermentation](https://www.youtube.com/watch?v=r3ak-JxHdh0)（212万次观看）
-- [炒锅选购（ 铝锅 铜锅 不锈钢锅）本来可以当厨神，结果毁在炒锅上了](https://www.youtube.com/watch?v=BaYhUKLXa4A)（189万次观看）
-- [炒锅选购-2 （玻璃锅 珐琅锅 不粘锅）不粘锅的涂层真的有毒吗？](https://www.youtube.com/watch?v=StnCItPM7v8)（179万次观看）
-- [铁锅开锅 铁锅翻新 和 铁锅保养](https://www.youtube.com/watch?v=9xb0z5c_v6c)（171万次观看）
-- [炒锅选购-3 铸铁锅 碳钢锅 中式炒锅 铁锅也可以无油煎鸡蛋](https://www.youtube.com/watch?v=1PMasL_48rA)（152万次观看）
-- [小苏打和泡打粉的区别 Baking Soda vs Baking Powder](https://www.youtube.com/watch?v=amdln95X4hs)（144万次观看）
-- [奶香月饼 Mooncakes](https://www.youtube.com/watch?v=1kejwmJ84Bk)（114万次观看）
-- [凉皮 Liangpi](https://www.youtube.com/watch?v=Ru8F4vesAUo)（113万次观看）
-- [揉面技巧 Dough Kneading Techniques](https://www.youtube.com/watch?v=m6IstLiOT2M)（113万次观看）
-- [百财饺子 Fortune Dumplings](https://www.youtube.com/watch?v=lRhN263_W_Y)（113万次观看）
-- [炸薯片 一块钱的土豆变一大盘脆薯片 再也不用买薯片了](https://www.youtube.com/watch?v=REul5ZIAW4g)（111万次观看）
-- [全麦面包 Whole Wheat Bread](https://www.youtube.com/watch?v=JKOxU2hBlfA)（108万次观看）
-- [海鲜煎饼 Seafood Pancakes](https://www.youtube.com/watch?v=vWJywvoTjuM)（108万次观看）
-- [水盆羊肉 几块羊肉炖一大锅汤 全家都吃好](https://www.youtube.com/watch?v=OFPh8FynvjQ)（107万次观看）
-- [花生汤圆 Sweet Rice Balls](https://www.youtube.com/watch?v=hdRAjpu7RkY)（106万次观看）
-- [姜撞奶 Ginger Milk Curd](https://www.youtube.com/watch?v=QIqGeRnLGKk)（104万次观看）
-- [滋卷 / 菜卷  Shrimp Vegetable Rolls](https://www.youtube.com/watch?v=yXQgc2BPCfY)（103万次观看）
-- [天妇罗  Shrimp Tempura](https://www.youtube.com/watch?v=_K-TR-obPVg)（103万次观看）
-- [葱油曲奇 Savory Butter Cookies 酥得掉渣 入口即化 还美的像花儿](https://www.youtube.com/watch?v=50vc67EXTwk)（99万次观看）
-- [土豆面包 Potato Bread](https://www.youtube.com/watch?v=l5yLinsB0V0)（99万次观看）
-- [凤梨酥](https://www.youtube.com/watch?v=KAKIYOsSSxk)（97万次观看）
-- [泡菜的做法 （水清 不长白膜） 记住这6个要点](https://www.youtube.com/watch?v=fq0UVAUC-1s)（96万次观看）
-- [红烧牛肉](https://www.youtube.com/watch?v=d31CCyGSGZA)（94万次观看）
-- [拨面鱼 一根筷子一个碗，做出北方最美味的面食](https://www.youtube.com/watch?v=7oDOloEnt2M)（93万次观看）
-- [铸铁锅翻新  Restore a Rusty Cast Iron Skillet](https://www.youtube.com/watch?v=EM4GwZujNwQ)（93万次观看）
-- [香甜松软的早餐饼干 简单快捷 无需揉面 Cream Biscuits / Scones](https://www.youtube.com/watch?v=0WTVjgDHQE0)（90万次观看）
-- [低温水浴牛排 Sous Vide Steak](https://www.youtube.com/watch?v=m-os629kYS0)（89万次观看）
-- [春卷皮 润饼皮](https://www.youtube.com/watch?v=27gs2JPmNiQ)（89万次观看）
-- [薄皮馅饼 Stuffed Flatbread](https://www.youtube.com/watch?v=kko5x0P0Cbg)（89万次观看）
-- [豆沙包 Bean Paste Buns](https://www.youtube.com/watch?v=C1desj-fb54)（88万次观看）
-- [甑糕 Jing-Gao](https://www.youtube.com/watch?v=aFc_BgOmt8c)（87万次观看）
-- [虾仁蒸饺 Shrimp Dumplings](https://www.youtube.com/watch?v=B0XOYIaMd4g)（86万次观看）
-- [麻辣熏鸡腿 Spicy Smoked Chicken Legs](https://www.youtube.com/watch?v=S-sZI6WGcR4)（86万次观看）
-- [刀具 如何正确购买厨房刀](https://www.youtube.com/watch?v=G9lruCgeV8w)（85万次观看）
-- [芝麻烧饼 Crispy Sesame Bread](https://www.youtube.com/watch?v=L36_cK7aRgk)（84万次观看）
-- [炸鸡蛋 一锅的热油 打一个生鸡蛋 顿时开了花](https://www.youtube.com/watch?v=5bnf8eZXWDI)（83万次观看）
-- [奶油奶酪制作 Homemade Cream Cheese](https://www.youtube.com/watch?v=9WtfiBmgFi4)（83万次观看）
-- [地狱炸鸡翅 Ghost Pepper Wings](https://www.youtube.com/watch?v=Y0vcsMn_7LI)（83万次观看）
-- [超软蜂蜜面包 Soft Dinner Rolls](https://www.youtube.com/watch?v=_UbDhNDraVQ)（82万次观看）
-- [烧茄子 Eggplant Stir Fry](https://www.youtube.com/watch?v=A9cge3T2Fkg)（81万次观看）
-- [蛋炒饭 Egg Fried Rice 烹饪基础系列 （1）](https://www.youtube.com/watch?v=HC6bq-jkrJk)（81万次观看）
-- [炒拉条子 Fried Hand Pulled Noodles](https://www.youtube.com/watch?v=Ju9SdmO7tGA)（80万次观看）
-- [丸子汤](https://www.youtube.com/watch?v=OxqFpN0-sHA)（80万次观看）
-- [烤羊排](https://www.youtube.com/watch?v=DxMLu80eKmE)（79万次观看）
-- [小苏打和食用碱面的区别 Baking Soda vs Soda Ash](https://www.youtube.com/watch?v=B8-4GHFjhDY)（79万次观看）
-- [丹麦吐司 Croissant Loaf](https://www.youtube.com/watch?v=Exw7vHVWLbo)（78万次观看）
-- [酸奶 Thick Yogurt](https://www.youtube.com/watch?v=CazNUR3bK3s)（78万次观看）
-- [酸黄瓜 无需泡菜引子，简单方法 7天就好](https://www.youtube.com/watch?v=NVEPVd5EpIs)（78万次观看）
-- [牛肉夹馍 (下） 坨坨馍的做法](https://www.youtube.com/watch?v=fS7yzGb8q3g)（78万次观看）
-- [炒凉粉  一个简单窍门 轻松制作完美凉粉](https://www.youtube.com/watch?v=W2Da1cEGud4)（75万次观看）
-- [油泼辣子 Chili Oil](https://www.youtube.com/watch?v=qAA8jA5Nu3M)（75万次观看）
-- [红烧小羊腿 Braised Lamb Shanks](https://www.youtube.com/watch?v=PoAS6vNm2e4)（75万次观看）
-- [天然酵母 Sourdough Starter](https://www.youtube.com/watch?v=GQGgW4isQvo)（75万次观看）
-- [水晶牛肉冻](https://www.youtube.com/watch?v=0FouGA9yJqQ)（75万次观看）
-- [红焖羊肉 Braised Lamb](https://www.youtube.com/watch?v=uelEUHAswIw)（74万次观看）
-- [贝果 Bagels](https://www.youtube.com/watch?v=Tgupe9HrEtA)（73万次观看）
-- [豆沙酥饼 Red Bean Pastry](https://www.youtube.com/watch?v=TK670K3LYZc)（73万次观看）
-- [小炒茄子](https://www.youtube.com/watch?v=m9d-1QqbCOU)（73万次观看）
-- [韭菜馅饼](https://www.youtube.com/watch?v=J_P2NNrhSM8)（72万次观看）
-- [焖烧牛排骨 Braised Beef Ribs](https://www.youtube.com/watch?v=qNXLN--WeYk)（71万次观看）
-- [汤种面包](https://www.youtube.com/watch?v=rxIS1rJ6M08)（71万次观看）
-- [粉蒸牛肉](https://www.youtube.com/watch?v=5Q4HACvSNQI)（70万次观看）
-- [香葱饼干 Scallion Biscuits](https://www.youtube.com/watch?v=ZIWXcUrm_KE)（70万次观看）
-- [西葫芦饼 Zucchini Pancakes](https://www.youtube.com/watch?v=HFJLdRA8qRw)（69万次观看）
-- [鸡汤馄饨](https://www.youtube.com/watch?v=_ZIBOOZFdK4)（69万次观看）
-- [酱油炒饭 Soy Sauce Fried Rice](https://www.youtube.com/watch?v=e_s8xMEfseo)（69万次观看）
-- [蛋黄酱 /美乃滋 Mayonnaise 神奇就在眼前 液态油瞬间变固体](https://www.youtube.com/watch?v=O3F3BmcL8sI)（68万次观看）
-- [咖喱羊肉 Curry Lamb](https://www.youtube.com/watch?v=z1Ywh2a8EWs)（66万次观看）
-- [土豆泥 Mashed Potatoes](https://www.youtube.com/watch?v=VRR49IFR5LI)（66万次观看）
-- [蒜蓉西兰花  Garlic Broccoli](https://www.youtube.com/watch?v=T9ujysGFgYw)（64万次观看）
-- [西安牛羊肉泡馍 （1）   腌糖蒜](https://www.youtube.com/watch?v=azxukQgiap0)（64万次观看）
-- [印度薄饼 Super Soft roti / Chapati](https://www.youtube.com/watch?v=RVr0Do14_JA)（64万次观看）
-- [脆皮黄瓜 Crispy Cucumber Salad 调料用到的最少 奇妙的味觉组合让你食欲大开](https://www.youtube.com/watch?v=kS_e3Id4Tvc)（63万次观看）
-- [烤牛排骨 Oven Baked BBQ Beef Ribs](https://www.youtube.com/watch?v=d7KyCdyUJ3U)（63万次观看）
-- [茶叶蛋](https://www.youtube.com/watch?v=LNN9PigApFw)（63万次观看）
 - [红烧带鱼 炒糖色的方法](https://www.youtube.com/watch?v=dPmTItb2jr0)（63万次观看）
 - [手抓饭](https://www.youtube.com/watch?v=2VRRTq7FhEA)（62万次观看）
 - [烙的是什么饼 手法太神奇了](https://www.youtube.com/watch?v=S_b8FgKy7Ug)（62万次观看）
@@ -398,6 +396,7 @@
 - 只写了勺、杯、个的，就保留她的单位，不换成克。
 - 「不到 1 克」又写了 1/8 小勺的，用 1/8 小勺。
 - 她写「适量」或根本没写数量的，菜谱里也是适量，不补一个数。
-- 番茄肉酱意面的牛肉，中文简介是每份 60 克，英文是 50 克，采用中文。酱料按她写的「每一份」乘成两人份，好和 170 克面条对齐。
+- 番茄肉酱意面的牛肉，中文简介是每份 60 克，英文是 50 克，采用中文。
+- 酱油炒饭的虾仁，中文是 400 克，英文是 200 克，采用中文。
 - 裤带面的浇头她按「每碗」写，三碗面就乘三。
 

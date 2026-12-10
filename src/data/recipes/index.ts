@@ -75,6 +75,49 @@ import { keSong } from './ke-song';
 import { tuDouBing } from './tu-dou-bing';
 import { shaoNiuWei } from './shao-niu-wei';
 
+import { tanJianBing } from './tan-jian-bing';
+import { xiHongShiNiuJiao } from './xi-hong-shi-niu-jiao';
+import { hongDouBing } from './hong-dou-bing';
+import { lvDouGao } from './lv-dou-gao';
+import { shaQiMa } from './sha-qi-ma';
+import { saoZiMian } from './sao-zi-mian';
+import { boBing } from './bo-bing';
+import { xianLvDouSuBing } from './xian-lv-dou-su-bing';
+import { yuMiBing } from './yu-mi-bing';
+import { liuYeBao } from './liu-ye-bao';
+import { moGuJiPian } from './mo-gu-ji-pian';
+import { shouGanMian } from './shou-gan-mian';
+import { cuiPiJi } from './cui-pi-ji';
+import { jianShuiHongDouZong } from './jian-shui-hong-dou-zong';
+import { jiaChangCongYouBing } from './jia-chang-cong-you-bing';
+import { wuDanNaiTuSi } from './wu-dan-nai-tu-si';
+import { tianTianQuan } from './tian-tian-quan';
+import { shouZhuaBing } from './shou-zhua-bing';
+import { jianSanWenYu } from './jian-san-wen-yu';
+import { shaoJi } from './shao-ji';
+import { jiDanGuanBing } from './ji-dan-guan-bing';
+import { xiangSuNiuRouBing } from './xiang-su-niu-rou-bing';
+import { hanBaoRouBing } from './han-bao-rou-bing';
+import { xiangGuJiZong } from './xiang-gu-ji-zong';
+import { hongShaoNiuRou } from './hong-shao-niu-rou';
+import { shaoQieZi } from './shao-qie-zi';
+import { jiangYouChaoFan } from './jiang-you-chao-fan';
+import { gaLiYangRou } from './ga-li-yang-rou';
+import { hongShaoYangTui } from './hong-shao-yang-tui';
+import { jiangZhuangNai } from './jiang-zhuang-nai';
+import { douShaBao } from './dou-sha-bao';
+import { youPoLaZi } from './you-po-la-zi';
+import { liangPi } from './liang-pi';
+import { quanMaiMianBao } from './quan-mai-mian-bao';
+
+import { menShaoNiuPaiGu } from './men-shao-niu-pai-gu';
+import { hongMenYangRou } from './hong-men-yang-rou';
+import { xiaoChaoQieZi } from './xiao-chao-qie-zi';
+import { suanRongXiLanHua } from './suan-rong-xi-lan-hua';
+import { suanNai } from './suan-nai';
+import { shuiJingNiuRou } from './shui-jing-niu-rou';
+import { zhaShuPian } from './zha-shu-pian';
+
 /**
  * 内置菜谱登记在这里。
  * 新菜：新增一个文件，再把导出来的对象放进这个数组。
@@ -154,7 +197,48 @@ export const builtinRecipes: readonly Recipe[] = [
   faGun,
   keSong,
   tuDouBing,
-  shaoNiuWei,
+  shaoNiuWei,  tanJianBing,
+  xiHongShiNiuJiao,
+  hongDouBing,
+  lvDouGao,
+  shaQiMa,
+  saoZiMian,
+  boBing,
+  xianLvDouSuBing,
+  yuMiBing,
+  liuYeBao,
+  moGuJiPian,
+  shouGanMian,
+  cuiPiJi,
+  jianShuiHongDouZong,
+  jiaChangCongYouBing,
+  wuDanNaiTuSi,
+  tianTianQuan,
+  shouZhuaBing,
+  jianSanWenYu,
+  shaoJi,
+  jiDanGuanBing,
+  xiangSuNiuRouBing,
+  hanBaoRouBing,
+  xiangGuJiZong,
+  hongShaoNiuRou,
+  shaoQieZi,
+  jiangYouChaoFan,
+  gaLiYangRou,
+  hongShaoYangTui,
+  jiangZhuangNai,
+  douShaBao,
+  youPoLaZi,
+  liangPi,
+  quanMaiMianBao,
+  menShaoNiuPaiGu,
+  hongMenYangRou,
+  xiaoChaoQieZi,
+  suanRongXiLanHua,
+  suanNai,
+  shuiJingNiuRou,
+  zhaShuPian,
+
 ];
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

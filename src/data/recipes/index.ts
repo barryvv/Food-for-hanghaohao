@@ -1,11 +1,161 @@
 import type { Recipe } from '../types';
 import { youPoMian } from './you-po-mian';
+import { zhaYouTiao } from './zha-you-tiao';
+import { niuNaiTuSi } from './niu-nai-tu-si';
+import { jianNiuPai } from './jian-niu-pai';
+import { liangBanQieZi } from './liang-ban-qie-zi';
+import { niuRouXianBing } from './niu-rou-xian-bing';
+import { qingRuLaoDanGao } from './qing-ru-lao-dan-gao';
+import { shouGanRouSaoMian } from './shou-gan-rou-sao-mian';
+import { qiFengDanGao } from './qi-feng-dan-gao';
+import { jiangNiuRou } from './jiang-niu-rou';
+import { riShiQingRuLao } from './ri-shi-qing-ru-lao';
+import { guanTangBao } from './guan-tang-bao';
+import { zhengManTou } from './zheng-man-tou';
+import { chunBing } from './chun-bing';
+import { maTuan } from './ma-tuan';
+import { paiHuangGua } from './pai-huang-gua';
+import { jiDanBing } from './ji-dan-bing';
+import { shuiJianBao } from './shui-jian-bao';
+import { jianTuDou } from './jian-tu-dou';
+import { danGaoJuan } from './dan-gao-juan';
+import { zhaJiPai } from './zha-ji-pai';
+import { suanXiangMianBao } from './suan-xiang-mian-bao';
+import { congYouBing } from './cong-you-bing';
+import { zhiMaTangYuan } from './zhi-ma-tang-yuan';
+import { qiaoKeLiQiFeng } from './qiao-ke-li-qi-feng';
+import { kuDaiMian } from './ku-dai-mian';
+import { huaJuan } from './hua-juan';
+import { piTaBing } from './pi-ta-bing';
+import { luoBoSiBing } from './luo-bo-si-bing';
+import { kaoYu } from './kao-yu';
+import { piSa } from './pi-sa';
+import { guangShiYueBing } from './guang-shi-yue-bing';
+import { zhengJiDanGeng } from './zheng-ji-dan-geng';
+import { kaoJiChi } from './kao-ji-chi';
+import { congYouSuBing } from './cong-you-su-bing';
+import { zhaMaYe } from './zha-ma-ye';
+import { boCaiMian } from './bo-cai-mian';
+import { xiaoCanBao } from './xiao-can-bao';
+import { jiDanGao } from './ji-dan-gao';
+import { shuFuLei } from './shu-fu-lei';
+import { zaoMo } from './zao-mo';
+import { wuRenYueBing } from './wu-ren-yue-bing';
+import { yinDuKaoBing } from './yin-du-kao-bing';
+import { panSiBing } from './pan-si-bing';
+import { yanSuJi } from './yan-su-ji';
+import { qingJiaoNiuRou } from './qing-jiao-niu-rou';
+import { zhaYuPai } from './zha-yu-pai';
+import { jiuCaiHeZi } from './jiu-cai-he-zi';
+import { bingPiYueBing } from './bing-pi-yue-bing';
+import { jiaoTangBuDing } from './jiao-tang-bu-ding';
+import { jianBingGuoZi } from './jian-bing-guo-zi';
+import { jianBao } from './jian-bao';
+import { liangFen } from './liang-fen';
+import { xiaRenYiMian } from './xia-ren-yi-mian';
+import { zhengMiDanGao } from './zheng-mi-dan-gao';
+import { shaoNanGua } from './shao-nan-gua';
+import { xiangJiaoDanGao } from './xiang-jiao-dan-gao';
+import { suanLaTuDouSi } from './suan-la-tu-dou-si';
+import { zaoCanJiDanBing } from './zao-can-ji-dan-bing';
+import { hongDouSha } from './hong-dou-sha';
+import { congYouDaBing } from './cong-you-da-bing';
+import { kaoJi } from './kao-ji';
+import { fanQieChaoDan } from './fan-qie-chao-dan';
+import { yangRouShuiJiao } from './yang-rou-shui-jiao';
+import { jiRouJianJiao } from './ji-rou-jian-jiao';
+import { danHuangSu } from './dan-huang-su';
+import { puShiDanTa } from './pu-shi-dan-ta';
+import { xiangCaoBingQiLin } from './xiang-cao-bing-qi-lin';
+import { qianCengRouBing } from './qian-ceng-rou-bing';
+import { suanBaiCai } from './suan-bai-cai';
+import { fanQieRouJiangYiMian } from './fan-qie-rou-jiang-yi-mian';
+import { faGun } from './fa-gun';
+import { keSong } from './ke-song';
+import { tuDouBing } from './tu-dou-bing';
+import { shaoNiuWei } from './shao-niu-wei';
 
 /**
  * 内置菜谱登记在这里。
  * 新菜：新增一个文件，再把导出来的对象放进这个数组。
  */
-export const builtinRecipes: readonly Recipe[] = [youPoMian];
+export const builtinRecipes: readonly Recipe[] = [
+  youPoMian,
+  zhaYouTiao,
+  niuNaiTuSi,
+  jianNiuPai,
+  liangBanQieZi,
+  niuRouXianBing,
+  qingRuLaoDanGao,
+  shouGanRouSaoMian,
+  qiFengDanGao,
+  jiangNiuRou,
+  riShiQingRuLao,
+  guanTangBao,
+  zhengManTou,
+  chunBing,
+  maTuan,
+  paiHuangGua,
+  jiDanBing,
+  shuiJianBao,
+  jianTuDou,
+  danGaoJuan,
+  zhaJiPai,
+  suanXiangMianBao,
+  congYouBing,
+  zhiMaTangYuan,
+  qiaoKeLiQiFeng,
+  kuDaiMian,
+  huaJuan,
+  piTaBing,
+  luoBoSiBing,
+  kaoYu,
+  piSa,
+  guangShiYueBing,
+  zhengJiDanGeng,
+  kaoJiChi,
+  congYouSuBing,
+  zhaMaYe,
+  boCaiMian,
+  xiaoCanBao,
+  jiDanGao,
+  shuFuLei,
+  zaoMo,
+  wuRenYueBing,
+  yinDuKaoBing,
+  panSiBing,
+  yanSuJi,
+  qingJiaoNiuRou,
+  zhaYuPai,
+  jiuCaiHeZi,
+  bingPiYueBing,
+  jiaoTangBuDing,
+  jianBingGuoZi,
+  jianBao,
+  liangFen,
+  xiaRenYiMian,
+  zhengMiDanGao,
+  shaoNanGua,
+  xiangJiaoDanGao,
+  suanLaTuDouSi,
+  zaoCanJiDanBing,
+  hongDouSha,
+  congYouDaBing,
+  kaoJi,
+  fanQieChaoDan,
+  yangRouShuiJiao,
+  jiRouJianJiao,
+  danHuangSu,
+  puShiDanTa,
+  xiangCaoBingQiLin,
+  qianCengRouBing,
+  suanBaiCai,
+  fanQieRouJiangYiMian,
+  faGun,
+  keSong,
+  tuDouBing,
+  shaoNiuWei,
+];
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -43,3 +193,4 @@ function assertBuiltin(recipes: readonly Recipe[]) {
 assertBuiltin(builtinRecipes);
 
 export type { Recipe } from '../types';
+

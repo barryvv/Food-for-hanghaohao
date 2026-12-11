@@ -183,6 +183,41 @@ import { hanBaoMianBao } from './han-bao-mian-bao';
 import { yuMiKaoBing } from './yu-mi-kao-bing';
 import { keLiBing } from './ke-li-bing';
 
+import { suanXiangXiaLiangMian } from './suan-xiang-xia-liang-mian';
+import { jiaMoNiuRou } from './jia-mo-niu-rou';
+import { xiAnLaNiuRou } from './xi-an-la-niu-rou';
+import { niuRouJianJiao } from './niu-rou-jian-jiao';
+import { tangXinJiDan } from './tang-xin-ji-dan';
+import { jiSiLiangMian } from './ji-si-liang-mian';
+import { suWuXianShuiJiao } from './su-wu-xian-shui-jiao';
+import { liangBanLianOu } from './liang-ban-lian-ou';
+import { wanNengMianTuan } from './wan-neng-mian-tuan';
+import { laoShaoBing } from './lao-shao-bing';
+import { fanQieTuDouTang } from './fan-qie-tu-dou-tang';
+import { daoXiaoMian } from './dao-xiao-mian';
+import { suanRongXiaRen } from './suan-rong-xia-ren';
+import { hongShaoNiuZiGu } from './hong-shao-niu-zi-gu';
+import { maLaNiuRouGan } from './ma-la-niu-rou-gan';
+import { zhaSanZi } from './zha-san-zi';
+import { suanZhongMianBao } from './suan-zhong-mian-bao';
+import { laoTang } from './lao-tang';
+import { naBuLeSiPiSa } from './na-bu-le-si-pi-sa';
+import { huaFuShuPian } from './hua-fu-shu-pian';
+import { jiDanGuanBing2 } from './ji-dan-guan-bing-2';
+import { yinDuNaiCha } from './yin-du-nai-cha';
+import { zhaSuanCai } from './zha-suan-cai';
+import { kaoYangTui } from './kao-yang-tui';
+import { ziMiZong } from './zi-mi-zong';
+import { quanMaiTuSi } from './quan-mai-tu-si';
+import { chaoCuiShuTiao } from './chao-cui-shu-tiao';
+import { yangCongQuan } from './yang-cong-quan';
+import { huaShengTang } from './hua-sheng-tang';
+
+import { jiDanGuanBingBan } from './ji-dan-guan-bing-ban';
+import { ziShuBing } from './zi-shu-bing';
+import { dongNingMengCha } from './dong-ning-meng-cha';
+import { shuiYuSanWenYu } from './shui-yu-san-wen-yu';
+
 /**
  * 内置菜谱登记在这里。
  * 新菜：新增一个文件，再把导出来的对象放进这个数组。
@@ -368,6 +403,41 @@ export const builtinRecipes: readonly Recipe[] = [
   hanBaoMianBao,
   yuMiKaoBing,
   keLiBing,
+
+  suanXiangXiaLiangMian,
+  jiaMoNiuRou,
+  xiAnLaNiuRou,
+  niuRouJianJiao,
+  tangXinJiDan,
+  jiSiLiangMian,
+  suWuXianShuiJiao,
+  liangBanLianOu,
+  wanNengMianTuan,
+  laoShaoBing,
+  fanQieTuDouTang,
+  daoXiaoMian,
+  suanRongXiaRen,
+  hongShaoNiuZiGu,
+  maLaNiuRouGan,
+  zhaSanZi,
+  suanZhongMianBao,
+  laoTang,
+  naBuLeSiPiSa,
+  huaFuShuPian,
+  jiDanGuanBing2,
+  yinDuNaiCha,
+  zhaSuanCai,
+  kaoYangTui,
+  ziMiZong,
+  quanMaiTuSi,
+  chaoCuiShuTiao,
+  yangCongQuan,
+  huaShengTang,
+
+  jiDanGuanBingBan,
+  ziShuBing,
+  dongNingMengCha,
+  shuiYuSanWenYu,
 
 ];
 

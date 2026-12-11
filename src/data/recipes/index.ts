@@ -159,6 +159,30 @@ import { cuiPiHuangGua } from './cui-pi-huang-gua';
 import { kaoNiuPaiGu } from './kao-niu-pai-gu';
 import { beiGuo } from './bei-guo';
 
+import { hongShaoDaiYu } from './hong-shao-dai-yu';
+import { shouZhuaFan } from './shou-zhua-fan';
+import { ruanBing } from './ruan-bing';
+import { xiangLaTuDou } from './xiang-la-tu-dou';
+import { yuTangHuoGuo } from './yu-tang-huo-guo';
+import { qiaoKeLiBingQiLin } from './qiao-ke-li-bing-qi-lin';
+import { maJiangLiangPi } from './ma-jiang-liang-pi';
+import { kaiKouXiao } from './kai-kou-xiao';
+import { baSiDiGua } from './ba-si-di-gua';
+import { ziRanNiuRou } from './zi-ran-niu-rou';
+import { liangMian } from './liang-mian';
+import { zhaShuTiao } from './zha-shu-tiao';
+
+import { xiaoLongBao } from './xiao-long-bao';
+import { zhongNaiLaoDanGao } from './zhong-nai-lao-dan-gao';
+import { xiangSuLaJiao } from './xiang-su-la-jiao';
+import { yueYaBing } from './yue-ya-bing';
+import { songBing } from './song-bing';
+import { xiuQiuMianBao } from './xiu-qiu-mian-bao';
+import { niuJinDong } from './niu-jin-dong';
+import { hanBaoMianBao } from './han-bao-mian-bao';
+import { yuMiKaoBing } from './yu-mi-kao-bing';
+import { keLiBing } from './ke-li-bing';
+
 /**
  * 内置菜谱登记在这里。
  * 新菜：新增一个文件，再把导出来的对象放进这个数组。
@@ -320,6 +344,30 @@ export const builtinRecipes: readonly Recipe[] = [
   cuiPiHuangGua,
   kaoNiuPaiGu,
   beiGuo,
+
+  hongShaoDaiYu,
+  shouZhuaFan,
+  ruanBing,
+  xiangLaTuDou,
+  yuTangHuoGuo,
+  qiaoKeLiBingQiLin,
+  maJiangLiangPi,
+  kaiKouXiao,
+  baSiDiGua,
+  ziRanNiuRou,
+  liangMian,
+  zhaShuTiao,
+
+  xiaoLongBao,
+  zhongNaiLaoDanGao,
+  xiangSuLaJiao,
+  yueYaBing,
+  songBing,
+  xiuQiuMianBao,
+  niuJinDong,
+  hanBaoMianBao,
+  yuMiKaoBing,
+  keLiBing,
 
 ];
 

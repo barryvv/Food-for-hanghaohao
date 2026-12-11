@@ -218,6 +218,84 @@ import { ziShuBing } from './zi-shu-bing';
 import { dongNingMengCha } from './dong-ning-meng-cha';
 import { shuiYuSanWenYu } from './shui-yu-san-wen-yu';
 
+import { jiangShuiYuYu } from './jiang-shui-yu-yu';
+import { suanDouRouMo } from './suan-dou-rou-mo';
+import { mianBingJiuCaiHe } from './mian-bing-jiu-cai-he';
+import { changShouMian } from './chang-shou-mian';
+import { tuDouShaLa } from './tu-dou-sha-la';
+import { maHua } from './ma-hua';
+import { jianYiYouPoLaZi } from './jian-yi-you-po-la-zi';
+import { xiaRenChaoMian } from './xia-ren-chao-mian';
+import { liangPiMianJin } from './liang-pi-mian-jin';
+import { liangBanTuDouSi } from './liang-ban-tu-dou-si';
+import { zhaShuJiao } from './zha-shu-jiao';
+import { bingHuaJianJiao } from './bing-hua-jian-jiao';
+import { qinZhenMiPi } from './qin-zhen-mi-pi';
+import { youPoCheMian } from './you-po-che-mian';
+import { shouGongYiMian } from './shou-gong-yi-mian';
+import { rouWanHuLaTang } from './rou-wan-hu-la-tang';
+import { wanDouLiangFen } from './wan-dou-liang-fen';
+import { geDaTang } from './ge-da-tang';
+import { xiaRouDaHunTun } from './xia-rou-da-hun-tun';
+import { maJiangShaoBing } from './ma-jiang-shao-bing';
+import { mangGuoMaoJinJuan } from './mang-guo-mao-jin-juan';
+import { jiangHuangGua } from './jiang-huang-gua';
+import { congBaoYangRou } from './cong-bao-yang-rou';
+import { danJuan } from './dan-juan';
+import { maiFan } from './mai-fan';
+import { kaLiJiao } from './ka-li-jiao';
+import { baoJianBing } from './bao-jian-bing';
+import { xiHongShiJianBing } from './xi-hong-shi-jian-bing';
+import { miDouJianJiaoZong } from './mi-dou-jian-jiao-zong';
+import { shuiZhuJiXiong } from './shui-zhu-ji-xiong';
+import { guanDanYouTiao } from './guan-dan-you-tiao';
+import { tangCuQieZi } from './tang-cu-qie-zi';
+import { suanCaiChaoFan } from './suan-cai-chao-fan';
+import { niuRouPaoMo } from './niu-rou-pao-mo';
+import { zhaJiHanBao } from './zha-ji-han-bao';
+import { suanCaiDunNiuWei } from './suan-cai-dun-niu-wei';
+import { congYouFoKaXia } from './cong-you-fo-ka-xia';
+import { luZhiLiangFen } from './lu-zhi-liang-fen';
+import { xingRenBingGan } from './xing-ren-bing-gan';
+import { shouCanBing } from './shou-can-bing';
+import { kongXinCongYouBing } from './kong-xin-cong-you-bing';
+import { jiangShuiMian } from './jiang-shui-mian';
+import { yanZhuHuaSheng } from './yan-zhu-hua-sheng';
+import { taoSu } from './tao-su';
+import { cuoMaShi } from './cuo-ma-shi';
+import { xiShuTiao } from './xi-shu-tiao';
+import { tuDouSiBing } from './tu-dou-si-bing';
+import { laHaiXianMian } from './la-hai-xian-mian';
+import { youMenJi } from './you-men-ji';
+import { yangPai } from './yang-pai';
+import { fengMiLiangZong } from './feng-mi-liang-zong';
+import { zaoMoHu } from './zao-mo-hu';
+import { jieCaiChaoHuangDou } from './jie-cai-chao-huang-dou';
+import { fenSeNaiCha } from './fen-se-nai-cha';
+import { niuGuTang } from './niu-gu-tang';
+import { jianYiZengGao } from './jian-yi-zeng-gao';
+import { niuRouMianManDun } from './niu-rou-mian-man-dun';
+import { liangBanNiuRou } from './liang-ban-niu-rou';
+import { zhaYuLiu } from './zha-yu-liu';
+import { huaYuanMianBao } from './hua-yuan-mian-bao';
+import { shuanNiuDu } from './shuan-niu-du';
+import { youCha } from './you-cha';
+import { jianJiaoChaoJiDan } from './jian-jiao-chao-ji-dan';
+import { moYuJiaoZi } from './mo-yu-jiao-zi';
+import { yangRouDunDou } from './yang-rou-dun-dou';
+import { liangPiCu } from './liang-pi-cu';
+
+import { tuDouLaoBing } from './tu-dou-lao-bing';
+import { chaoBing } from './chao-bing';
+import { liangBanLuoBo } from './liang-ban-luo-bo';
+import { baoMiHua } from './bao-mi-hua';
+import { hongShuShuTiao } from './hong-shu-shu-tiao';
+import { qiShanYouPoLaZi } from './qi-shan-you-po-la-zi';
+import { qingZhengYu } from './qing-zheng-yu';
+import { qiaoKeLiQuQi } from './qiao-ke-li-qu-qi';
+import { ziZhiSuanNai } from './zi-zhi-suan-nai';
+import { xiangGuDunChunJi } from './xiang-gu-dun-chun-ji';
+
 /**
  * 内置菜谱登记在这里。
  * 新菜：新增一个文件，再把导出来的对象放进这个数组。
@@ -438,6 +516,84 @@ export const builtinRecipes: readonly Recipe[] = [
   ziShuBing,
   dongNingMengCha,
   shuiYuSanWenYu,
+
+  jiangShuiYuYu,
+  suanDouRouMo,
+  mianBingJiuCaiHe,
+  changShouMian,
+  tuDouShaLa,
+  maHua,
+  jianYiYouPoLaZi,
+  xiaRenChaoMian,
+  liangPiMianJin,
+  liangBanTuDouSi,
+  zhaShuJiao,
+  bingHuaJianJiao,
+  qinZhenMiPi,
+  youPoCheMian,
+  shouGongYiMian,
+  rouWanHuLaTang,
+  wanDouLiangFen,
+  geDaTang,
+  xiaRouDaHunTun,
+  maJiangShaoBing,
+  mangGuoMaoJinJuan,
+  jiangHuangGua,
+  congBaoYangRou,
+  danJuan,
+  maiFan,
+  kaLiJiao,
+  baoJianBing,
+  xiHongShiJianBing,
+  miDouJianJiaoZong,
+  shuiZhuJiXiong,
+  guanDanYouTiao,
+  tangCuQieZi,
+  suanCaiChaoFan,
+  niuRouPaoMo,
+  zhaJiHanBao,
+  suanCaiDunNiuWei,
+  congYouFoKaXia,
+  luZhiLiangFen,
+  xingRenBingGan,
+  shouCanBing,
+  kongXinCongYouBing,
+  jiangShuiMian,
+  yanZhuHuaSheng,
+  taoSu,
+  cuoMaShi,
+  xiShuTiao,
+  tuDouSiBing,
+  laHaiXianMian,
+  youMenJi,
+  yangPai,
+  fengMiLiangZong,
+  zaoMoHu,
+  jieCaiChaoHuangDou,
+  fenSeNaiCha,
+  niuGuTang,
+  jianYiZengGao,
+  niuRouMianManDun,
+  liangBanNiuRou,
+  zhaYuLiu,
+  huaYuanMianBao,
+  shuanNiuDu,
+  youCha,
+  jianJiaoChaoJiDan,
+  moYuJiaoZi,
+  yangRouDunDou,
+  liangPiCu,
+
+  tuDouLaoBing,
+  chaoBing,
+  liangBanLuoBo,
+  baoMiHua,
+  hongShuShuTiao,
+  qiShanYouPoLaZi,
+  qingZhengYu,
+  qiaoKeLiQuQi,
+  ziZhiSuanNai,
+  xiangGuDunChunJi,
 
 ];
 

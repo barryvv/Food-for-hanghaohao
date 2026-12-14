@@ -44,8 +44,9 @@ export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
               </View>
             ) : null}
           </View>
-          <AppText variant="small" tone="secondary">
+          <AppText variant="small" tone="secondary" numberOfLines={1}>
             {recipe.category}
+            {recipe.source?.author ? ` · ${recipe.source.author}` : ''}
           </AppText>
           <AppText variant="small">
             {formatDuration(recipe.totalMinutes, recipe.timeApproximate)} · {recipe.servings} 人份

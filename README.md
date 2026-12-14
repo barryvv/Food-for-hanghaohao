@@ -47,7 +47,7 @@ eas build --profile production --platform all
 
 ## 菜谱存在哪
 
-- 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。第一道是 `you-po-mian.ts`（油泼面）。
+- 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。含油泼面等中式、小高姐系列，以及「西餐」分类下的家常西餐（`xi-shi-*.ts`）。
 - 在 App 里添加或改编的菜：存在这台设备的本地存储里（AsyncStorage，键名 `jiachang.userRecipes.v1`），不会写回仓库。换手机、卸载或清掉数据就会没了。想一直留着，就把它写成上面的文件。
 
 打开菜单时，两类菜会合在一起。自己的菜排在前面，并标着「我的」。如果本地有一道菜用了和内置菜相同的 id，以本地这份为准。
@@ -84,7 +84,7 @@ amount: { quantity: [165, 170], unit: 'g' }
 | --- | --- |
 | `id` | 稳定 id。内置菜用小写英文和短横线。 |
 | `name` | 菜名。 |
-| `category` | 菜单上的分类，例如「面食」。 |
+| `category` | 菜单上的分类，例如「面食」「西餐」。菜单芯片会把「西餐」等常用类排在前面，也可按 `source.author`（如小高姐）筛选。 |
 | `servings` | 这些食材对应的人份。 |
 | `totalMinutes` | 总用时，分钟，含醒发、等待。油泼面是 105。 |
 | `activeMinutes` | 动手时间，分钟。不能比总用时长。 |

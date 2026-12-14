@@ -47,10 +47,21 @@ eas build --profile production --platform all
 
 ## 菜谱存在哪
 
-- 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。第一道是 `you-po-mian.ts`（油泼面）。
+- 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。含油泼面等中式、小高姐系列，以及「西餐」分类下的家常西餐（`xi-shi-*.ts`）。
 - 在 App 里添加或改编的菜：存在这台设备的本地存储里（AsyncStorage，键名 `jiachang.userRecipes.v1`），不会写回仓库。换手机、卸载或清掉数据就会没了。想一直留着，就把它写成上面的文件。
 
 打开菜单时，两类菜会合在一起。自己的菜排在前面，并标着「我的」。如果本地有一道菜用了和内置菜相同的 id，以本地这份为准。
+
+## 家庭点菜
+
+底部有两个页签：菜单和日程。
+
+- 设置里添加家人（名字、表情、颜色）。
+- 菜单卡片或菜谱页的「点菜」把这道菜放进某一天的早餐、午餐、晚餐或加餐，可以写钟点、谁点的、备注（比如少辣）和份量。日程里某一餐的「点菜」会先记住那一顿，回到菜单再选菜。
+- 日程按周切换日期。每顿列出菜和是谁想吃，可以改期、删除，或标成做好了。
+- 采购清单按日期范围把还没做的菜的食材加总（按点菜时的份量换算），可以勾选。勾选和点菜记录都留在这台手机上。
+
+这些记录存在 AsyncStorage，键名 `jiachang.household.v1`，一份文档里有 `members`、`orders`、`shoppingChecks`。每条记录有 `id` 和 `updatedAt`，删除会留下 `deletedAt`。以后如果要在家人的手机之间同步，可以整份文档来同步，现在还没有同步。
 
 ## 添加一道内置菜
 
@@ -73,7 +84,7 @@ amount: { quantity: [165, 170], unit: 'g' }
 | --- | --- |
 | `id` | 稳定 id。内置菜用小写英文和短横线。 |
 | `name` | 菜名。 |
-| `category` | 菜单上的分类，例如「面食」。 |
+| `category` | 菜单上的分类，例如「面食」「西餐」。菜单芯片会把「西餐」等常用类排在前面，也可按 `source.author`（如小高姐）筛选。 |
 | `servings` | 这些食材对应的人份。 |
 | `totalMinutes` | 总用时，分钟，含醒发、等待。油泼面是 105。 |
 | `activeMinutes` | 动手时间，分钟。不能比总用时长。 |

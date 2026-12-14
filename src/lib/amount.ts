@@ -54,6 +54,28 @@ function multiply(quantity: Quantity, factor: number): Quantity {
   return quantity * factor;
 }
 
+/** 按倍数放大，不做四舍五入。采购清单会先加总再统一取整。 */
+export function scaleQuantity(quantity: Quantity, factor: number): Quantity {
+  if (factor === 1) return isRange(quantity) ? [quantity[0], quantity[1]] : quantity;
+  return multiply(quantity, factor);
+}
+
+export function sumQuantities(values: readonly Quantity[]): Quantity {
+  let start = 0;
+  let end = 0;
+  for (const value of values) {
+    if (isRange(value)) {
+      start += value[0];
+      end += value[1];
+    } else {
+      start += value;
+      end += value;
+    }
+  }
+  if (start === end) return start;
+  return [start, end];
+}
+
 function roundNumber(value: number, unit: string): number {
   if (!Number.isFinite(value) || value <= 0) return 0;
   if (DISCRETE_UNITS.has(unit)) {

@@ -1,95 +1,123 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按 Union Street Café / 拉姆齐餐厅 Spaghetti Crudaiola：番茄不炒，生拌出汁。 */
 export const xiShiFanQieYiMian: Recipe = {
-  id: 'xi-shi-fan-qie-yi-mian',
-  name: '番茄罗勒意面',
-  category: '西餐',
-  servings: 2,
-  totalMinutes: 30,
-  activeMinutes: 25,
-  difficulty: '简单',
-  summary: '蒜和橄榄油起锅，番茄慢慢收浓，甩进煮好的意面和罗勒。酱少而香，不盖过面本身的嚼劲。',
+  id: "xi-shi-fan-qie-yi-mian",
+  name: "番茄罗勒意面",
+  category: "西餐",
+  servings: 4,
+  totalMinutes: 25,
+  activeMinutes: 20,
+  difficulty: "简单",
+  summary: "餐厅版生番茄意面：焯面的同时，用手捏破小番茄，和蒜、橄榄、刺山柑、罗勒、橄榄油拌成酱，烫面沥干直接拌。",
   ingredientGroups: [
     {
-      name: '面',
+      name: "面",
       items: [
         {
-          name: '意面',
+          name: "意大利面",
           amount: {
-            quantity: 200,
-            unit: 'g',
+            quantity: 500,
+            unit: "g",
           },
-          note: '意粉或细扁面都行',
         },
         {
-          name: '盐',
+          name: "盐",
           amount: {
-            quantity: 10,
-            unit: 'g',
+            quantity: 12,
+            unit: "g",
           },
-          note: '煮面水',
+          note: "煮面水",
         },
       ],
     },
     {
-      name: '酱',
+      name: "生番茄酱",
       items: [
         {
-          name: '橄榄油',
+          name: "圣女果或小番茄",
           amount: {
-            quantity: 30,
-            unit: 'ml',
+            quantity: 250,
+            unit: "g",
+          },
+          note: "对半或捏破",
+        },
+        {
+          name: "大番茄或牛心番茄",
+          amount: {
+            quantity: 200,
+            unit: "g",
+          },
+          note: "切丁",
+        },
+        {
+          name: "特级初榨橄榄油",
+          amount: {
+            quantity: 80,
+            unit: "ml",
           },
         },
         {
-          name: '大蒜',
-          amount: {
-            quantity: 3,
-            unit: '瓣',
-          },
-          note: '切片',
-        },
-        {
-          name: '番茄罐头或熟番茄',
-          amount: {
-            quantity: 400,
-            unit: 'g',
-          },
-        },
-        {
-          name: '盐',
-          amount: {
-            quantity: 3,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
+          name: "蒜",
           amount: {
             quantity: 1,
-            unit: 'g',
+            unit: "瓣",
           },
+          note: "切末",
         },
         {
-          name: '新鲜罗勒',
+          name: "去核黑橄榄",
           amount: {
-            quantity: 10,
-            unit: 'g',
+            quantity: 50,
+            unit: "g",
           },
         },
         {
-          name: '帕玛森芝士',
+          name: "刺山柑",
           amount: {
             quantity: 20,
-            unit: 'g',
+            unit: "g",
+          },
+        },
+        {
+          name: "油浸凤尾鱼",
+          amount: {
+            quantity: 50,
+            unit: "g",
           },
           optional: true,
-          note: '擦丝',
+          note: "碾成粗酱，提鲜",
+        },
+        {
+          name: "新鲜罗勒",
+          amount: {
+            quantity: 8,
+            unit: "片",
+          },
+        },
+        {
+          name: "帕玛森或干酪碎",
+          amount: {
+            quantity: 40,
+            unit: "g",
+          },
+          optional: true,
         },
       ],
     },
   ],
-  steps: ['大锅水烧开，加盐，下面煮到比包装写的时间少 1 分钟，留半碗面汤。', '另起锅，橄榄油小火煸香蒜片，倒入番茄，中火煮 8–10 分钟，收成浓酱，调盐和黑胡椒。', '意面捞进酱锅，淋一两勺面汤，大火翻匀，让酱挂在面上。', '关火，撕进罗勒，撒芝士，立刻上桌。'],
-  tips: ['面汤的淀粉能让酱和面粘在一起，别把水倒光。', '罗勒最后放，颜色和香味才在。', '想吃肉，可以先煎一点香肠末再下番茄。'],
+  steps: [
+    "大锅盐水煮开，下面条约 10–11 分钟至 al dente，留 2 汤匙面汤。",
+    "同时把刺山柑和凤尾鱼（如果用）碾成粗酱。番茄用手捏破出汁，和蒜末、橄榄、橄榄油、罗勒碎、面汤拌匀。",
+    "沥干面条倒入酱里快速拌匀。装盘撒奶酪和整片罗勒。",
+  ],
+  tips: [
+    "酱不进锅炒，靠番茄本身的酸甜和面汤乳化。",
+    "不喜欢凤尾鱼可以去掉，盐要自己再尝一下。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.gordonramsayrestaurants.com/recipes/spaghetti-crudaiola/",
+    title: "Spaghetti Crudaiola（Union Street Café）",
+  },
 };

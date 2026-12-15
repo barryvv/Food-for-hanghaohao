@@ -1,60 +1,77 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐餐厅土豆泥：热土豆过泥器，倒入温热奶黄油奶油。 */
 export const xiShiHuangYouTuDouNi: Recipe = {
-  id: 'xi-shi-huang-you-tu-dou-ni',
-  name: '黄油土豆泥',
-  category: '西餐',
+  id: "xi-shi-huang-you-tu-dou-ni",
+  name: "黄油土豆泥",
+  category: "西餐",
   servings: 4,
   totalMinutes: 35,
   activeMinutes: 25,
-  difficulty: '简单',
-  summary: '粉质土豆煮软，趁热过网，黄油和温牛奶分次搅进去。配牛排、烤鸡或煎鱼都好。',
+  difficulty: "简单",
+  summary: "黄皮土豆切小块煮软，趁热过泥器；一边把黄油、全脂奶和奶油温热，倒进去搅到顺滑。",
   ingredientGroups: [
     {
-      name: '主料',
+      name: "土豆泥",
       items: [
         {
-          name: '粉质土豆',
+          name: "黄皮或 Desiree 土豆",
           amount: {
-            quantity: 800,
-            unit: 'g',
+            quantity: 1000,
+            unit: "g",
           },
-          note: '去皮切块',
+          note: "去皮切 1 厘米丁",
         },
         {
-          name: '黄油',
+          name: "黄油",
           amount: {
-            quantity: 60,
-            unit: 'g',
-          },
-        },
-        {
-          name: '全脂牛奶',
-          amount: {
-            quantity: 120,
-            unit: 'ml',
-          },
-          note: '温热',
-        },
-        {
-          name: '盐',
-          amount: {
-            quantity: 6,
-            unit: 'g',
+            quantity: 75,
+            unit: "g",
           },
         },
         {
-          name: '黑胡椒',
+          name: "全脂牛奶",
+          amount: {
+            quantity: 100,
+            unit: "ml",
+          },
+        },
+        {
+          name: "淡奶油",
+          amount: {
+            quantity: 100,
+            unit: "ml",
+          },
+        },
+        {
+          name: "海盐",
+          amount: {
+            quantity: 5,
+            unit: "g",
+          },
+        },
+        {
+          name: "黑胡椒",
           amount: {
             quantity: 1,
-            unit: 'g',
+            unit: "g",
           },
-          optional: true,
         },
       ],
     },
   ],
-  steps: ['土豆块冷水下锅，水开后煮 15–20 分钟到筷子轻松戳穿。', '沥干，回锅小火烘干 1 分钟。趁热压泥或过网筛。', '分次拌入黄油，再慢慢倒温牛奶，搅到顺滑。', '调盐和胡椒，趁热上。'],
-  tips: ['水开再计时，土豆才均匀软。', '搅拌机容易出筋，用手压或过网更好。', '牛奶要热的，冷牛奶会让泥发腻发坨。'],
+  steps: [
+    "盐水煮开，下土豆丁盖盖煮约 15 分钟至软。",
+    "同时小锅把黄油、牛奶、奶油温到刚冒泡，不要大滚。",
+    "土豆沥干，尽快趁热过泥器或捣碎回锅。倒入温热奶黄油液搅匀，盐胡椒调味。",
+  ],
+  tips: [
+    "土豆越热过泥越蓬松；凉了再搅容易坨。",
+    "不要用料理机打，会变成胶水状。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.gordonramsayrestaurants.com/recipes/decadent-mashed-potatoes-with-three-variations/",
+    title: "Decadent Mashed Potatoes",
+  },
 };

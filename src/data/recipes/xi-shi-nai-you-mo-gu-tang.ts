@@ -1,92 +1,135 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按杰米·奥利弗奶油蘑菇汤：蘑菇洋葱慢炒，打成泥，奶油收尾，脆蘑菇装饰。 */
 export const xiShiNaiYouMoGuTang: Recipe = {
-  id: 'xi-shi-nai-you-mo-gu-tang',
-  name: '奶油蘑菇汤',
-  category: '西餐',
-  servings: 4,
-  totalMinutes: 35,
-  activeMinutes: 25,
-  difficulty: '简单',
-  summary: '蘑菇炒香，和洋葱一起煮软，打成泥再加奶油。配面包当开胃汤，或配沙拉当轻食。',
+  id: "xi-shi-nai-you-mo-gu-tang",
+  name: "奶油蘑菇汤",
+  category: "西餐",
+  servings: 6,
+  totalMinutes: 45,
+  activeMinutes: 30,
+  difficulty: "简单",
+  summary: "混合蘑菇和洋葱芹菜蒜慢炒出香，倒汤煮软后打成泥，加一点淡奶油；另烤一些蘑菇片做脆配菜。",
   ingredientGroups: [
     {
-      name: '汤',
+      name: "汤",
       items: [
         {
-          name: '蘑菇',
+          name: "混合蘑菇",
           amount: {
-            quantity: 400,
-            unit: 'g',
+            quantity: 600,
+            unit: "g",
           },
-          note: '切片',
+          note: "切片",
         },
         {
-          name: '洋葱',
+          name: "洋葱",
           amount: {
             quantity: 1,
-            unit: '个',
-          },
-          approx: {
-            quantity: 120,
-            unit: 'g',
-          },
-          note: '切丁',
-        },
-        {
-          name: '黄油',
-          amount: {
-            quantity: 30,
-            unit: 'g',
+            unit: "个",
           },
         },
         {
-          name: '大蒜',
+          name: "芹菜",
           amount: {
             quantity: 2,
-            unit: '瓣',
+            unit: "根",
           },
         },
         {
-          name: '鸡汤或蔬菜汤',
+          name: "蒜",
           amount: {
-            quantity: 700,
-            unit: 'ml',
+            quantity: 3,
+            unit: "瓣",
           },
         },
         {
-          name: '淡奶油',
+          name: "新鲜百里香",
           amount: {
-            quantity: 120,
-            unit: 'ml',
+            quantity: 4,
+            unit: "枝",
           },
         },
         {
-          name: '盐',
+          name: "欧芹",
+          amount: {
+            quantity: 10,
+            unit: "g",
+          },
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 30,
+            unit: "ml",
+          },
+        },
+        {
+          name: "鸡汤或蔬菜汤",
+          amount: {
+            quantity: 1500,
+            unit: "ml",
+          },
+        },
+        {
+          name: "淡奶油",
+          amount: {
+            quantity: 75,
+            unit: "ml",
+          },
+        },
+        {
+          name: "盐",
           amount: {
             quantity: 5,
-            unit: 'g',
+            unit: "g",
           },
         },
         {
-          name: '黑胡椒',
+          name: "黑胡椒",
           amount: {
-            quantity: 1,
-            unit: 'g',
+            quantity: 2,
+            unit: "g",
           },
         },
+      ],
+    },
+    {
+      name: "配",
+      items: [
         {
-          name: '百里香',
+          name: "恰巴塔",
           amount: {
-            quantity: 1,
-            unit: '枝',
+            quantity: 6,
+            unit: "片",
           },
           optional: true,
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 10,
+            unit: "ml",
+          },
+          optional: true,
+          note: "烤面包和浇面",
         },
       ],
     },
   ],
-  steps: ['黄油化开，先煎一部分蘑菇到焦香盛出留顶料；再下洋葱和剩余蘑菇炒软，加蒜。', '倒入汤和百里香，煮 12–15 分钟。', '取出香草，用搅拌棒打成细泥。加奶油，调盐胡椒，小火温热。', '盛碗，放上预留的焦香蘑菇片。'],
-  tips: ['留一点整片蘑菇做顶，口感更有层次。', '太稠就加汤，太稀就再煮两分钟。', '素食用蔬菜汤即可。'],
+  steps: [
+    "洋葱、芹菜、蒜切末，欧芹梗切碎，百里香撕叶。蘑菇擦净切片。",
+    "锅里橄榄油中火，下洋葱芹菜蒜、欧芹梗、百里香和蘑菇，盖盖慢炒到软。舀出约 4 汤匙蘑菇留作装饰。",
+    "倒入汤，中火煮开后转小火 15 分钟。盐胡椒调味，用搅拌机打到顺滑。",
+    "倒入奶油，刚煮开就关火。烤面包，上面放留出的蘑菇，汤装碗再撒欧芹。",
+  ],
+  tips: [
+    "蘑菇种类混着用来更香；干香菇泡发也可以加一点。",
+    "想更浓可以少打一会儿，留一点颗粒。",
+  ],
+  source: {
+    author: "杰米·奥利弗",
+    url: "https://www.jamieoliver.com/recipes/soup/creamy-mushroom-soup/",
+    title: "Creamy Mushroom Soup",
+  },
 };

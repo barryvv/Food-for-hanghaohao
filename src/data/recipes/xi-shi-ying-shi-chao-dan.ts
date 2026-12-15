@@ -1,71 +1,80 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐餐厅公开炒蛋：冷蛋下锅，上火下火交替，最后加鲜奶油乳酪。 */
 export const xiShiYingShiChaoDan: Recipe = {
-  id: 'xi-shi-ying-shi-chao-dan',
-  name: '英式炒蛋',
-  category: '西餐',
+  id: "xi-shi-ying-shi-chao-dan",
+  name: "英式炒蛋",
+  category: "西餐",
   servings: 2,
   totalMinutes: 10,
-  activeMinutes: 10,
-  difficulty: '简单',
-  summary: '小火、不停搅，蛋还湿润就离火。配烤面包和一点黄油，早餐十分钟搞定。',
+  activeMinutes: 8,
+  difficulty: "简单",
+  summary: "冷鸡蛋直接进锅加黄油，大火用刮刀不停搅；每 30 秒离火再上火，最后再放盐，并搅进一勺 crème fraîche。",
   ingredientGroups: [
     {
-      name: '蛋',
+      name: "炒蛋",
       items: [
         {
-          name: '鸡蛋',
+          name: "鸡蛋",
           amount: {
-            quantity: 4,
-            unit: '个',
+            quantity: 6,
+            unit: "个",
           },
+          note: "冷藏取出即用",
         },
         {
-          name: '黄油',
-          amount: {
-            quantity: 20,
-            unit: 'g',
-          },
-        },
-        {
-          name: '盐',
-          amount: {
-            quantity: 2,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
-          amount: {
-            quantity: 0.5,
-            unit: 'g',
-          },
-          optional: true,
-        },
-        {
-          name: '淡奶油或牛奶',
+          name: "黄油",
           amount: {
             quantity: 15,
-            unit: 'ml',
+            unit: "g",
           },
-          optional: true,
         },
-      ],
-    },
-    {
-      name: '配',
-      items: [
         {
-          name: '吐司',
+          name: "鲜奶油乳酪或酸奶油",
+          amount: {
+            quantity: 5,
+            unit: "ml",
+          },
+          note: "约 1 茶匙 crème fraîche",
+        },
+        {
+          name: "盐",
           amount: {
             quantity: 2,
-            unit: '片',
+            unit: "g",
           },
+        },
+        {
+          name: "黑胡椒",
+          amount: {
+            quantity: 1,
+            unit: "g",
+          },
+        },
+        {
+          name: "细香葱",
+          amount: {
+            quantity: 5,
+            unit: "g",
+          },
+          optional: true,
+          note: "切末撒面",
         },
       ],
     },
   ],
-  steps: ['鸡蛋打散，可加一小勺奶油，先不放盐。', '小锅中火融化黄油，倒入蛋液，用刮刀不停从边缘往中间推。', '蛋开始结块但还湿润时离火，余温会继续熟。这时再加盐和胡椒。', '盛到刚烤好的吐司上，立刻吃。'],
-  tips: ['盐太早放，蛋容易出水，最后再调。', '宁肯略嫩，不要等到锅里完全干。', '喜欢更滑，可以离火后迅速搅进一小块冷黄油。'],
+  steps: [
+    "鸡蛋打进深一点的锅或厚底小锅，放入黄油，上大火。",
+    "用橡胶刮刀不停刮锅底搅拌，不要先打散再下锅。约 30 秒离火继续搅 10 秒，再上火，如此交替约 3 分钟。",
+    "蛋开始成柔软凝块时再放盐和胡椒。离火搅入 crème fraîche，装盘撒香葱，立刻吃。",
+  ],
+  tips: [
+    "盐放太早蛋容易发灰、出水，所以留到最后。",
+    "比例大概是 2 个蛋配一小块黄油；人少就按这个缩。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.gordonramsayrestaurants.com/recipes/scrambled-eggs/",
+    title: "Scrambled Eggs",
+  },
 };

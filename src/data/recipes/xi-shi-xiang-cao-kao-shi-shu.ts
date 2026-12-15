@@ -1,110 +1,125 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐官网烤根茎菜：先锅里上色，黄油鸡汤，进炉烤软，香草收尾。 */
 export const xiShiXiangCaoKaoShiShu: Recipe = {
-  id: 'xi-shi-xiang-cao-kao-shi-shu',
-  name: '香草烤时蔬',
-  category: '西餐',
+  id: "xi-shi-xiang-cao-kao-shi-shu",
+  name: "香草烤时蔬",
+  category: "西餐",
   servings: 4,
-  totalMinutes: 45,
-  activeMinutes: 15,
-  difficulty: '简单',
-  summary: '时令蔬菜拌橄榄油和香草，高温烤到边焦里软。配烤肉，或自己当一盘素食主菜。',
+  totalMinutes: 40,
+  activeMinutes: 20,
+  difficulty: "简单",
+  summary: "胡萝卜、防风草、洋葱等先大火煎上色，加姜片和黄油、少许鸡汤，进高温烤箱烤软，出炉再拌香草黄油。",
   ingredientGroups: [
     {
-      name: '蔬菜',
+      name: "蔬菜",
       items: [
         {
-          name: '西葫芦',
+          name: "胡萝卜",
           amount: {
-            quantity: 200,
-            unit: 'g',
+            quantity: 500,
+            unit: "g",
           },
-          note: '厚片',
+          note: "洗净对半",
         },
         {
-          name: '甜椒',
+          name: "防风草或芜菁",
           amount: {
-            quantity: 200,
-            unit: 'g',
+            quantity: 300,
+            unit: "g",
           },
-          note: '切块',
+          note: "切类似大小",
         },
         {
-          name: '红洋葱',
-          amount: {
-            quantity: 150,
-            unit: 'g',
-          },
-          note: '切瓣',
-        },
-        {
-          name: '樱桃番茄',
-          amount: {
-            quantity: 150,
-            unit: 'g',
-          },
-        },
-        {
-          name: '西兰花或花椰菜',
-          amount: {
-            quantity: 200,
-            unit: 'g',
-          },
-          note: '小朵',
-        },
-      ],
-    },
-    {
-      name: '调味',
-      items: [
-        {
-          name: '橄榄油',
-          amount: {
-            quantity: 40,
-            unit: 'ml',
-          },
-        },
-        {
-          name: '大蒜',
-          amount: {
-            quantity: 3,
-            unit: '瓣',
-          },
-          note: '切片',
-        },
-        {
-          name: '盐',
-          amount: {
-            quantity: 5,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
+          name: "红洋葱",
           amount: {
             quantity: 1,
-            unit: 'g',
+            unit: "个",
+          },
+          note: "切厚瓣",
+        },
+        {
+          name: "新鲜姜",
+          amount: {
+            quantity: 20,
+            unit: "g",
+          },
+          note: "切片",
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 30,
+            unit: "ml",
           },
         },
         {
-          name: '迷迭香或百里香',
+          name: "黄油",
+          amount: {
+            quantity: 60,
+            unit: "g",
+          },
+        },
+        {
+          name: "鸡汤",
+          amount: {
+            quantity: 80,
+            unit: "ml",
+          },
+        },
+        {
+          name: "迷迭香",
+          amount: {
+            quantity: 5,
+            unit: "g",
+          },
+        },
+        {
+          name: "百里香",
+          amount: {
+            quantity: 5,
+            unit: "g",
+          },
+        },
+        {
+          name: "海盐",
+          amount: {
+            quantity: 4,
+            unit: "g",
+          },
+        },
+        {
+          name: "黑胡椒",
           amount: {
             quantity: 2,
-            unit: '枝',
+            unit: "g",
           },
         },
         {
-          name: '柠檬汁',
+          name: "柠檬皮",
           amount: {
-            quantity: 10,
-            unit: 'ml',
+            quantity: 1,
+            unit: "个",
           },
           optional: true,
+          note: "擦丝",
         },
       ],
     },
   ],
-  steps: ['烤箱 220°C 预热。蔬菜尽量大小均匀，和油、蒜、盐、胡椒、香草拌匀。', '铺在烤盘上，留出空隙，不要堆成一坨。', '烤 25–30 分钟，中途翻一次，到边焦软熟。', '出炉可淋柠檬汁，趁热上。'],
-  tips: ['烤盘太挤会蒸而不是烤，分两盘更好。', '根茎类多就先多烤几分钟，再加番茄。', '剩菜第二天拌意面也很好吃。'],
+  steps: [
+    "烤箱预热 220°C。大烤箱锅或铸铁锅大火倒油，蔬菜分批煎到表面焦糖色，撒盐胡椒。",
+    "加姜片和一半黄油，融化后沿锅倒一点鸡汤刚铺底，煮开。",
+    "整锅进炉烤到蔬菜熟透（约 15–20 分钟，视大小）。",
+    "出炉拌入剩余黄油、香草碎和柠檬皮，趁热吃。",
+  ],
+  tips: [
+    "切块大小尽量一致，才不会有的糊有的生。",
+    "也可全程炉上翻炒，注意补汤、别糊底。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.gordonramsay.com/gr/recipes/roastedrootvegetables/",
+    title: "Roasted Root Vegetables with Crushed Pepitas",
+  },
 };

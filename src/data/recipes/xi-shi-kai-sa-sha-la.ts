@@ -1,117 +1,147 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐 Kitchen Heaven / Times 版凯撒：蒜油乳液沙拉酱，脆面包丁，少用手揉叶子。 */
 export const xiShiKaiSaShaLa: Recipe = {
-  id: 'xi-shi-kai-sa-sha-la',
-  name: '凯撒沙拉',
-  category: '西餐',
-  servings: 2,
-  totalMinutes: 20,
-  activeMinutes: 20,
-  difficulty: '简单',
-  summary: '脆生菜、烤面包丁、帕玛森，配蒜香蛋黄酱汁。当配菜或加鸡胸当主食都行。',
+  id: "xi-shi-kai-sa-sha-la",
+  name: "凯撒沙拉",
+  category: "西餐",
+  servings: 4,
+  totalMinutes: 30,
+  activeMinutes: 25,
+  difficulty: "中等",
+  summary: "罗马生菜心、烤面包丁、帕玛森和凤尾鱼；酱是蒜、蛋、第戎芥末、柠檬、凤尾鱼和橄榄油打成的乳液，可加一丁点热水调稀。",
   ingredientGroups: [
     {
-      name: '沙拉',
+      name: "沙拉",
       items: [
         {
-          name: '罗马生菜',
-          amount: {
-            quantity: 200,
-            unit: 'g',
-          },
-          note: '撕块，沥干',
-        },
-        {
-          name: '帕玛森芝士',
-          amount: {
-            quantity: 30,
-            unit: 'g',
-          },
-          note: '刨片或擦丝',
-        },
-        {
-          name: '吐司',
+          name: "罗马生菜或小宝石生菜",
           amount: {
             quantity: 2,
-            unit: '片',
+            unit: "棵",
           },
-          note: '切丁',
+          note: "取菜心，洗净擦干",
         },
         {
-          name: '橄榄油',
+          name: "恰巴塔或法棍",
           amount: {
-            quantity: 15,
-            unit: 'ml',
+            quantity: 120,
+            unit: "g",
           },
-          note: '烤面包丁',
+          note: "去皮切丁",
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 30,
+            unit: "ml",
+          },
+          note: "烤面包用",
+        },
+        {
+          name: "帕玛森",
+          amount: {
+            quantity: 40,
+            unit: "g",
+          },
+          note: "刨片",
+        },
+        {
+          name: "油浸凤尾鱼",
+          amount: {
+            quantity: 8,
+            unit: "条",
+          },
+          optional: true,
+          note: "装饰",
         },
       ],
     },
     {
-      name: '酱汁',
+      name: "酱",
       items: [
         {
-          name: '蛋黄',
+          name: "蒜",
+          amount: {
+            quantity: 2,
+            unit: "瓣",
+          },
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 150,
+            unit: "ml",
+          },
+        },
+        {
+          name: "鸡蛋",
           amount: {
             quantity: 1,
-            unit: '个',
+            unit: "个",
           },
         },
         {
-          name: '大蒜',
+          name: "第戎芥末",
           amount: {
-            quantity: 1,
-            unit: '瓣',
+            quantity: 8,
+            unit: "g",
           },
-          note: '剁成泥',
         },
         {
-          name: '第戎芥末',
+          name: "柠檬汁",
           amount: {
-            quantity: 5,
-            unit: 'g',
+            quantity: 20,
+            unit: "ml",
           },
         },
         {
-          name: '柠檬汁',
+          name: "凤尾鱼",
+          amount: {
+            quantity: 2,
+            unit: "条",
+          },
+          note: "切碎打进酱",
+        },
+        {
+          name: "帕玛森粉",
           amount: {
             quantity: 15,
-            unit: 'ml',
+            unit: "g",
           },
         },
         {
-          name: '橄榄油',
+          name: "热水",
           amount: {
-            quantity: 40,
-            unit: 'ml',
-          },
-        },
-        {
-          name: '鯷鱼蓉',
-          amount: {
-            quantity: 5,
-            unit: 'g',
+            quantity: 15,
+            unit: "ml",
           },
           optional: true,
+          note: "酱太稠时滴入",
         },
         {
-          name: '盐',
+          name: "海盐",
           amount: {
-            quantity: 1,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
-          amount: {
-            quantity: 0.5,
-            unit: 'g',
+            quantity: 2,
+            unit: "g",
           },
         },
       ],
     },
   ],
-  steps: ['吐司丁拌橄榄油，平底锅或烤箱烤到金黄酥脆。', '碗里把蛋黄、蒜泥、芥末、柠檬汁、鯷鱼拌匀，慢慢淋入橄榄油乳化成酱，调盐胡椒。', '生菜和大部分酱拌匀，装盘，撒面包丁和帕玛森。'],
-  tips: ['生菜一定要干，酱才挂得住。', '不爱生蛋黄，可用巴氏杀菌蛋，或改成厚酸奶加芥末柠檬。', '加煎鸡胸就变成一餐的量。'],
+  steps: [
+    "烤箱 200°C。面包丁拌橄榄油、盐胡椒，烤 4–5 分钟至金脆。",
+    "蒜片可先在少量油里温热浸香再滤掉（可选）。蛋、芥末、柠檬汁、凤尾鱼、帕玛森粉打匀，慢慢淋入橄榄油成乳液；太稠加几滴热水，尝盐。",
+    "生菜撕开或切段入大碗，倒酱轻轻滚动裹匀，少用手揉搓。",
+    "装盘，撒面包丁、帕玛森片和整条凤尾鱼。",
+  ],
+  tips: [
+    "菜心比外叶更脆、更甜，外层老叶可以去掉。",
+    "酱偏咸，因为有凤尾鱼和奶酪，盐要少放。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.thetimes.com/travel/destinations/uk-travel/england/london-travel/the-ultimate-caesar-salad-w388mfdwzd6",
+    title: "The Ultimate Caesar Salad（Kitchen Heaven）",
+  },
 };

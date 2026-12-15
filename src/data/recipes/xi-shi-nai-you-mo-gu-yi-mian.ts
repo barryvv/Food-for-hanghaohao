@@ -1,110 +1,130 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐蘑菇韭葱龙蒿意面：高汤收浓再加奶油。 */
 export const xiShiNaiYouMoGuYiMian: Recipe = {
-  id: 'xi-shi-nai-you-mo-gu-yi-mian',
-  name: '奶油蘑菇意面',
-  category: '西餐',
+  id: "xi-shi-nai-you-mo-gu-yi-mian",
+  name: "奶油蘑菇意面",
+  category: "西餐",
   servings: 2,
-  totalMinutes: 30,
-  activeMinutes: 25,
-  difficulty: '简单',
-  summary: '蘑菇先煎出香气，再加蒜和奶油收汁，拌意面。比番茄酱更撑肚子，适合晚饭。',
+  totalMinutes: 25,
+  activeMinutes: 20,
+  difficulty: "简单",
+  summary: "蘑菇先上色，再下韭葱和蒜，倒鸡汤收一半，加奶油；面条略生一点捞进酱里吸味，关火撒龙蒿。",
   ingredientGroups: [
     {
-      name: '面',
+      name: "酱",
       items: [
         {
-          name: '意面',
+          name: "板栗菇或香菇",
           amount: {
             quantity: 200,
-            unit: 'g',
+            unit: "g",
+          },
+          note: "切片",
+        },
+        {
+          name: "韭葱",
+          amount: {
+            quantity: 1,
+            unit: "根",
+          },
+          note: "洗净，切丝",
+        },
+        {
+          name: "蒜",
+          amount: {
+            quantity: 1,
+            unit: "瓣",
+          },
+          note: "切末",
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 20,
+            unit: "ml",
           },
         },
         {
-          name: '盐',
+          name: "鸡汤",
+          amount: {
+            quantity: 250,
+            unit: "ml",
+          },
+        },
+        {
+          name: "淡奶油",
+          amount: {
+            quantity: 100,
+            unit: "ml",
+          },
+        },
+        {
+          name: "新鲜龙蒿",
           amount: {
             quantity: 10,
-            unit: 'g',
+            unit: "g",
           },
-          note: '煮面水',
+          note: "粗切，关火再放",
+          alternative: {
+            name: "欧芹",
+            amount: {
+              quantity: 10,
+              unit: "g",
+            },
+          },
+        },
+        {
+          name: "盐",
+          amount: {
+            quantity: 3,
+            unit: "g",
+          },
+        },
+        {
+          name: "黑胡椒",
+          amount: {
+            quantity: 1,
+            unit: "g",
+          },
         },
       ],
     },
     {
-      name: '酱',
+      name: "面",
       items: [
         {
-          name: '蘑菇',
+          name: "宽意面或千层面片",
           amount: {
-            quantity: 250,
-            unit: 'g',
+            quantity: 160,
+            unit: "g",
           },
-          note: '切片，褐菇或白蘑菇',
+          note: "家里有什么面用什么",
         },
         {
-          name: '黄油',
+          name: "盐",
           amount: {
-            quantity: 20,
-            unit: 'g',
+            quantity: 8,
+            unit: "g",
           },
-        },
-        {
-          name: '橄榄油',
-          amount: {
-            quantity: 10,
-            unit: 'ml',
-          },
-        },
-        {
-          name: '大蒜',
-          amount: {
-            quantity: 2,
-            unit: '瓣',
-          },
-          note: '剁末',
-        },
-        {
-          name: '淡奶油',
-          amount: {
-            quantity: 150,
-            unit: 'ml',
-          },
-        },
-        {
-          name: '盐',
-          amount: {
-            quantity: 3,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
-          amount: {
-            quantity: 1,
-            unit: 'g',
-          },
-        },
-        {
-          name: '欧芹',
-          amount: {
-            quantity: 5,
-            unit: 'g',
-          },
-          optional: true,
-          note: '切碎',
-        },
-        {
-          name: '帕玛森芝士',
-          amount: {
-            quantity: 20,
-            unit: 'g',
-          },
-          optional: true,
+          note: "煮面水",
         },
       ],
     },
   ],
-  steps: ['水开加盐下面，煮到稍硬，留面汤。', '锅里黄油和橄榄油烧热，蘑菇平铺煎到两面焦香、水分收干，再下蒜末炒香。', '倒入淡奶油，小火煮 2–3 分钟，调盐和黑胡椒。', '意面入锅，加少许面汤翻匀。撒欧芹和芝士上桌。'],
-  tips: ['蘑菇别一上来就翻炒，先静静煎出颜色。', '奶油酱不要大火狂煮，容易分离。', '可以加一点培根丁，更香。'],
+  steps: [
+    "先烧开煮面水。热锅橄榄油，蘑菇撒盐下锅，煎到出水、边缘金黄。",
+    "加蒜末和韭葱，中火炒到软、锅底水分收干。倒入鸡汤，大火煮约 5 分钟收到一半。",
+    "同时下面，比包装时间略早 1 分钟捞出。酱里倒入奶油，小火再煮 2–3 分钟。",
+    "面条进酱里翻匀关火，撒龙蒿静置半分钟。可配蒜油烤面包。",
+  ],
+  tips: [
+    "鸡汤先收浓再加奶油，酱才挂得住面，不会稀稀拉拉。",
+    "龙蒿怕煮久，一定要关火再放。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.youtube.com/watch?v=Yj7UfZR_yqA",
+    title: "Mushroom, Leek and Tarragon Pasta",
+  },
 };

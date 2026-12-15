@@ -1,92 +1,127 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐香料烤羊排：蒜姜香料糊腌，热锅三面煎。 */
 export const xiShiXiangCaoYangPai: Recipe = {
-  id: 'xi-shi-xiang-cao-yang-pai',
-  name: '香草烤羊排',
-  category: '西餐',
+  id: "xi-shi-xiang-cao-yang-pai",
+  name: "香草烤羊排",
+  category: "西餐",
   servings: 2,
-  totalMinutes: 35,
+  totalMinutes: 30,
   activeMinutes: 20,
   timeApproximate: true,
-  difficulty: '中等',
-  summary: '羊排先煎上色，再抹蒜香草黄油进烤箱。配一点薄荷或柠檬，膻味会变成香味。',
+  difficulty: "中等",
+  summary: "香菜籽、孜然、姜黄、蒜姜打成糊抹在羊排上，热锅连脂肪边一起煎上色，配薄荷酸奶更清爽。",
   ingredientGroups: [
     {
-      name: '羊排',
+      name: "羊排",
       items: [
         {
-          name: '羊排',
+          name: "羊排",
           amount: {
-            quantity: 6,
-            unit: '块',
+            quantity: 500,
+            unit: "g",
           },
-          approx: {
-            quantity: 450,
-            unit: 'g',
+          note: "约 6–8 片",
+        },
+        {
+          name: "橄榄油",
+          amount: {
+            quantity: 20,
+            unit: "ml",
           },
         },
         {
-          name: '盐',
+          name: "盐",
           amount: {
             quantity: 4,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
-          amount: {
-            quantity: 2,
-            unit: 'g',
-          },
-        },
-        {
-          name: '橄榄油',
-          amount: {
-            quantity: 15,
-            unit: 'ml',
+            unit: "g",
           },
         },
       ],
     },
     {
-      name: '香草黄油',
+      name: "香料糊",
       items: [
         {
-          name: '黄油',
+          name: "香菜籽",
           amount: {
-            quantity: 30,
-            unit: 'g',
+            quantity: 5,
+            unit: "g",
           },
-          note: '软化',
         },
         {
-          name: '大蒜',
+          name: "孜然",
           amount: {
-            quantity: 2,
-            unit: '瓣',
+            quantity: 3,
+            unit: "g",
           },
-          note: '剁末',
         },
         {
-          name: '迷迭香',
+          name: "姜黄粉",
           amount: {
-            quantity: 2,
-            unit: '枝',
+            quantity: 3,
+            unit: "g",
           },
-          note: '切碎',
         },
         {
-          name: '柠檬皮屑',
+          name: "蒜",
           amount: {
-            quantity: 1,
-            unit: 'g',
+            quantity: 3,
+            unit: "瓣",
+          },
+        },
+        {
+          name: "生姜",
+          amount: {
+            quantity: 15,
+            unit: "g",
+          },
+        },
+      ],
+    },
+    {
+      name: "配",
+      items: [
+        {
+          name: "原味酸奶",
+          amount: {
+            quantity: 80,
+            unit: "g",
+          },
+          optional: true,
+        },
+        {
+          name: "新鲜薄荷",
+          amount: {
+            quantity: 8,
+            unit: "g",
+          },
+          optional: true,
+          note: "切碎拌进酸奶",
+        },
+        {
+          name: "柠檬",
+          amount: {
+            quantity: 0.5,
+            unit: "个",
           },
           optional: true,
         },
       ],
     },
   ],
-  steps: ['烤箱预热 200°C。羊排抹盐胡椒，室温放 10 分钟。', '热锅倒橄榄油，羊排两面各煎 1–2 分钟上色。', '软黄油和蒜、迷迭香、柠檬皮拌匀，抹在羊排上。', '进烤箱 6–8 分钟，中心粉红即可。出炉歇 3 分钟再上。'],
-  tips: ['一块一块煎，锅别挤太满。', '喜欢全熟就多烤 2–3 分钟，但容易柴。', '配烤时蔬或土豆泥都很合适。'],
+  steps: [
+    "香菜籽、孜然研碎，和姜黄、蒜泥、姜泥、少许橄榄油、盐揉成糊，均匀抹在羊排上，至少腌 10 分钟。",
+    "锅烧热，羊排下锅，每面约 3–4 分钟，脂肪边也立起来煎一下。中等偏生大约一共 7–8 分钟。",
+    "出锅歇 3 分钟。酸奶拌薄荷，挤一点柠檬，配着吃。",
+  ],
+  tips: [
+    "香料糊越早抹越入味；赶时间抹完就能下锅。",
+    "不要来回翻太勤，烙印清楚再翻。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.youtube.com/watch?v=T_oE5e7-Pow",
+    title: "Aromatic Grilled Lamb Chops（5 Delicious Lamb Recipes）",
+  },
 };

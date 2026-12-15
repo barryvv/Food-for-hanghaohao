@@ -1,103 +1,100 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按雅克·佩潘公开洋葱汤 gratinée：洋葱焦糖化，鸡汤，面包奶酪焗面。 */
 export const xiShiFaShiYangCongTang: Recipe = {
-  id: 'xi-shi-fa-shi-yang-cong-tang',
-  name: '法式洋葱汤',
-  category: '西餐',
-  servings: 4,
-  totalMinutes: 70,
-  activeMinutes: 40,
+  id: "xi-shi-fa-shi-yang-cong-tang",
+  name: "法式洋葱汤",
+  category: "西餐",
+  servings: 2,
+  totalMinutes: 55,
+  activeMinutes: 30,
   timeApproximate: true,
-  difficulty: '中等',
-  summary: '洋葱慢炒到深焦糖色，再加高汤煨。上面盖面包和芝士烤化，是又暖又撑的一碗。',
+  difficulty: "中等",
+  summary: "佩潘家常版：黄油橄榄油慢炒洋葱上色，倒鸡汤煮开；碗底垫烤面包和奶酪，浇汤再盖一层奶酪进炉焗到起泡。",
   ingredientGroups: [
     {
-      name: '汤',
+      name: "汤",
       items: [
         {
-          name: '洋葱',
+          name: "洋葱",
           amount: {
-            quantity: 800,
-            unit: 'g',
+            quantity: 300,
+            unit: "g",
           },
-          note: '薄片',
+          note: "约 1 个大的，粗切",
         },
         {
-          name: '黄油',
+          name: "橄榄油",
           amount: {
-            quantity: 40,
-            unit: 'g',
-          },
-        },
-        {
-          name: '橄榄油',
-          amount: {
-            quantity: 10,
-            unit: 'ml',
+            quantity: 15,
+            unit: "ml",
           },
         },
         {
-          name: '牛肉或鸡高汤',
+          name: "黄油",
           amount: {
-            quantity: 1000,
-            unit: 'ml',
+            quantity: 8,
+            unit: "g",
           },
         },
         {
-          name: '干白葡萄酒',
+          name: "鸡汤",
           amount: {
-            quantity: 80,
-            unit: 'ml',
-          },
-          optional: true,
-        },
-        {
-          name: '盐',
-          amount: {
-            quantity: 5,
-            unit: 'g',
+            quantity: 700,
+            unit: "ml",
           },
         },
         {
-          name: '黑胡椒',
+          name: "盐",
+          amount: {
+            quantity: 3,
+            unit: "g",
+          },
+        },
+        {
+          name: "黑胡椒",
           amount: {
             quantity: 1,
-            unit: 'g',
+            unit: "g",
           },
-        },
-        {
-          name: '百里香',
-          amount: {
-            quantity: 2,
-            unit: '枝',
-          },
-          optional: true,
         },
       ],
     },
     {
-      name: '顶料',
+      name: "焗面",
       items: [
         {
-          name: '法棍',
+          name: "法棍片",
           amount: {
-            quantity: 8,
-            unit: '片',
+            quantity: 10,
+            unit: "片",
           },
-          note: '略烤干',
+          note: "先烤干",
         },
         {
-          name: '格鲁耶尔或马苏里拉芝士',
+          name: "格鲁耶尔或瑞士奶酪",
           amount: {
-            quantity: 100,
-            unit: 'g',
+            quantity: 150,
+            unit: "g",
           },
-          note: '擦丝',
+          note: "擦丝",
         },
       ],
     },
   ],
-  steps: ['锅里黄油和橄榄油中小火，下洋葱慢慢炒 30–40 分钟，到深金色焦香，不要炒糊。', '可倒入白葡萄酒收干，再加高汤和百里香，煮 15–20 分钟，调盐胡椒。', '汤盛进耐热碗，浮一片法棍，铺厚厚芝士。', '烤箱或烤箱上火烤到芝士起泡上色，小心端上。'],
-  tips: ['洋葱上色是灵魂，急不得。', '没有葡萄酒就省略，味道仍然好。', '碗要耐烤，普通碗别直接进烤箱。'],
+  steps: [
+    "烤箱预热 200°C。锅里橄榄油和黄油烧热，下洋葱中大火炒 2 分钟至透明，转小火继续炒约 12 分钟到焦糖色。",
+    "倒入鸡汤，加胡椒（和需要的盐），大火煮开后再煮约 5 分钟。",
+    "烤箱适用汤碗底部铺 5–6 片烤面包，撒一点奶酪，浇上热汤，再厚厚盖一层奶酪。",
+    "碗放烤盘上进炉 25–30 分钟，至奶酪起泡金黄。取出歇 5 分钟再喝。",
+  ],
+  tips: [
+    "有厚沿的法式汤碗更容易托住奶酪壳。",
+    "只喝汤不焗面也可以，那就叫洋葱汤；加上面包奶酪才是 gratinée。",
+  ],
+  source: {
+    author: "雅克·佩潘",
+    url: "https://www.pbs.org/wnet/americanmasters/jacques-pepin-makes-onion-soup-gratinee/19360/",
+    title: "Onion Soup Gratinée（American Masters: At Home）",
+  },
 };

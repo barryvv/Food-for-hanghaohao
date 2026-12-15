@@ -1,87 +1,86 @@
 import type { Recipe } from '../types';
 
-/** 家常西餐。按日常晚饭写的用量和步骤，方便在家做。 */
+/** 按拉姆齐 MasterClass 鸡胸：回温、皮朝下封色，黄油浇汁，烤箱收尾。 */
 export const xiShiXiangJianJiXiong: Recipe = {
-  id: 'xi-shi-xiang-jian-ji-xiong',
-  name: '香煎鸡胸',
-  category: '西餐',
+  id: "xi-shi-xiang-jian-ji-xiong",
+  name: "香煎鸡胸",
+  category: "西餐",
   servings: 2,
-  totalMinutes: 25,
+  totalMinutes: 35,
   activeMinutes: 20,
-  difficulty: '简单',
-  summary: '鸡胸拍匀，盐胡椒后热锅煎，黄油香草收尾。切来配沙拉或意面，比水煮有滋味。',
+  difficulty: "中等",
+  summary: "带皮鸡胸先回温；热锅皮朝下不动，加蒜和百里香，翻面黄油浇汁，再皮朝下进烤箱烤熟。",
   ingredientGroups: [
     {
-      name: '鸡胸',
+      name: "鸡胸",
       items: [
         {
-          name: '鸡胸肉',
+          name: "带皮去骨鸡胸",
           amount: {
-            quantity: 300,
-            unit: 'g',
+            quantity: 400,
+            unit: "g",
           },
-          note: '约 2 片，拍成均匀厚度',
+          note: "约 2 块，回温",
         },
         {
-          name: '盐',
+          name: "海盐",
           amount: {
-            quantity: 3,
-            unit: 'g',
-          },
-        },
-        {
-          name: '黑胡椒',
-          amount: {
-            quantity: 1,
-            unit: 'g',
+            quantity: 4,
+            unit: "g",
           },
         },
         {
-          name: '橄榄油',
+          name: "黑胡椒",
           amount: {
-            quantity: 15,
-            unit: 'ml',
+            quantity: 2,
+            unit: "g",
           },
         },
-      ],
-    },
-    {
-      name: '收尾',
-      items: [
         {
-          name: '黄油',
+          name: "葡萄籽油或植物油",
           amount: {
             quantity: 20,
-            unit: 'g',
+            unit: "ml",
           },
         },
         {
-          name: '大蒜',
+          name: "蒜",
           amount: {
-            quantity: 2,
-            unit: '瓣',
+            quantity: 3,
+            unit: "瓣",
           },
-          note: '拍扁',
+          note: "拍裂",
         },
         {
-          name: '百里香',
+          name: "新鲜百里香",
           amount: {
-            quantity: 2,
-            unit: '枝',
+            quantity: 6,
+            unit: "枝",
           },
-          optional: true,
         },
         {
-          name: '柠檬汁',
+          name: "黄油",
           amount: {
-            quantity: 10,
-            unit: 'ml',
+            quantity: 60,
+            unit: "g",
           },
-          optional: true,
         },
       ],
     },
   ],
-  steps: ['鸡胸两面抹盐胡椒。', '热锅倒橄榄油，下鸡胸，中火每面约 4–5 分钟，到表面金黄、中心熟透。', '转小火加黄油、蒜和百里香，浇汁 30–60 秒。', '出锅歇 3 分钟，切片，可淋柠檬汁。'],
-  tips: ['拍均匀是关键，薄厚差太大容易一边老一边生。', '有温度计的话，中心约 74°C 就够。', '切片再浇一点锅汁，不会干。'],
+  steps: [
+    "鸡胸至少提前几分钟出冰箱，两面抹盐胡椒。烤箱预热 220°C。",
+    "厚底锅大火烧热倒油，皮朝下入锅（先轻触听滋啦再放下）。倒入蒜和百里香，转中火，约 4 分钟不要挪动，直到皮边缘上色松开。",
+    "翻面，下黄油，不断浇汁约 3 分钟。再翻回皮朝下。",
+    "整锅进烤箱 8–10 分钟，至熟透（中心约 74°C）。取出歇几分钟再切。",
+  ],
+  tips: [
+    "千万别冷肉下锅，外焦里生最常见。",
+    "锅里剩余黄油蒜香可滤油后做简单酱汁。",
+  ],
+  source: {
+    author: "戈登·拉姆齐",
+    url: "https://www.masterclass.com/articles/gordon-ramsays-secret-to-cooking-chicken",
+    title: "Gordon Ramsay's Secret to Cooking Chicken（MasterClass）",
+  },
 };

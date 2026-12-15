@@ -72,12 +72,15 @@ export default function RecipeScreen() {
         {recipe.source ? (
           <Pressable
             accessibilityRole="link"
-            accessibilityLabel={`来源：${recipe.source.author}，打开原视频`}
+            accessibilityLabel={`来源：${recipe.source.author}${
+              recipe.source.title ? `，${recipe.source.title}` : ''
+            }，打开原文或视频`}
             onPress={() => {
               void Linking.openURL(recipe.source?.url ?? '');
             }}>
             <AppText variant="small" tone="accent" style={styles.source}>
               来源：{recipe.source.author}
+              {recipe.source.title ? ` · ${recipe.source.title}` : ''}
             </AppText>
           </Pressable>
         ) : null}

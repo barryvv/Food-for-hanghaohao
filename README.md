@@ -47,7 +47,7 @@ eas build --profile production --platform all
 
 ## 菜谱存在哪
 
-- 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。含油泼面等中式、小高姐系列，以及「西餐」分类下的家常西餐（`xi-shi-*.ts`）。
+- 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。含油泼面等中式、小高姐系列（`source.author` 为小高姐），以及「西餐」分类下按戈登·拉姆齐、雅克·佩潘、杰米·奥利弗等公开配方改写的家常做法（`xi-shi-*.ts`）。中文步骤为自家改写，不是原文照搬。
 - 在 App 里添加或改编的菜：存在这台设备的本地存储里（AsyncStorage，键名 `jiachang.userRecipes.v1`），不会写回仓库。换手机、卸载或清掉数据就会没了。想一直留着，就把它写成上面的文件。
 
 打开菜单时，两类菜会合在一起。自己的菜排在前面，并标着「我的」。如果本地有一道菜用了和内置菜相同的 id，以本地这份为准。
@@ -96,7 +96,7 @@ amount: { quantity: [165, 170], unit: 'g' }
 | `tips` | 小贴士，可以是空数组。 |
 | `source` | 可选。出处，旧菜谱可以不写。有的话详情页会显示「来源：作者」，点按打开链接。 |
 
-`source` 写成 `{ author, url, title? }`。例如 `{ author: '小高姐', url: 'https://www.youtube.com/watch?v=...', title: '视频标题' }`。自己在手机里添加的菜不用填。 |
+`source` 写成 `{ author, url, title? }`。例如小高姐视频 `{ author: '小高姐', url: 'https://www.youtube.com/watch?v=...', title: '视频标题' }`，或西餐大厨公开配方 `{ author: '戈登·拉姆齐', url: '...', title: 'Scrambled Eggs' }`。详情页会显示「来源：作者 · 标题」，点按打开原文或视频。自己在手机里添加的菜不用填。 |
 
 一味食材：
 

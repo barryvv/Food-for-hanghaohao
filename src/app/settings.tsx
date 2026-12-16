@@ -1,10 +1,11 @@
 import { Stack } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
+import { Pressable, ScrollView, Share, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
 import { Button } from '@/components/button';
+import { defaultFamilyApiBaseUrl } from '@/lib/family-session';
 import { useHousehold } from '@/lib/household-context';
 import { MEMBER_COLORS, MEMBER_EMOJIS } from '@/lib/household-types';
 import { uiFont } from '@/theme/fonts';
@@ -13,12 +14,31 @@ import { useAppTheme } from '@/theme/app-theme';
 export default function SettingsScreen() {
   const { colors } = useAppTheme();
   const insets = useSafeAreaInsets();
-  const { ready, members, addMember, deleteMember } = useHousehold();
+  const {
+    ready,
+    members,
+    addMember,
+    deleteMember,
+    familySession,
+    familySyncing,
+    familyError,
+    createFamilyShare,
+    joinFamilyShare,
+    leaveFamilyShare,
+    syncFamilyNow,
+  } = useHousehold();
   const [name, setName] = useState('');
   const [emoji, setEmoji] = useState<string>(MEMBER_EMOJIS[0]);
   const [color, setColor] = useState<string>(MEMBER_COLORS[0]);
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
+
+  const [displayName, setDisplayName] = useState(familySession?.displayName ?? '');
+  const [householdName, setHouseholdName] = useState('我们家');
+  const [inviteCode, setInviteCode] = useState('');
+  const [apiBaseUrl, setApiBaseUrl] = useState(familySession?.apiBaseUrl ?? defaultFamilyApiBaseUrl());
+  const [shareBusy, setShareBusy] = useState(false);
+  const [shareMessage, setShareMessage] = useState<string | null>(null);
 
   const save = async () => {
     const trimmed = name.trim();
@@ -38,15 +58,144 @@ export default function SettingsScreen() {
     }
   };
 
+  const createShare = async () => {
+    setShareBusy(true);
+    setShareMessage(null);
+    try {
+      const session = await createFamilyShare({
+        displayName,
+        householdName,
+        apiBaseUrl,
+      });
+      setShareMessage(`已创建。邀请码 ${session.inviteCode}`);
+    } catch (err) {
+      setShareMessage(err instanceof Error ? err.message : '创建失败');
+    } finally {
+      setShareBusy(false);
+    }
+  };
+
+  const joinShare = async () => {
+    setShareBusy(true);
+    setShareMessage(null);
+    try {
+      const session = await joinFamilyShare({
+        displayName,
+        inviteCode,
+        apiBaseUrl,
+      });
+      setShareMessage(`已加入「${session.householdName}」`);
+    } catch (err) {
+      setShareMessage(err instanceof Error ? err.message : '加入失败');
+    } finally {
+      setShareBusy(false);
+    }
+  };
+
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
       <Stack.Screen options={{ title: '设置' }} />
       <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + 24 }]}>
+        <AppText variant="heading">家庭共享</AppText>
+        <AppText tone="secondary">
+          创建或加入后，点菜和日程会同步到同一份家庭本。没联网时仍可在本机用。
+        </AppText>
+
+        {familySession ? (
+          <View style={[styles.form, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+            <AppText variant="strong">{familySession.householdName}</AppText>
+            <AppText variant="strong">邀请码 {familySession.inviteCode}</AppText>
+            <AppText tone="secondary" variant="small">
+              我是 {familySession.displayName}
+              {familySession.lastSyncedAt
+                ? ` · 上次同步 ${new Date(familySession.lastSyncedAt).toLocaleString('zh-CN')}`
+                : ''}
+            </AppText>
+            {familySyncing ? <AppText variant="small">正在同步…</AppText> : null}
+            {familyError ? (
+              <AppText variant="small" tone="danger">
+                {familyError}
+              </AppText>
+            ) : null}
+            <View style={styles.rowActions}>
+              <Button
+                label="分享邀请码"
+                variant="ghost"
+                onPress={() =>
+                  void Share.share({
+                    message: `来加入我们的家常菜单家庭本。邀请码：${familySession.inviteCode}`,
+                  })
+                }
+              />
+              <Button
+                label={familySyncing ? '同步中…' : '立即同步'}
+                onPress={() => void syncFamilyNow().catch(() => undefined)}
+                disabled={familySyncing}
+              />
+            </View>
+            <Button label="退出家庭共享" variant="ghost" onPress={() => void leaveFamilyShare()} />
+          </View>
+        ) : (
+          <View style={[styles.form, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+            <AppText variant="strong">还没加入家庭</AppText>
+            <TextInput
+              value={displayName}
+              onChangeText={setDisplayName}
+              placeholder="你的名字，例如 爸爸"
+              placeholderTextColor={colors.textSecondary}
+              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+            />
+            <TextInput
+              value={householdName}
+              onChangeText={setHouseholdName}
+              placeholder="家庭名称，例如 我们家"
+              placeholderTextColor={colors.textSecondary}
+              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+            />
+            <TextInput
+              value={inviteCode}
+              onChangeText={setInviteCode}
+              autoCapitalize="characters"
+              placeholder="加入时填写邀请码"
+              placeholderTextColor={colors.textSecondary}
+              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+            />
+            <TextInput
+              value={apiBaseUrl}
+              onChangeText={setApiBaseUrl}
+              autoCapitalize="none"
+              autoCorrect={false}
+              placeholder="同步服务地址"
+              placeholderTextColor={colors.textSecondary}
+              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+            />
+            <AppText variant="small" tone="secondary">
+              默认连本机同步服务。真机请改成电脑局域网地址或已部署的家庭共享服务。
+            </AppText>
+            {shareMessage ? (
+              <AppText variant="small" tone={shareMessage.includes('失败') || shareMessage.includes('找不到') ? 'danger' : 'accent'}>
+                {shareMessage}
+              </AppText>
+            ) : null}
+            <View style={styles.rowActions}>
+              <Button label={shareBusy ? '处理中…' : '创建家庭'} onPress={() => void createShare()} disabled={shareBusy} />
+              <Button
+                label="加入家庭"
+                variant="ghost"
+                onPress={() => void joinShare()}
+                disabled={shareBusy}
+              />
+            </View>
+          </View>
+        )}
+
         <AppText variant="heading">家人</AppText>
-        <AppText tone="secondary">点菜时选择是谁想吃。只存在这台手机上。</AppText>
+        <AppText tone="secondary">
+          {familySession ? '共享家庭里大家都能看到这些人。' : '点菜时选择是谁想吃。只存在这台手机上，直到开启家庭共享。'}
+        </AppText>
 
         {members.length === 0 && ready ? (
-          <AppText tone="secondary">还没有人。下面加第一位。</AppText>
+          <AppText tone="secondary">还没有人。下面加第一位，或先创建/加入家庭。</AppText>
         ) : (
           members.map((member) => (
             <View key={member.id} style={[styles.row, { backgroundColor: colors.surface, borderColor: colors.border }]}>
@@ -163,5 +312,10 @@ const styles = StyleSheet.create({
     height: 32,
     borderRadius: 16,
     borderWidth: 2,
+  },
+  rowActions: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 8,
   },
 });

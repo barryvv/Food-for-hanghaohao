@@ -31,7 +31,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# family sync local store
+family-api/.data/
 
 # typescript
 *.tsbuildinfo

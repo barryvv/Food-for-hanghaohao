@@ -61,7 +61,18 @@ eas build --profile production --platform all
 - 日程按周切换日期。每顿列出菜和是谁想吃，可以改期、删除，或标成做好了。
 - 采购清单按日期范围把还没做的菜的食材加总（按点菜时的份量换算），可以勾选。勾选和点菜记录都留在这台手机上。
 
-这些记录存在 AsyncStorage，键名 `jiachang.household.v1`，一份文档里有 `members`、`orders`、`shoppingChecks`。每条记录有 `id` 和 `updatedAt`，删除会留下 `deletedAt`。以后如果要在家人的手机之间同步，可以整份文档来同步，现在还没有同步。
+这些记录存在 AsyncStorage，键名 `jiachang.household.v1`，一份文档里有 `members`、`orders`、`shoppingChecks`。每条记录有 `id` 和 `updatedAt`，删除会留下 `deletedAt`。
+
+## 家庭共享（多台手机）
+
+设置页可以「创建家庭」或「加入家庭」：
+
+1. 先在本机启动同步服务：`cd family-api && npm install && npm run dev`（默认 `http://127.0.0.1:8787`）。
+2. Expo 环境变量 `EXPO_PUBLIC_FAMILY_API_URL` 指向该地址；真机请改成电脑的局域网 IP。
+3. 一人创建家庭，把 6 位邀请码发给家人；其他人加入后，点菜/日程/采购勾选会按记录合并同步。
+4. 退出家庭共享只断开同步，本机已有的菜谱和本地记录还在。
+
+同步服务代码在 `family-api/`。本地无数据库时用文件存储；若配置了 `DATABASE_URL`（发布到 Cursor 托管时由平台注入），则改用 Postgres。
 
 ## 添加一道内置菜
 

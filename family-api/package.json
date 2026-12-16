@@ -1,0 +1,15 @@
+{
+  "name": "jiachang-family-api",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node -e \"console.log('family-api is plain Node; no build step')\"",
+    "lint": "expo lint"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}

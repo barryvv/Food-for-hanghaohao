@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>家常菜单 · 家庭共享</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4efe6;
+        --ink: #2a2118;
+        --muted: #6b5d4f;
+        --accent: #c4452d;
+        --card: #fffaf3;
+        --line: #e4d8c8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+        background:
+          radial-gradient(circle at top left, rgba(196, 69, 45, 0.12), transparent 40%),
+          linear-gradient(180deg, #f7f1e8, var(--bg));
+        color: var(--ink);
+        min-height: 100vh;
+      }
+      main {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      h1 {
+        font-size: clamp(2rem, 6vw, 2.8rem);
+        line-height: 1.1;
+        margin: 0 0 0.75rem;
+      }
+      p { color: var(--muted); line-height: 1.6; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 1.25rem;
+        padding: 1.25rem;
+        margin-top: 1.25rem;
+      }
+      ol { padding-left: 1.2rem; color: var(--ink); line-height: 1.7; }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        background: rgba(196, 69, 45, 0.08);
+        padding: 0.1rem 0.35rem;
+        border-radius: 0.35rem;
+      }
+      .accent { color: var(--accent); font-weight: 700; }
+      .status {
+        margin-top: 1rem;
+        font-size: 0.95rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>家庭共享</h1>
+      <p>给「家常菜单」App 用的同步服务。一家人用同一个邀请码，点菜和日程会一起更新。</p>
+
+      <section class="card">
+        <p class="accent">在手机 App 里操作</p>
+        <ol>
+          <li>打开家常菜单 → 日程 → 设置</li>
+          <li>在「家庭共享」里填写你的名字</li>
+          <li>一人点「创建家庭」，把 6 位邀请码发给家人</li>
+          <li>其他人点「加入家庭」，输入邀请码</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <p>这份服务只存家庭文档（家人、点菜、采购勾选），用邀请码访问，不会公开列出所有家庭。</p>
+        <p class="status" id="health">正在检查服务…</p>
+      </section>
+    </main>
+    <script>
+      fetch('/api/health')
+        .then((r) => r.json())
+        .then((data) => {
+          document.getElementById('health').textContent =
+            data.ok ? `服务正常 · 存储：${data.store}` : '服务异常';
+        })
+        .catch(() => {
+          document.getElementById('health').textContent = '暂时连不上健康检查';
+        });
+    </script>
+  </body>
+</html>

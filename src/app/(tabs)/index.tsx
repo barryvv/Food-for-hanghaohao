@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { FlatList, Pressable, StyleSheet, TextInput, View } from 'react-native';
+import { FlatList, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
@@ -12,12 +12,33 @@ import { useRecipes } from '@/lib/recipes-context';
 import { uiFont } from '@/theme/fonts';
 import { useAppTheme } from '@/theme/app-theme';
 
-type Filter = { kind: 'all' } | { kind: 'mine' } | { kind: 'category'; name: string };
+type Filter =
+  | { kind: 'all' }
+  | { kind: 'mine' }
+  | { kind: 'category'; name: string }
+  | { kind: 'source'; author: string };
+
+/** 常用分类靠前，其余按拼音排。 */
+const CATEGORY_PRIORITY = ['西餐', '家常菜', '面食', '主食', '汤羹', '凉菜', '烘焙', '甜品'];
 
 function isSameFilter(a: Filter, b: Filter): boolean {
   if (a.kind !== b.kind) return false;
   if (a.kind === 'category' && b.kind === 'category') return a.name === b.name;
+  if (a.kind === 'source' && b.kind === 'source') return a.author === b.author;
   return true;
+}
+
+function sortCategories(names: string[]): string[] {
+  return [...names].sort((a, b) => {
+    const ai = CATEGORY_PRIORITY.indexOf(a);
+    const bi = CATEGORY_PRIORITY.indexOf(b);
+    if (ai !== -1 || bi !== -1) {
+      if (ai === -1) return 1;
+      if (bi === -1) return -1;
+      return ai - bi;
+    }
+    return a.localeCompare(b, 'zh-Hans-CN');
+  });
 }
 
 export default function MenuScreen() {
@@ -29,7 +50,16 @@ export default function MenuScreen() {
 
   const categories = useMemo(() => {
     const names = new Set(recipes.map((recipe) => recipe.category));
-    return [...names].sort((a, b) => a.localeCompare(b, 'zh-Hans-CN'));
+    return sortCategories([...names]);
+  }, [recipes]);
+
+  const sourceAuthors = useMemo(() => {
+    const authors = new Set<string>();
+    for (const recipe of recipes) {
+      const author = recipe.source?.author?.trim();
+      if (author) authors.add(author);
+    }
+    return [...authors].sort((a, b) => a.localeCompare(b, 'zh-Hans-CN'));
   }, [recipes]);
 
   const hasMine = recipes.some((recipe) => recipe.origin === 'user');
@@ -39,11 +69,14 @@ export default function MenuScreen() {
     return recipes.filter((recipe) => {
       if (filter.kind === 'mine' && recipe.origin !== 'user') return false;
       if (filter.kind === 'category' && recipe.category !== filter.name) return false;
+      if (filter.kind === 'source' && recipe.source?.author !== filter.author) return false;
       if (!keyword) return true;
       const haystack = [
         recipe.name,
         recipe.category,
         recipe.summary,
+        recipe.source?.author ?? '',
+        recipe.source?.title ?? '',
         ...recipe.ingredientGroups.flatMap((group) =>
           group.items.flatMap((item) => [item.name, item.alternative?.name ?? '']),
         ),
@@ -56,9 +89,18 @@ export default function MenuScreen() {
 
   const chips: { key: string; label: string; filter: Filter }[] = [
     { key: 'all', label: '全部', filter: { kind: 'all' } },
-    ...categories.map((name) => ({ key: `cat-${name}`, label: name, filter: { kind: 'category' as const, name } })),
+    ...categories.map((name) => ({
+      key: `cat-${name}`,
+      label: name,
+      filter: { kind: 'category' as const, name },
+    })),
+    ...sourceAuthors.map((author) => ({
+      key: `src-${author}`,
+      label: author,
+      filter: { kind: 'source' as const, author },
+    })),
   ];
-  if (hasMine) chips.push({ key: 'mine', label: '我的', filter: { kind: 'mine' } });
+  if (hasMine) chips.splice(1, 0, { key: 'mine', label: '我的', filter: { kind: 'mine' } });
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: colors.background }]} edges={['top']}>
@@ -66,7 +108,11 @@ export default function MenuScreen() {
         <View style={styles.titleRow}>
           <View style={styles.titleCopy}>
             <AppText variant="title">家常菜单</AppText>
-            <AppText tone="secondary">共 {recipes.length} 道菜</AppText>
+            <AppText tone="secondary">
+              {filter.kind === 'all' && !query.trim()
+                ? `共 ${recipes.length} 道菜`
+                : `${filtered.length} / ${recipes.length} 道菜`}
+            </AppText>
           </View>
           <View style={styles.titleActions}>
             <Pressable
@@ -104,7 +150,7 @@ export default function MenuScreen() {
         <TextInput
           value={query}
           onChangeText={setQuery}
-          placeholder="搜索菜名或食材"
+          placeholder="搜索菜名、食材或来源"
           placeholderTextColor={colors.textSecondary}
           autoCapitalize="none"
           autoCorrect={false}
@@ -116,7 +162,11 @@ export default function MenuScreen() {
           ]}
         />
 
-        <View style={styles.chips}>
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          contentContainerStyle={styles.chips}
+          style={styles.chipsScroll}>
           {chips.map((chip) => {
             const selected = isSameFilter(filter, chip.filter);
             return (
@@ -138,7 +188,7 @@ export default function MenuScreen() {
               </Pressable>
             );
           })}
-        </View>
+        </ScrollView>
       </View>
 
       <FlatList
@@ -224,10 +274,14 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     fontSize: 16,
   },
+  chipsScroll: {
+    marginHorizontal: -20,
+  },
   chips: {
     flexDirection: 'row',
-    flexWrap: 'wrap',
+    alignItems: 'center',
     gap: 8,
+    paddingHorizontal: 20,
   },
   chip: {
     borderWidth: 1,

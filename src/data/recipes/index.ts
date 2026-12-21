@@ -1,5 +1,20 @@
 import type { Recipe } from '../types';
 import { youPoMian } from './you-po-mian';
+import { xiShiHuangYouNiuPai } from './xi-shi-huang-you-niu-pai';
+import { xiShiSuanXiangKaoJi } from './xi-shi-suan-xiang-kao-ji';
+import { xiShiFanQieYiMian } from './xi-shi-fan-qie-yi-mian';
+import { xiShiNaiYouMoGuYiMian } from './xi-shi-nai-you-mo-gu-yi-mian';
+import { xiShiYingShiChaoDan } from './xi-shi-ying-shi-chao-dan';
+import { xiShiNingMengSanWenYu } from './xi-shi-ning-meng-san-wen-yu';
+import { xiShiXiangCaoYangPai } from './xi-shi-xiang-cao-yang-pai';
+import { xiShiHuangYouTuDouNi } from './xi-shi-huang-you-tu-dou-ni';
+import { xiShiKaiSaShaLa } from './xi-shi-kai-sa-sha-la';
+import { xiShiFaShiYangCongTang } from './xi-shi-fa-shi-yang-cong-tang';
+import { xiShiNingMengHuangYouXia } from './xi-shi-ning-meng-huang-you-xia';
+import { xiShiJiaChangHanBao } from './xi-shi-jia-chang-han-bao';
+import { xiShiNaiYouMoGuTang } from './xi-shi-nai-you-mo-gu-tang';
+import { xiShiXiangCaoKaoShiShu } from './xi-shi-xiang-cao-kao-shi-shu';
+import { xiShiXiangJianJiXiong } from './xi-shi-xiang-jian-ji-xiong';
 import { zhaYouTiao } from './zha-you-tiao';
 import { niuNaiTuSi } from './niu-nai-tu-si';
 import { jianNiuPai } from './jian-niu-pai';
@@ -595,6 +610,21 @@ export const builtinRecipes: readonly Recipe[] = [
   ziZhiSuanNai,
   xiangGuDunChunJi,
 
+  xiShiHuangYouNiuPai,
+  xiShiSuanXiangKaoJi,
+  xiShiFanQieYiMian,
+  xiShiNaiYouMoGuYiMian,
+  xiShiYingShiChaoDan,
+  xiShiNingMengSanWenYu,
+  xiShiXiangCaoYangPai,
+  xiShiHuangYouTuDouNi,
+  xiShiKaiSaShaLa,
+  xiShiFaShiYangCongTang,
+  xiShiNingMengHuangYouXia,
+  xiShiJiaChangHanBao,
+  xiShiNaiYouMoGuTang,
+  xiShiXiangCaoKaoShiShu,
+  xiShiXiangJianJiXiong,
 ];
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

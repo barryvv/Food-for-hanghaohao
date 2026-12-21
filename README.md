@@ -94,6 +94,9 @@ amount: { quantity: [165, 170], unit: 'g' }
 | `ingredientGroups` | 分组食材。每组有 `name` 和 `items`。 |
 | `steps` | 做法，从备料到装盘，一步一条。至少一步。 |
 | `tips` | 小贴士，可以是空数组。 |
+| `source` | 可选。出处，旧菜谱可以不写。有的话详情页会显示「来源：作者」，点按打开链接。 |
+
+`source` 写成 `{ author, url, title? }`。例如 `{ author: '小高姐', url: 'https://www.youtube.com/watch?v=...', title: '视频标题' }`。自己在手机里添加的菜不用填。 |
 
 一味食材：
 

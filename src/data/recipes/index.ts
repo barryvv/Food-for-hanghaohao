@@ -15,6 +15,25 @@ import { xiShiJiaChangHanBao } from './xi-shi-jia-chang-han-bao';
 import { xiShiNaiYouMoGuTang } from './xi-shi-nai-you-mo-gu-tang';
 import { xiShiXiangCaoKaoShiShu } from './xi-shi-xiang-cao-kao-shi-shu';
 import { xiShiXiangJianJiXiong } from './xi-shi-xiang-jian-ji-xiong';
+import { xiShiZhiShiTongXinFen } from './xi-shi-zhi-shi-tong-xin-fen';
+import { xiShiPeiGenDanHuangYiMian } from './xi-shi-pei-gen-dan-huang-yi-mian';
+import { xiShiNaiYouJiXiongKuanMian } from './xi-shi-nai-you-ji-xiong-kuan-mian';
+import { xiShiXiaWeiYiDunNiuRou } from './xi-shi-xia-wei-yi-dun-niu-rou';
+import { xiShiHeiPiDunNiuRou } from './xi-shi-hei-pi-dun-niu-rou';
+import { xiShiZhiShiQianCengMian } from './xi-shi-zhi-shi-qian-ceng-mian';
+import { xiShiPaMaSenKaoJiJu } from './xi-shi-pa-ma-sen-kao-ji-ju';
+import { xiShiXiaoFangZhanLaJiang } from './xi-shi-xiao-fang-zhan-la-jiang';
+import { xiShiXinXinNaTiLaJiang } from './xi-shi-xin-xin-na-ti-la-jiang';
+import { xiShiNiuRouNaiYouMoGu } from './xi-shi-niu-rou-nai-you-mo-gu';
+import { xiShiXiXiLiFanQieYiMian } from './xi-shi-xi-xi-li-fan-qie-yi-mian';
+import { xiShiXianFanQieTang } from './xi-shi-xian-fan-qie-tang';
+import { xiShiKaoMoGuHuiFan } from './xi-shi-kao-mo-gu-hui-fan';
+import { xiShiYiBuJiTangMian } from './xi-shi-yi-bu-ji-tang-mian';
+import { xiShiKaoXiangYuTaKe } from './xi-shi-kao-xiang-yu-ta-ke';
+import { xiShiAiErLanYangRouPai } from './xi-shi-ai-er-lan-yang-rou-pai';
+import { xiShiFaShiTuSi } from './xi-shi-fa-shi-tu-si';
+import { xiShiMeiShiJianBing } from './xi-shi-mei-shi-jian-bing';
+import { xiShiFanQieJiangRouBing } from './xi-shi-fan-qie-jiang-rou-bing';
 import { zhaYouTiao } from './zha-you-tiao';
 import { niuNaiTuSi } from './niu-nai-tu-si';
 import { jianNiuPai } from './jian-niu-pai';
@@ -625,6 +644,25 @@ export const builtinRecipes: readonly Recipe[] = [
   xiShiNaiYouMoGuTang,
   xiShiXiangCaoKaoShiShu,
   xiShiXiangJianJiXiong,
+  xiShiZhiShiTongXinFen,
+  xiShiPeiGenDanHuangYiMian,
+  xiShiNaiYouJiXiongKuanMian,
+  xiShiXiaWeiYiDunNiuRou,
+  xiShiHeiPiDunNiuRou,
+  xiShiZhiShiQianCengMian,
+  xiShiPaMaSenKaoJiJu,
+  xiShiXiaoFangZhanLaJiang,
+  xiShiXinXinNaTiLaJiang,
+  xiShiNiuRouNaiYouMoGu,
+  xiShiXiXiLiFanQieYiMian,
+  xiShiXianFanQieTang,
+  xiShiKaoMoGuHuiFan,
+  xiShiYiBuJiTangMian,
+  xiShiKaoXiangYuTaKe,
+  xiShiAiErLanYangRouPai,
+  xiShiFaShiTuSi,
+  xiShiMeiShiJianBing,
+  xiShiFanQieJiangRouBing,
 ];
 
 const idPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

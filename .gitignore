@@ -6,8 +6,15 @@ node_modules/
 # Expo
 .expo/
 dist/
+dist-web/
 web-build/
 expo-env.d.ts
+
+# Next.js web host (Expo export lands in public/ at build time)
+.next/
+public/
+.pglite/
+next-env.d.ts
 
 # Native
 .kotlin/

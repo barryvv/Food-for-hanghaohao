@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { Platform } from 'react-native';
 
 export const FAMILY_SESSION_KEY = 'jiachang.familySession.v1';
 
@@ -71,6 +72,10 @@ export function createDeviceId(): string {
 export function defaultFamilyApiBaseUrl(): string {
   const fromEnv = process.env.EXPO_PUBLIC_FAMILY_API_URL?.trim();
   if (fromEnv) return fromEnv.replace(/\/$/, '');
-  // 本地开发：family-api 默认 8787
+  // Web 发布版与 API 同域：默认用当前站点，无需手动填同步地址。
+  if (Platform.OS === 'web' && typeof window !== 'undefined' && window.location?.origin) {
+    return window.location.origin.replace(/\/$/, '');
+  }
+  // 原生本地开发：family-api 默认 8787
   return 'http://127.0.0.1:8787';
 }

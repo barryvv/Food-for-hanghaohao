@@ -1,6 +1,6 @@
 import { Stack } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, ScrollView, Share, StyleSheet, TextInput, View } from 'react-native';
+import { Platform, Pressable, ScrollView, Share, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { AppText } from '@/components/app-text';
@@ -58,6 +58,9 @@ export default function SettingsScreen() {
     }
   };
 
+  const resolveApiBaseUrl = () =>
+    Platform.OS === 'web' ? defaultFamilyApiBaseUrl() : apiBaseUrl;
+
   const createShare = async () => {
     setShareBusy(true);
     setShareMessage(null);
@@ -65,7 +68,7 @@ export default function SettingsScreen() {
       const session = await createFamilyShare({
         displayName,
         householdName,
-        apiBaseUrl,
+        apiBaseUrl: resolveApiBaseUrl(),
       });
       setShareMessage(`已创建。邀请码 ${session.inviteCode}`);
     } catch (err) {
@@ -82,7 +85,7 @@ export default function SettingsScreen() {
       const session = await joinFamilyShare({
         displayName,
         inviteCode,
-        apiBaseUrl,
+        apiBaseUrl: resolveApiBaseUrl(),
       });
       setShareMessage(`已加入「${session.householdName}」`);
     } catch (err) {
@@ -160,18 +163,26 @@ export default function SettingsScreen() {
               placeholderTextColor={colors.textSecondary}
               style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
             />
-            <TextInput
-              value={apiBaseUrl}
-              onChangeText={setApiBaseUrl}
-              autoCapitalize="none"
-              autoCorrect={false}
-              placeholder="同步服务地址"
-              placeholderTextColor={colors.textSecondary}
-              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
-            />
-            <AppText variant="small" tone="secondary">
-              默认连本机同步服务。真机请改成电脑局域网地址或已部署的家庭共享服务。
-            </AppText>
+            {Platform.OS === 'web' ? (
+              <AppText variant="small" tone="secondary">
+                网页版默认连本站同步服务，一般不用改地址。
+              </AppText>
+            ) : (
+              <>
+                <TextInput
+                  value={apiBaseUrl}
+                  onChangeText={setApiBaseUrl}
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  placeholder="同步服务地址"
+                  placeholderTextColor={colors.textSecondary}
+                  style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+                />
+                <AppText variant="small" tone="secondary">
+                  默认连本机同步服务。真机请改成电脑局域网地址或已部署的家庭共享服务。
+                </AppText>
+              </>
+            )}
             {shareMessage ? (
               <AppText variant="small" tone={shareMessage.includes('失败') || shareMessage.includes('找不到') ? 'danger' : 'accent'}>
                 {shareMessage}

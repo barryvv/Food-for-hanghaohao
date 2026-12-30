@@ -26,24 +26,13 @@ npx tsc --noEmit
 npx expo lint
 ```
 
-## 以后装到手机上（不靠 Expo Go）
+## 以后装到手机上（不靠 Expo Go）· TestFlight
 
-`eas.json` 已经写好，`app.json` 里也有 iOS 包名 `com.jiachang.caidan` 和 Android 包名。`preview` 用来装到自己的手机上，`production` 用来上架。
+iOS 走 EAS Build + TestFlight 分给朋友。包名建议为 `com.barryvv.jiachangcaidan`（可在 `app.json` 改）。完整步骤（`eas login` → `eas build -p ios` → `eas submit -p ios` → 外部测试）见：
 
-```bash
-npm install -g eas-cli
-eas login
-eas init
-eas build --profile preview --platform android
-```
+**[docs/testflight-ios.md](docs/testflight-ios.md)**
 
-Android 的 preview 会打出一个可以直接安装的 APK。iOS 同样用 `preview`，需要 Apple 开发者账号，并且只能装到注册过的设备上。上架用：
-
-```bash
-eas build --profile production --platform all
-```
-
-`eas init` 会把 Expo 项目编号写进配置，这一步需要你自己的 Expo 账号。
+账号未批准前不要跑签名、真机 build 或 upload。批准后按该文档操作。`eas init` 需要你自己的 Expo 账号。
 
 ## 菜谱存在哪
 

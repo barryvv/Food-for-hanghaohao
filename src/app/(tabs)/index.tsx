@@ -9,7 +9,8 @@ import { useHousehold } from '@/lib/household-context';
 import { mealSlotLabel } from '@/lib/household-types';
 import { describeDate } from '@/lib/dates';
 import { useRecipes } from '@/lib/recipes-context';
-import { uiFont } from '@/theme/fonts';
+import { bodyFont } from '@/theme/fonts';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 type Filter =
@@ -108,7 +109,7 @@ export default function MenuScreen() {
         <View style={styles.titleRow}>
           <View style={styles.titleCopy}>
             <AppText variant="title">家常菜单</AppText>
-            <AppText tone="secondary">
+            <AppText variant="mono" tone="secondary">
               {filter.kind === 'all' && !query.trim()
                 ? `共 ${recipes.length} 道菜`
                 : `${filtered.length} / ${recipes.length} 道菜`}
@@ -119,15 +120,15 @@ export default function MenuScreen() {
               accessibilityRole="button"
               accessibilityLabel={`外观：${preferenceLabel}，点按切换`}
               onPress={cyclePreference}
-              style={[styles.quietButton, { borderColor: colors.border, backgroundColor: colors.surface }]}>
-              <AppText variant="small">{preferenceLabel}</AppText>
+              style={[styles.quietButton, { borderColor: colors.borderStrong, backgroundColor: colors.surface }]}>
+              <AppText variant="label">{preferenceLabel}</AppText>
             </Pressable>
             <Pressable
               accessibilityRole="button"
               accessibilityLabel="添加菜谱"
               onPress={() => router.push({ pathname: '/edit/[id]', params: { id: 'new' } })}
-              style={[styles.addButton, { backgroundColor: colors.accent }]}>
-              <AppText variant="small" tone="inverse">
+              style={[styles.addButton, { backgroundColor: colors.accent, borderColor: colors.accent }]}>
+              <AppText variant="label" tone="inverse">
                 添加
               </AppText>
             </Pressable>
@@ -135,12 +136,12 @@ export default function MenuScreen() {
         </View>
 
         {orderIntent ? (
-          <View style={[styles.intent, { backgroundColor: colors.accentSoft }]}>
+          <View style={[styles.intent, { backgroundColor: colors.accentSoft, borderColor: colors.accent }]}>
             <AppText style={styles.intentCopy}>
               正在为{describeDate(orderIntent.date)}的{mealSlotLabel(orderIntent.slot)}点菜
             </AppText>
             <Pressable accessibilityRole="button" onPress={() => setOrderIntent(null)} hitSlop={8}>
-              <AppText variant="small" tone="accent">
+              <AppText variant="label" tone="accent">
                 取消
               </AppText>
             </Pressable>
@@ -151,12 +152,12 @@ export default function MenuScreen() {
           value={query}
           onChangeText={setQuery}
           placeholder="搜索菜名、食材或来源"
-          placeholderTextColor={colors.textSecondary}
+          placeholderTextColor={colors.textMuted}
           autoCapitalize="none"
           autoCorrect={false}
           returnKeyType="search"
           style={[
-            uiFont,
+            bodyFont,
             styles.search,
             { color: colors.text, backgroundColor: colors.surface, borderColor: colors.border },
           ]}
@@ -182,7 +183,7 @@ export default function MenuScreen() {
                     borderColor: selected ? colors.accent : colors.border,
                   },
                 ]}>
-                <AppText variant="small" tone={selected ? 'inverse' : 'default'}>
+                <AppText variant="label" tone={selected ? 'inverse' : 'default'}>
                   {chip.label}
                 </AppText>
               </Pressable>
@@ -201,7 +202,7 @@ export default function MenuScreen() {
           </View>
         )}
         ListEmptyComponent={
-          <View style={styles.empty}>
+          <View style={[styles.empty, { borderColor: colors.border }]}>
             <AppText variant="heading" style={styles.center}>
               {recipes.length === 0 ? '还没有菜谱' : '没有找到相关菜谱'}
             </AppText>
@@ -220,16 +221,17 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   header: {
-    paddingHorizontal: 20,
-    paddingTop: 8,
-    paddingBottom: 12,
-    gap: 14,
+    paddingHorizontal: space.xl,
+    paddingTop: space.sm,
+    paddingBottom: space.md,
+    gap: space.md,
+    borderBottomWidth: StyleSheet.hairlineWidth,
   },
   titleRow: {
     flexDirection: 'row',
     alignItems: 'flex-start',
     justifyContent: 'space-between',
-    gap: 12,
+    gap: space.md,
   },
   titleCopy: {
     flex: 1,
@@ -238,68 +240,74 @@ const styles = StyleSheet.create({
   titleActions: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
-    paddingTop: 6,
+    gap: space.sm,
+    paddingTop: space.sm,
   },
   intent: {
-    borderRadius: 14,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.md,
+    paddingVertical: space.sm + 2,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: space.sm,
   },
   intentCopy: {
     flex: 1,
   },
   quietButton: {
-    minHeight: 36,
-    borderRadius: 999,
-    borderWidth: 1,
-    paddingHorizontal: 12,
+    minHeight: 32,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.md,
     alignItems: 'center',
     justifyContent: 'center',
   },
   addButton: {
-    minHeight: 36,
-    borderRadius: 999,
-    paddingHorizontal: 14,
+    minHeight: 32,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.md,
     alignItems: 'center',
     justifyContent: 'center',
   },
   search: {
-    borderWidth: 1,
-    borderRadius: 14,
-    minHeight: 46,
-    paddingHorizontal: 14,
-    fontSize: 16,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    minHeight: 42,
+    paddingHorizontal: space.md,
+    fontSize: 15,
   },
   chipsScroll: {
-    marginHorizontal: -20,
+    marginHorizontal: -space.xl,
   },
   chips: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
-    paddingHorizontal: 20,
+    gap: space.sm,
+    paddingHorizontal: space.xl,
   },
   chip: {
-    borderWidth: 1,
-    borderRadius: 999,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.sm,
+    paddingHorizontal: space.md,
+    paddingVertical: space.xs + 2,
   },
   list: {
-    paddingHorizontal: 20,
-    paddingBottom: 16,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    paddingBottom: space.lg,
   },
   cardSlot: {
-    marginBottom: 12,
+    marginBottom: space.sm,
   },
   empty: {
-    paddingTop: 48,
-    paddingHorizontal: 12,
-    gap: 8,
+    marginTop: space.xxxl,
+    padding: space.xl,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    borderStyle: 'dashed',
+    gap: space.sm,
   },
   center: {
     textAlign: 'center',

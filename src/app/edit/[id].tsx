@@ -10,6 +10,7 @@ import { StateView } from '@/components/state-view';
 import { draftToRecipe, emptyDraft, recipeToDraft, type Draft } from '@/lib/draft';
 import { firstParam } from '@/lib/format';
 import { useRecipes } from '@/lib/recipes-context';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export default function EditScreen() {
@@ -89,7 +90,7 @@ export default function EditScreen() {
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + 140 }]}>
         {forked ? (
-          <View style={[styles.note, { backgroundColor: colors.accentSoft }]}>
+          <View style={[styles.note, { backgroundColor: colors.accentSoft, borderColor: colors.accent }]}>
             <AppText variant="small">保存后会变成你自己的一道菜，内置的原菜谱不会改。</AppText>
           </View>
         ) : null}
@@ -104,7 +105,7 @@ export default function EditScreen() {
           {
             backgroundColor: colors.background,
             borderTopColor: colors.border,
-            paddingBottom: insets.bottom + 12,
+            paddingBottom: insets.bottom + space.md,
           },
         ]}>
         {error ? (
@@ -162,16 +163,17 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    gap: 16,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.lg,
     width: '100%',
     maxWidth: 680,
     alignSelf: 'center',
   },
   note: {
-    borderRadius: 14,
-    padding: 12,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    padding: space.md,
   },
   bar: {
     position: 'absolute',
@@ -179,23 +181,23 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     borderTopWidth: StyleSheet.hairlineWidth,
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    gap: 8,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.sm,
   },
   backdrop: {
     flex: 1,
     backgroundColor: 'rgba(20, 17, 15, 0.45)',
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 24,
+    padding: space.xl,
   },
   dialog: {
     width: '100%',
     maxWidth: 380,
-    borderRadius: 18,
-    borderWidth: 1,
-    padding: 18,
-    gap: 12,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    padding: space.lg,
+    gap: space.md,
   },
 });

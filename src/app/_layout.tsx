@@ -1,9 +1,11 @@
 import { Stack, ThemeProvider, DarkTheme, DefaultTheme } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
+import { Platform } from 'react-native';
 
 import { RecipesProvider } from '@/lib/recipes-context';
 import { HouseholdProvider } from '@/lib/household-context';
 import { AppThemeProvider, useAppTheme } from '@/theme/app-theme';
+import { monoFont } from '@/theme/fonts';
 
 import '@/global.css';
 
@@ -23,15 +25,24 @@ function RootNavigator() {
     },
   };
 
+  const headerTitleStyle = {
+    color: colors.text,
+    fontSize: 16,
+    fontWeight: '600' as const,
+    ...(Platform.OS === 'web' ? monoFont : { fontFamily: Platform.OS === 'ios' ? 'Menlo' : 'monospace' }),
+  };
+
   return (
     <ThemeProvider value={navigationTheme}>
       <StatusBar style={scheme === 'dark' ? 'light' : 'dark'} />
       <Stack
         screenOptions={{
           headerShadowVisible: false,
-          headerStyle: { backgroundColor: colors.background },
+          headerStyle: {
+            backgroundColor: colors.background,
+          },
           headerTintColor: colors.accent,
-          headerTitleStyle: { color: colors.text, fontSize: 17, fontWeight: '600' },
+          headerTitleStyle,
           contentStyle: { backgroundColor: colors.background },
           headerBackTitle: '返回',
         }}>

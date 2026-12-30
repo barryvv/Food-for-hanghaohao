@@ -1,6 +1,7 @@
 import { Pressable, StyleSheet, type StyleProp, type ViewStyle } from 'react-native';
 
 import { AppText } from '@/components/app-text';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 type Variant = 'primary' | 'secondary' | 'danger' | 'ghost';
@@ -17,7 +18,7 @@ export function Button({ label, onPress, variant = 'primary', disabled = false, 
   const { colors } = useAppTheme();
   const palette = {
     primary: { background: colors.accent, text: 'inverse' as const, border: colors.accent },
-    secondary: { background: colors.surface, text: 'default' as const, border: colors.border },
+    secondary: { background: colors.surface, text: 'default' as const, border: colors.borderStrong },
     danger: { background: colors.surface, text: 'danger' as const, border: colors.danger },
     ghost: { background: 'transparent', text: 'accent' as const, border: 'transparent' },
   }[variant];
@@ -33,11 +34,11 @@ export function Button({ label, onPress, variant = 'primary', disabled = false, 
         {
           backgroundColor: palette.background,
           borderColor: palette.border,
-          opacity: disabled ? 0.45 : pressed ? 0.86 : 1,
+          opacity: disabled ? 0.4 : pressed ? 0.82 : 1,
         },
         style,
       ]}>
-      <AppText variant="strong" tone={palette.text}>
+      <AppText variant="label" tone={palette.text}>
         {label}
       </AppText>
     </Pressable>
@@ -46,11 +47,11 @@ export function Button({ label, onPress, variant = 'primary', disabled = false, 
 
 const styles = StyleSheet.create({
   base: {
-    minHeight: 48,
-    borderRadius: 14,
-    borderWidth: 1,
+    minHeight: 40,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     alignItems: 'center',
     justifyContent: 'center',
-    paddingHorizontal: 16,
+    paddingHorizontal: space.lg,
   },
 });

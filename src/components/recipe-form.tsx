@@ -11,7 +11,8 @@ import {
   type IngredientDraft,
   type TextDraft,
 } from '@/lib/draft';
-import { uiFont } from '@/theme/fonts';
+import { bodyFont } from '@/theme/fonts';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 type Props = {
@@ -50,7 +51,7 @@ export function RecipeForm({ draft, categories, onChange }: Props) {
                     borderColor: selected ? colors.accent : colors.border,
                   },
                 ]}>
-                <AppText variant="small" tone={selected ? 'inverse' : 'default'}>
+                <AppText variant="label" tone={selected ? 'inverse' : 'default'}>
                   {category}
                 </AppText>
               </Pressable>
@@ -127,7 +128,9 @@ export function RecipeForm({ draft, categories, onChange }: Props) {
                   borderColor: selected ? colors.accent : colors.border,
                 },
               ]}>
-              <AppText tone={selected ? 'inverse' : 'default'}>{level}</AppText>
+              <AppText variant="label" tone={selected ? 'inverse' : 'default'}>
+                {level}
+              </AppText>
             </Pressable>
           );
         })}
@@ -383,7 +386,7 @@ function ListEditor({
 function TextAction({ label, onPress, danger = false }: { label: string; onPress: () => void; danger?: boolean }) {
   return (
     <Pressable accessibilityRole="button" onPress={onPress} hitSlop={8}>
-      <AppText variant="small" tone={danger ? 'danger' : 'accent'}>
+      <AppText variant="label" tone={danger ? 'danger' : 'accent'}>
         {label}
       </AppText>
     </Pressable>
@@ -419,7 +422,7 @@ function Field({
         multiline={multiline}
         keyboardType={keyboardType}
         style={[
-          uiFont,
+          bodyFont,
           styles.input,
           multiline ? styles.multiline : null,
           {
@@ -435,18 +438,18 @@ function Field({
 
 const styles = StyleSheet.create({
   form: {
-    gap: 14,
+    gap: space.md,
   },
   field: {
-    gap: 6,
+    gap: space.xs + 2,
   },
   input: {
-    borderWidth: 1,
-    borderRadius: 12,
-    minHeight: 46,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
-    fontSize: 16,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    minHeight: 42,
+    paddingHorizontal: space.md,
+    paddingVertical: space.sm + 2,
+    fontSize: 15,
   },
   multiline: {
     minHeight: 96,
@@ -455,23 +458,22 @@ const styles = StyleSheet.create({
   chips: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    gap: 8,
+    gap: space.sm,
   },
   chip: {
-    borderWidth: 1,
-    borderRadius: 999,
-    paddingHorizontal: 12,
-    paddingVertical: 6,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.sm,
+    paddingHorizontal: space.md,
+    paddingVertical: space.xs + 2,
   },
   difficulty: {
     flexGrow: 1,
     alignItems: 'center',
-    borderRadius: 12,
-    paddingVertical: 10,
+    paddingVertical: space.sm + 2,
   },
   timeRow: {
     flexDirection: 'row',
-    gap: 10,
+    gap: space.sm + 2,
   },
   timeField: {
     flex: 1,
@@ -486,32 +488,32 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    gap: 12,
+    gap: space.md,
   },
   card: {
-    borderWidth: 1,
-    borderRadius: 18,
-    padding: 12,
-    gap: 12,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
+    gap: space.md,
   },
   ingredient: {
     borderTopWidth: StyleSheet.hairlineWidth,
-    paddingTop: 12,
-    gap: 10,
+    paddingTop: space.md,
+    gap: space.sm + 2,
   },
   extra: {
-    gap: 10,
+    gap: space.sm + 2,
   },
   inlineActions: {
     flexDirection: 'row',
     justifyContent: 'flex-end',
-    gap: 16,
+    gap: space.lg,
   },
   listBlock: {
-    gap: 10,
+    gap: space.sm + 2,
   },
   listRow: {
-    gap: 8,
+    gap: space.sm,
   },
   listInput: {
     flex: 1,

@@ -8,16 +8,29 @@
     "scheme": "jiachangcaidan",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon",
       "supportsTablet": true,
-      "bundleIdentifier": "com.jiachang.caidan",
+      "bundleIdentifier": "com.barryvv.jiachangcaidan",
       "buildNumber": "1",
+      "icon": "./assets/images/icon.png",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDisplayName": "家常菜单",
+        "CFBundleAllowMixedLocalizations": true
+      },
+      "privacyManifests": {
+        "NSPrivacyAccessedAPITypes": [
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+            "NSPrivacyAccessedAPITypeReasons": ["CA92.1"]
+          }
+        ]
       }
     },
     "android": {
-      "package": "com.jiachang.caidan",
+      "package": "com.barryvv.jiachangcaidan",
       "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#F4EFE6",

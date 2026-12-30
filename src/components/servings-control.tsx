@@ -1,6 +1,7 @@
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 type Props = {
@@ -13,16 +14,16 @@ type Props = {
 export function ServingsControl({ value, onChange, min = 1, max = 24 }: Props) {
   return (
     <View style={styles.row}>
-      <RoundButton
+      <SquareButton
         label="−"
         accessibilityLabel="减少份量"
         disabled={value <= min}
         onPress={() => onChange(value - 1)}
       />
-      <AppText variant="strong" style={styles.value}>
+      <AppText variant="mono" style={styles.value}>
         {value} 人份
       </AppText>
-      <RoundButton
+      <SquareButton
         label="+"
         accessibilityLabel="增加份量"
         disabled={value >= max}
@@ -32,7 +33,7 @@ export function ServingsControl({ value, onChange, min = 1, max = 24 }: Props) {
   );
 }
 
-function RoundButton({
+function SquareButton({
   label,
   onPress,
   disabled,
@@ -53,14 +54,14 @@ function RoundButton({
       onPress={onPress}
       hitSlop={6}
       style={({ pressed }) => [
-        styles.round,
+        styles.square,
         {
           backgroundColor: colors.surface,
-          borderColor: colors.border,
+          borderColor: colors.borderStrong,
           opacity: disabled ? 0.35 : pressed ? 0.75 : 1,
         },
       ]}>
-      <AppText variant="heading">{label}</AppText>
+      <AppText variant="mono">{label}</AppText>
     </Pressable>
   );
 }
@@ -69,17 +70,17 @@ const styles = StyleSheet.create({
   row: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: space.md,
   },
   value: {
     minWidth: 72,
     textAlign: 'center',
   },
-  round: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    borderWidth: 1,
+  square: {
+    width: 36,
+    height: 36,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     alignItems: 'center',
     justifyContent: 'center',
   },

@@ -8,7 +8,8 @@ import { Button } from '@/components/button';
 import { defaultFamilyApiBaseUrl } from '@/lib/family-session';
 import { useHousehold } from '@/lib/household-context';
 import { MEMBER_COLORS, MEMBER_EMOJIS } from '@/lib/household-types';
-import { uiFont } from '@/theme/fonts';
+import { bodyFont } from '@/theme/fonts';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export default function SettingsScreen() {
@@ -95,7 +96,7 @@ export default function SettingsScreen() {
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
       <Stack.Screen options={{ title: '设置' }} />
-      <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + 24 }]}>
+      <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }]}>
         <AppText variant="heading">家庭共享</AppText>
         <AppText tone="secondary">
           创建或加入后，点菜和日程会同步到同一份家庭本。没联网时仍可在本机用。
@@ -143,14 +144,14 @@ export default function SettingsScreen() {
               onChangeText={setDisplayName}
               placeholder="你的名字，例如 爸爸"
               placeholderTextColor={colors.textSecondary}
-              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+              style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
             />
             <TextInput
               value={householdName}
               onChangeText={setHouseholdName}
               placeholder="家庭名称，例如 我们家"
               placeholderTextColor={colors.textSecondary}
-              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+              style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
             />
             <TextInput
               value={inviteCode}
@@ -158,7 +159,7 @@ export default function SettingsScreen() {
               autoCapitalize="characters"
               placeholder="加入时填写邀请码"
               placeholderTextColor={colors.textSecondary}
-              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+              style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
             />
             <TextInput
               value={apiBaseUrl}
@@ -167,7 +168,7 @@ export default function SettingsScreen() {
               autoCorrect={false}
               placeholder="同步服务地址"
               placeholderTextColor={colors.textSecondary}
-              style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+              style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
             />
             <AppText variant="small" tone="secondary">
               默认连本机同步服务。真机请改成电脑局域网地址或已部署的家庭共享服务。
@@ -206,7 +207,7 @@ export default function SettingsScreen() {
                 {member.name}
               </AppText>
               <Pressable accessibilityRole="button" onPress={() => void deleteMember(member.id)} hitSlop={8}>
-                <AppText variant="small" tone="danger">
+                <AppText variant="label" tone="danger">
                   删除
                 </AppText>
               </Pressable>
@@ -221,7 +222,7 @@ export default function SettingsScreen() {
             onChangeText={setName}
             placeholder="名字，例如 妈妈"
             placeholderTextColor={colors.textSecondary}
-            style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+            style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
           />
           <View style={styles.chips}>
             {MEMBER_EMOJIS.map((item) => {
@@ -248,7 +249,7 @@ export default function SettingsScreen() {
                 accessibilityRole="button"
                 accessibilityLabel="头像颜色"
                 onPress={() => setColor(item)}
-                style={[styles.swatch, { backgroundColor: item, borderColor: item === color ? colors.text : 'transparent' }]}
+                style={[styles.swatch, { backgroundColor: item, borderColor: item === color ? colors.text : colors.border }]}
               />
             ))}
           </View>
@@ -267,55 +268,60 @@ export default function SettingsScreen() {
 const styles = StyleSheet.create({
   screen: { flex: 1 },
   content: {
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    gap: 12,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.md,
     width: '100%',
     maxWidth: 680,
     alignSelf: 'center',
   },
   row: {
-    borderWidth: 1,
-    borderRadius: 16,
-    padding: 12,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 10,
+    gap: space.sm + 2,
   },
   avatar: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.sm,
     alignItems: 'center',
     justifyContent: 'center',
   },
   name: { flex: 1 },
-  form: { borderWidth: 1, borderRadius: 18, padding: 14, gap: 12 },
-  input: {
-    borderWidth: 1,
-    borderRadius: 12,
-    minHeight: 46,
-    paddingHorizontal: 12,
-    fontSize: 16,
+  form: {
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
+    gap: space.md,
   },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  input: {
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    minHeight: 42,
+    paddingHorizontal: space.md,
+    fontSize: 15,
+  },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   emoji: {
-    width: 44,
-    height: 44,
-    borderRadius: 12,
-    borderWidth: 1,
+    width: 40,
+    height: 40,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     alignItems: 'center',
     justifyContent: 'center',
   },
   swatch: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
-    borderWidth: 2,
+    width: 28,
+    height: 28,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
   },
   rowActions: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    gap: 8,
+    gap: space.sm,
   },
 });

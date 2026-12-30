@@ -9,6 +9,8 @@ import { Button } from '@/components/button';
 import { StateView } from '@/components/state-view';
 import { firstParam } from '@/lib/format';
 import { useRecipes } from '@/lib/recipes-context';
+import { bodyFont } from '@/theme/fonts';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export default function CookScreen() {
@@ -41,7 +43,7 @@ export default function CookScreen() {
         <View style={[styles.track, { backgroundColor: colors.border }]}>
           <View style={[styles.fill, { width: `${progress}%`, backgroundColor: colors.accent }]} />
         </View>
-        <AppText variant="title" selectable style={styles.step}>
+        <AppText selectable style={[bodyFont, styles.step]}>
           {step}
         </AppText>
       </ScrollView>
@@ -51,7 +53,7 @@ export default function CookScreen() {
           {
             backgroundColor: colors.background,
             borderTopColor: colors.border,
-            paddingBottom: insets.bottom + 12,
+            paddingBottom: insets.bottom + space.md,
           },
         ]}>
         <View style={styles.actions}>
@@ -84,9 +86,9 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    paddingHorizontal: 24,
-    paddingTop: 20,
-    gap: 20,
+    paddingHorizontal: space.xl,
+    paddingTop: space.xl,
+    gap: space.xl,
     flexGrow: 1,
     width: '100%',
     maxWidth: 680,
@@ -94,16 +96,17 @@ const styles = StyleSheet.create({
   },
   track: {
     height: 6,
-    borderRadius: 999,
+    borderRadius: radius.sm,
     overflow: 'hidden',
   },
   fill: {
     height: '100%',
-    borderRadius: 999,
+    borderRadius: radius.sm,
   },
   step: {
-    fontSize: 28,
-    lineHeight: 42,
+    fontSize: 26,
+    lineHeight: 40,
+    fontWeight: '400',
   },
   bar: {
     position: 'absolute',
@@ -111,12 +114,12 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     borderTopWidth: StyleSheet.hairlineWidth,
-    paddingHorizontal: 20,
-    paddingTop: 12,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
   },
   actions: {
     flexDirection: 'row',
-    gap: 12,
+    gap: space.md,
   },
   action: {
     flex: 1,

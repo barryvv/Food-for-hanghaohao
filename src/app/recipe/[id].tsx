@@ -11,6 +11,7 @@ import { StateView } from '@/components/state-view';
 import { formatDuration, firstParam } from '@/lib/format';
 import { useHousehold } from '@/lib/household-context';
 import { useRecipes } from '@/lib/recipes-context';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export default function RecipeScreen() {
@@ -42,13 +43,13 @@ export default function RecipeScreen() {
         showsVerticalScrollIndicator={false}>
         <View style={styles.topRow}>
           <View style={styles.chips}>
-            <View style={[styles.chip, { backgroundColor: colors.accentSoft }]}>
-              <AppText variant="small" tone="accent">
+            <View style={[styles.chip, { backgroundColor: colors.accentSoft, borderColor: colors.accent }]}>
+              <AppText variant="label" tone="accent">
                 {recipe.category}
               </AppText>
             </View>
-            <View style={[styles.chip, { backgroundColor: colors.surface, borderColor: colors.border, borderWidth: 1 }]}>
-              <AppText variant="small" tone="secondary">
+            <View style={[styles.chip, { backgroundColor: colors.surface, borderColor: colors.border }]}>
+              <AppText variant="label" tone="secondary">
                 {recipe.origin === 'user' ? '我的' : '内置'}
               </AppText>
             </View>
@@ -114,7 +115,7 @@ export default function RecipeScreen() {
         <View style={styles.steps}>
           {recipe.steps.map((step, index) => (
             <View key={`${index}-${step.slice(0, 12)}`} style={styles.step}>
-              <View style={[styles.stepNo, { backgroundColor: colors.accentSoft }]}>
+              <View style={[styles.stepNo, { backgroundColor: colors.accentSoft, borderColor: colors.border }]}>
                 <AppText variant="label" tone="accent">
                   {index + 1}
                 </AppText>
@@ -127,7 +128,7 @@ export default function RecipeScreen() {
         </View>
 
         {recipe.tips.length > 0 ? (
-          <View style={[styles.tips, { backgroundColor: colors.accentSoft }]}>
+          <View style={[styles.tips, { backgroundColor: colors.surface, borderColor: colors.border }]}>
             <AppText variant="heading">小贴士</AppText>
             {recipe.tips.map((tip) => (
               <AppText key={tip} selectable>
@@ -144,7 +145,7 @@ export default function RecipeScreen() {
           {
             backgroundColor: colors.background,
             borderTopColor: colors.border,
-            paddingBottom: insets.bottom + 12,
+            paddingBottom: insets.bottom + space.md,
           },
         ]}>
         <View style={styles.barActions}>
@@ -194,9 +195,9 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    paddingHorizontal: 20,
-    paddingTop: 8,
-    gap: 16,
+    paddingHorizontal: space.xl,
+    paddingTop: space.sm,
+    gap: space.lg,
     width: '100%',
     maxWidth: 680,
     alignSelf: 'center',
@@ -205,47 +206,49 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    gap: 8,
+    gap: space.sm,
   },
   chips: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    gap: 8,
+    gap: space.sm,
     flex: 1,
   },
   chip: {
-    borderRadius: 999,
-    paddingHorizontal: 10,
-    paddingVertical: 4,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.md,
+    paddingVertical: space.xs + 2,
   },
   editButton: {
     minHeight: 36,
-    paddingHorizontal: 8,
+    paddingHorizontal: space.sm,
   },
   facts: {
-    borderWidth: 1,
-    borderRadius: 18,
-    padding: 14,
-    gap: 12,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
+    gap: space.md,
   },
   fact: {
     gap: 2,
   },
   servings: {
-    gap: 8,
+    gap: space.sm,
   },
   steps: {
-    gap: 14,
+    gap: space.md,
   },
   step: {
     flexDirection: 'row',
-    gap: 12,
+    gap: space.md,
     alignItems: 'flex-start',
   },
   stepNo: {
     width: 28,
     height: 28,
-    borderRadius: 14,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 1,
@@ -258,9 +261,10 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   tips: {
-    borderRadius: 18,
-    padding: 16,
-    gap: 10,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    padding: space.lg,
+    gap: space.sm + 2,
   },
   bar: {
     position: 'absolute',
@@ -268,12 +272,12 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     borderTopWidth: StyleSheet.hairlineWidth,
-    paddingHorizontal: 20,
-    paddingTop: 12,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
   },
   barActions: {
     flexDirection: 'row',
-    gap: 10,
+    gap: space.sm + 2,
   },
   barAction: {
     flex: 1,

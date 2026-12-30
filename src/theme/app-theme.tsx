@@ -7,6 +7,7 @@ import { useColorScheme } from '@/hooks/use-color-scheme';
 import { THEME_KEY } from '@/lib/storage';
 
 import { palettes, type Palette, type Scheme } from './palette';
+import { radius, space } from './spacing';
 
 export type ThemePreference = 'system' | Scheme;
 
@@ -15,6 +16,8 @@ type AppTheme = {
   preference: ThemePreference;
   preferenceLabel: string;
   colors: Palette;
+  space: typeof space;
+  radius: typeof radius;
   cyclePreference: () => void;
 };
 
@@ -75,6 +78,8 @@ export function AppThemeProvider({ children }: { children: ReactNode }) {
       preference: resolved,
       preferenceLabel: labels[resolved],
       colors,
+      space,
+      radius,
       cyclePreference: () => {
         const current = preferenceRef.current ?? 'system';
         const next = order[(order.indexOf(current) + 1) % order.length] ?? 'system';

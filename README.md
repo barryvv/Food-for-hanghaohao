@@ -45,6 +45,17 @@ eas build --profile production --platform all
 
 `eas init` 会把 Expo 项目编号写进配置，这一步需要你自己的 Expo 账号。
 
+## 用 Expo Go 打开已发布的更新（不用一直开着电脑）
+
+网页版发布后，手机用 Safari 打开链接即可。若还想在 Expo Go 里打开，走 EAS Update：
+
+1. 登录 Expo 账号：`npx eas-cli login`（或设置 `EXPO_TOKEN`）。
+2. `npx eas-cli init`，把 `extra.eas.projectId` 和 `updates.url` 写进 `app.json`。
+3. `npx eas-cli update --channel preview --message "preview" --environment preview`。
+4. 用 Expo Go 扫 CLI 给出的二维码，或打开 `exp://u.expo.dev/...` 链接。手机上的 Expo Go 必须支持本项目的 SDK 58。
+
+这条路不需要 Apple 开发者账号，但必须有 Expo 账号。没有账号时不要上传。
+
 ## 菜谱存在哪
 
 - 内置菜：`src/data/recipes/`，一个菜一个 TypeScript 文件，并在 `src/data/recipes/index.ts` 里登记。含油泼面等中式、小高姐系列（`source.author` 为小高姐），以及「西餐」分类下按戈登·拉姆齐、雅克·佩潘、杰米·奥利弗等公开配方改写的家常做法（`xi-shi-*.ts`）。中文步骤为自家改写，不是原文照搬。

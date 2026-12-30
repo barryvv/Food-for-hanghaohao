@@ -2,6 +2,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
 import { addDays, formatMonthDay, startOfWeek, todayKey, weekdayLabel } from '@/lib/dates';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export function DayStrip({ selected, onSelect }: { selected: string; onSelect: (date: string) => void }) {
@@ -14,13 +15,17 @@ export function DayStrip({ selected, onSelect }: { selected: string; onSelect: (
     <View style={styles.wrap}>
       <View style={styles.nav}>
         <Pressable accessibilityRole="button" accessibilityLabel="上一周" hitSlop={8} onPress={() => onSelect(addDays(selected, -7))}>
-          <AppText tone="accent">上一周</AppText>
+          <AppText variant="label" tone="accent">
+            ← 上周
+          </AppText>
         </Pressable>
-        <AppText variant="small" tone="secondary">
+        <AppText variant="mono" tone="secondary">
           {formatMonthDay(start)} – {formatMonthDay(days[6] ?? start)}
         </AppText>
         <Pressable accessibilityRole="button" accessibilityLabel="下一周" hitSlop={8} onPress={() => onSelect(addDays(selected, 7))}>
-          <AppText tone="accent">下一周</AppText>
+          <AppText variant="label" tone="accent">
+            下周 →
+          </AppText>
         </Pressable>
       </View>
       <View style={styles.days}>
@@ -42,7 +47,7 @@ export function DayStrip({ selected, onSelect }: { selected: string; onSelect: (
               <AppText variant="label" tone={active ? 'inverse' : 'secondary'}>
                 {weekdayLabel(day)}
               </AppText>
-              <AppText variant="strong" tone={active ? 'inverse' : 'default'}>
+              <AppText variant="mono" tone={active ? 'inverse' : 'default'}>
                 {Number(day.slice(-2))}
               </AppText>
             </Pressable>
@@ -55,7 +60,7 @@ export function DayStrip({ selected, onSelect }: { selected: string; onSelect: (
 
 const styles = StyleSheet.create({
   wrap: {
-    gap: 10,
+    gap: space.sm,
   },
   nav: {
     flexDirection: 'row',
@@ -64,14 +69,14 @@ const styles = StyleSheet.create({
   },
   days: {
     flexDirection: 'row',
-    gap: 6,
+    gap: space.xs,
   },
   day: {
     flex: 1,
-    borderWidth: 1,
-    borderRadius: 12,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.sm,
     alignItems: 'center',
-    paddingVertical: 8,
+    paddingVertical: space.sm,
     gap: 2,
   },
 });

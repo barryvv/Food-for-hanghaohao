@@ -9,6 +9,7 @@ import { firstParam } from '@/lib/format';
 import { useHousehold } from '@/lib/household-context';
 import { buildShoppingList } from '@/lib/shopping';
 import { useRecipes } from '@/lib/recipes-context';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 type RangePreset = 'today' | 'tomorrow' | 'week' | 'seven';
@@ -33,7 +34,7 @@ export default function ShoppingScreen() {
   return (
     <View style={[styles.screen, { backgroundColor: colors.background }]}>
       <Stack.Screen options={{ title: '采购清单' }} />
-      <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + 24 }]}>
+      <ScrollView contentContainerStyle={[styles.content, { paddingBottom: insets.bottom + space.xl }]}>
         <AppText tone="secondary">
           {describeDate(range.start)} 到 {describeDate(range.end)}
         </AppText>
@@ -56,7 +57,7 @@ export default function ShoppingScreen() {
                   styles.chip,
                   { backgroundColor: active ? colors.accent : colors.surface, borderColor: active ? colors.accent : colors.border },
                 ]}>
-                <AppText variant="small" tone={active ? 'inverse' : 'default'}>
+                <AppText variant="label" tone={active ? 'inverse' : 'default'}>
                   {label}
                 </AppText>
               </Pressable>
@@ -91,7 +92,7 @@ export default function ShoppingScreen() {
                     { borderColor: colors.accent, backgroundColor: checked ? colors.accent : 'transparent' },
                   ]}>
                   {checked ? (
-                    <AppText variant="small" tone="inverse">
+                    <AppText variant="label" tone="inverse">
                       ✓
                     </AppText>
                   ) : null}
@@ -131,28 +132,33 @@ function rangeFor(preset: RangePreset, anchor: string): { start: string; end: st
 const styles = StyleSheet.create({
   screen: { flex: 1 },
   content: {
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    gap: 12,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.md,
     width: '100%',
     maxWidth: 680,
     alignSelf: 'center',
   },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { borderWidth: 1, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  chip: {
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.sm,
+    paddingHorizontal: space.md,
+    paddingVertical: space.xs + 2,
+  },
   row: {
-    borderWidth: 1,
-    borderRadius: 16,
-    padding: 12,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: space.md,
   },
   box: {
-    width: 28,
-    height: 28,
-    borderRadius: 8,
-    borderWidth: 1.5,
+    width: 24,
+    height: 24,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     alignItems: 'center',
     justifyContent: 'center',
   },

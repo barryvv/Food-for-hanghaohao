@@ -3,6 +3,7 @@ import { StyleSheet, View } from 'react-native';
 import { AppText } from '@/components/app-text';
 import type { IngredientGroup } from '@/data/types';
 import { displayAmount } from '@/lib/amount';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export function IngredientGroups({ groups, factor }: { groups: IngredientGroup[]; factor: number }) {
@@ -12,7 +13,9 @@ export function IngredientGroups({ groups, factor }: { groups: IngredientGroup[]
     <View style={styles.wrap}>
       {groups.map((group) => (
         <View key={group.name} style={[styles.group, { backgroundColor: colors.surface, borderColor: colors.border }]}>
-          <AppText variant="strong">{group.name}</AppText>
+          <AppText variant="label" tone="secondary">
+            {group.name}
+          </AppText>
           {group.items.map((item, index) => {
             const primary = displayAmount(item.amount, factor);
             const approx = item.approx ? displayAmount(item.approx, factor) : '';
@@ -42,9 +45,9 @@ export function IngredientGroups({ groups, factor }: { groups: IngredientGroup[]
                   ) : null}
                 </View>
                 <View style={styles.amountCol}>
-                  {primary ? <AppText variant="strong">{primary}</AppText> : null}
+                  {primary ? <AppText variant="mono">{primary}</AppText> : null}
                   {approx ? (
-                    <AppText variant="small" tone="secondary">
+                    <AppText variant="small" tone="muted">
                       约 {approx}
                     </AppText>
                   ) : null}
@@ -60,20 +63,20 @@ export function IngredientGroups({ groups, factor }: { groups: IngredientGroup[]
 
 const styles = StyleSheet.create({
   wrap: {
-    gap: 12,
+    gap: space.md,
   },
   group: {
-    borderWidth: 1,
-    borderRadius: 18,
-    paddingHorizontal: 14,
-    paddingTop: 12,
-    paddingBottom: 4,
-    gap: 4,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    paddingHorizontal: space.md,
+    paddingTop: space.md,
+    paddingBottom: space.xs,
+    gap: space.xs,
   },
   row: {
     flexDirection: 'row',
-    gap: 12,
-    paddingVertical: 10,
+    gap: space.md,
+    paddingVertical: space.sm + 2,
   },
   nameCol: {
     flex: 1,

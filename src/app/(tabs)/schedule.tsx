@@ -12,7 +12,8 @@ import { firstParam } from '@/lib/format';
 import { useHousehold } from '@/lib/household-context';
 import { MEAL_SLOTS, type MealOrder, type MealSlotId } from '@/lib/household-types';
 import { useRecipes } from '@/lib/recipes-context';
-import { uiFont } from '@/theme/fonts';
+import { bodyFont } from '@/theme/fonts';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export default function ScheduleScreen() {
@@ -57,7 +58,7 @@ export default function ScheduleScreen() {
           <Pressable
             accessibilityRole="button"
             onPress={() => router.push('/settings')}
-            style={[styles.note, { backgroundColor: colors.accentSoft }]}>
+            style={[styles.note, { backgroundColor: colors.accentSoft, borderColor: colors.accent }]}>
             <AppText>还没有家人。先在设置里添上谁会点菜。</AppText>
           </Pressable>
         ) : null}
@@ -209,7 +210,7 @@ function MoveDialog({
                     styles.chip,
                     { backgroundColor: active ? colors.accent : colors.background, borderColor: active ? colors.accent : colors.border },
                   ]}>
-                  <AppText variant="small" tone={active ? 'inverse' : 'default'}>
+                  <AppText variant="label" tone={active ? 'inverse' : 'default'}>
                     {item.label}
                   </AppText>
                 </Pressable>
@@ -221,7 +222,7 @@ function MoveDialog({
             onChangeText={setTime}
             placeholder="时间，可空，例如 18:30"
             placeholderTextColor={colors.textSecondary}
-            style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
+            style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.background }]}
           />
           {error ? (
             <AppText variant="small" tone="danger">
@@ -265,9 +266,11 @@ function TextButton({
       hitSlop={6}
       style={[
         styles.textButton,
-        accent ? { backgroundColor: colors.accent, borderColor: colors.accent } : { borderColor: colors.border, backgroundColor: colors.surface },
+        accent
+          ? { backgroundColor: colors.accent, borderColor: colors.accent }
+          : { borderColor: colors.border, backgroundColor: colors.surface },
       ]}>
-      <AppText variant="small" tone={danger ? 'danger' : accent ? 'inverse' : 'accent'}>
+      <AppText variant="label" tone={danger ? 'danger' : accent ? 'inverse' : 'accent'}>
         {label}
       </AppText>
     </Pressable>
@@ -281,10 +284,10 @@ function slotRank(slot: MealSlotId): number {
 const styles = StyleSheet.create({
   safe: { flex: 1 },
   content: {
-    paddingHorizontal: 20,
-    paddingTop: 8,
-    paddingBottom: 28,
-    gap: 16,
+    paddingHorizontal: space.xl,
+    paddingTop: space.sm,
+    paddingBottom: space.xxl,
+    gap: space.lg,
     width: '100%',
     maxWidth: 680,
     alignSelf: 'center',
@@ -293,30 +296,39 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'flex-start',
-    gap: 12,
+    gap: space.md,
   },
   titleCopy: { flex: 1, gap: 2 },
-  titleActions: { flexDirection: 'row', gap: 8, paddingTop: 6 },
-  note: { borderRadius: 14, padding: 12 },
-  slot: { gap: 8 },
+  titleActions: { flexDirection: 'row', gap: space.sm, paddingTop: space.sm },
+  note: {
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    padding: space.md,
+  },
+  slot: { gap: space.sm },
   slotHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  order: { borderWidth: 1, borderRadius: 16, padding: 12, gap: 10 },
-  orderTop: { flexDirection: 'row', gap: 10, alignItems: 'center' },
+  order: {
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
+    gap: space.sm + 2,
+  },
+  orderTop: { flexDirection: 'row', gap: space.sm + 2, alignItems: 'center' },
   avatar: {
     width: 40,
     height: 40,
-    borderRadius: 20,
+    borderRadius: radius.sm,
     alignItems: 'center',
     justifyContent: 'center',
   },
   orderCopy: { flex: 1, gap: 2 },
   made: { textDecorationLine: 'line-through' },
-  orderActions: { flexDirection: 'row', gap: 8 },
+  orderActions: { flexDirection: 'row', gap: space.sm, flexWrap: 'wrap' },
   textButton: {
     minHeight: 32,
-    borderRadius: 999,
-    borderWidth: 1,
-    paddingHorizontal: 10,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.md,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -324,22 +336,27 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: 'rgba(20, 17, 15, 0.45)',
     justifyContent: 'flex-end',
-    padding: 12,
+    padding: space.md,
   },
   dialog: {
-    borderRadius: 18,
-    borderWidth: 1,
-    padding: 16,
-    gap: 12,
-    marginBottom: 12,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    padding: space.lg,
+    gap: space.md,
+    marginBottom: space.md,
   },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  chip: { borderWidth: 1, borderRadius: 999, paddingHorizontal: 12, paddingVertical: 6 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
+  chip: {
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.sm,
+    paddingHorizontal: space.md,
+    paddingVertical: space.xs + 2,
+  },
   input: {
-    borderWidth: 1,
-    borderRadius: 12,
-    minHeight: 44,
-    paddingHorizontal: 12,
-    fontSize: 16,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    minHeight: 42,
+    paddingHorizontal: space.md,
+    fontSize: 15,
   },
 });

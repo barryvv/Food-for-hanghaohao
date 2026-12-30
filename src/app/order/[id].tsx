@@ -13,7 +13,8 @@ import { firstParam } from '@/lib/format';
 import { useHousehold } from '@/lib/household-context';
 import { MEAL_SLOTS, type MealSlotId } from '@/lib/household-types';
 import { useRecipes } from '@/lib/recipes-context';
-import { uiFont } from '@/theme/fonts';
+import { bodyFont } from '@/theme/fonts';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export default function OrderScreen() {
@@ -92,7 +93,7 @@ export default function OrderScreen() {
           谁点的
         </AppText>
         {members.length === 0 ? (
-          <View style={[styles.note, { backgroundColor: colors.accentSoft }]}>
+          <View style={[styles.note, { backgroundColor: colors.accentSoft, borderColor: colors.accent }]}>
             <AppText>还没有家人。</AppText>
             <Button label="去设置添加" onPress={() => router.push('/settings')} />
           </View>
@@ -115,7 +116,7 @@ export default function OrderScreen() {
                   <View style={[styles.avatar, { backgroundColor: member.color }]}>
                     <AppText>{member.emoji}</AppText>
                   </View>
-                  <AppText variant="small">{member.name}</AppText>
+                  <AppText variant="label">{member.name}</AppText>
                 </Pressable>
               );
             })}
@@ -145,7 +146,9 @@ export default function OrderScreen() {
                     borderColor: active ? colors.accent : colors.border,
                   },
                 ]}>
-                <AppText tone={active ? 'inverse' : 'default'}>{item.label}</AppText>
+                <AppText variant="label" tone={active ? 'inverse' : 'default'}>
+                  {item.label}
+                </AppText>
               </Pressable>
             );
           })}
@@ -159,7 +162,7 @@ export default function OrderScreen() {
           onChangeText={setTime}
           placeholder="例如 18:30"
           placeholderTextColor={colors.textSecondary}
-          style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.surface }]}
+          style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.surface }]}
         />
 
         <AppText variant="label" tone="secondary">
@@ -175,13 +178,13 @@ export default function OrderScreen() {
           onChangeText={setNote}
           placeholder="例如 少辣"
           placeholderTextColor={colors.textSecondary}
-          style={[uiFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.surface }]}
+          style={[bodyFont, styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.surface }]}
         />
       </ScrollView>
       <View
         style={[
           styles.bar,
-          { backgroundColor: colors.background, borderTopColor: colors.border, paddingBottom: insets.bottom + 12 },
+          { backgroundColor: colors.background, borderTopColor: colors.border, paddingBottom: insets.bottom + space.md },
         ]}>
         {error ? (
           <AppText variant="small" tone="danger">
@@ -201,45 +204,50 @@ function isSlot(value: string | undefined): value is MealSlotId {
 const styles = StyleSheet.create({
   screen: { flex: 1 },
   content: {
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    gap: 12,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.md,
     width: '100%',
     maxWidth: 680,
     alignSelf: 'center',
   },
-  note: { borderRadius: 14, padding: 12, gap: 10 },
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  note: {
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    padding: space.md,
+    gap: space.sm + 2,
+  },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: space.sm },
   chip: {
-    borderWidth: 1,
-    borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 10,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.sm,
+    paddingHorizontal: space.md,
+    paddingVertical: space.sm + 2,
     flexGrow: 1,
     alignItems: 'center',
   },
   member: {
-    borderWidth: 1,
-    borderRadius: 14,
-    paddingHorizontal: 10,
-    paddingVertical: 8,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    paddingHorizontal: space.sm + 2,
+    paddingVertical: space.sm,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: space.sm,
   },
   avatar: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
+    width: 28,
+    height: 28,
+    borderRadius: radius.sm,
     alignItems: 'center',
     justifyContent: 'center',
   },
   input: {
-    borderWidth: 1,
-    borderRadius: 12,
-    minHeight: 46,
-    paddingHorizontal: 12,
-    fontSize: 16,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    minHeight: 42,
+    paddingHorizontal: space.md,
+    fontSize: 15,
   },
   bar: {
     position: 'absolute',
@@ -247,8 +255,8 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     borderTopWidth: StyleSheet.hairlineWidth,
-    paddingHorizontal: 20,
-    paddingTop: 12,
-    gap: 8,
+    paddingHorizontal: space.xl,
+    paddingTop: space.md,
+    gap: space.sm,
   },
 });

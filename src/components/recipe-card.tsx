@@ -5,6 +5,7 @@ import { AppText } from '@/components/app-text';
 import type { RecipeWithMeta } from '@/data/types';
 import { formatDuration } from '@/lib/format';
 import { useHousehold } from '@/lib/household-context';
+import { radius, space } from '@/theme/spacing';
 import { useAppTheme } from '@/theme/app-theme';
 
 export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
@@ -26,7 +27,7 @@ export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
         accessibilityLabel={`${recipe.name}，${recipe.category}`}
         onPress={() => router.push({ pathname: '/recipe/[id]', params: { id: recipe.id } })}
         style={({ pressed }) => [styles.main, { opacity: pressed ? 0.88 : 1 }]}>
-        <View style={[styles.badge, { backgroundColor: colors.accentSoft }]}>
+        <View style={[styles.badge, { borderColor: colors.border, backgroundColor: colors.background }]}>
           <AppText variant="heading" tone="accent">
             {initial}
           </AppText>
@@ -37,7 +38,7 @@ export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
               {recipe.name}
             </AppText>
             {recipe.origin === 'user' ? (
-              <View style={[styles.tag, { backgroundColor: colors.accentSoft }]}>
+              <View style={[styles.tag, { borderColor: colors.accent }]}>
                 <AppText variant="label" tone="accent">
                   我的
                 </AppText>
@@ -48,7 +49,7 @@ export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
             {recipe.category}
             {recipe.source?.author ? ` · ${recipe.source.author}` : ''}
           </AppText>
-          <AppText variant="small">
+          <AppText variant="mono" tone="muted">
             {formatDuration(recipe.totalMinutes, recipe.timeApproximate)} · {recipe.servings} 人份
           </AppText>
         </View>
@@ -67,9 +68,13 @@ export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
         }
         style={({ pressed }) => [
           styles.order,
-          { backgroundColor: colors.accentSoft, opacity: pressed ? 0.8 : 1 },
+          {
+            borderColor: colors.borderStrong,
+            backgroundColor: colors.background,
+            opacity: pressed ? 0.8 : 1,
+          },
         ]}>
-        <AppText variant="small" tone="accent">
+        <AppText variant="label" tone="accent">
           点菜
         </AppText>
       </Pressable>
@@ -80,22 +85,23 @@ export function RecipeCard({ recipe }: { recipe: RecipeWithMeta }) {
 const styles = StyleSheet.create({
   card: {
     flexDirection: 'row',
-    gap: 8,
-    borderWidth: 1,
-    borderRadius: 18,
-    padding: 14,
+    gap: space.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    borderRadius: radius.md,
+    padding: space.md,
     alignItems: 'center',
   },
   main: {
     flex: 1,
     flexDirection: 'row',
-    gap: 14,
+    gap: space.md,
     alignItems: 'center',
   },
   badge: {
-    width: 52,
-    height: 52,
-    borderRadius: 16,
+    width: 40,
+    height: 40,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -106,20 +112,22 @@ const styles = StyleSheet.create({
   nameRow: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: space.sm,
   },
   name: {
     flexShrink: 1,
   },
   tag: {
-    borderRadius: 999,
-    paddingHorizontal: 8,
-    paddingVertical: 2,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.sm,
+    paddingVertical: 1,
   },
   order: {
-    minHeight: 40,
-    borderRadius: 999,
-    paddingHorizontal: 12,
+    minHeight: 36,
+    borderRadius: radius.sm,
+    borderWidth: StyleSheet.hairlineWidth * 2,
+    paddingHorizontal: space.md,
     alignItems: 'center',
     justifyContent: 'center',
   },
